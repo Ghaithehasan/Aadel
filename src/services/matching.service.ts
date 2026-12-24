@@ -9,7 +9,7 @@ export const RULES_VERSION = "aadel-rules-v1";
 const invalid = (message: string, details?: unknown) => new AppError(400, "INVALID_COURSE_IDS", message, details);
 
 // Same eligibility rule as the engine, used only to report which topics were left out of the score.
-const isEligible = (topic: CourseTopic) => topic.matching_policy === "candidate_evidence" && topic.evidence?.length > 0;
+export const isEligible = (topic: CourseTopic) => topic.matching_policy === "candidate_evidence" && topic.evidence?.length > 0;
 
 export function createMatchingService(catalog: CatalogRepository) {
   return {

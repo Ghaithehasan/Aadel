@@ -19,7 +19,8 @@ export interface Course {
   name_en: string;
   name_ar: string;
   topics: CourseTopic[];
-  notes: { kind: string }[];
+  semester?: number;
+  notes: { kind: string; detail?: string }[];
   materialConflict?: boolean;
 }
 
