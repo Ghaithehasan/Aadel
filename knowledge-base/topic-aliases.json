@@ -1,0 +1,7839 @@
+{
+  "schema_version": "aadel.topic-aliases.v1",
+  "dataset_id": "AADEL-ALIASES-Y1-20261224-R2",
+  "as_of": "2026-12-24",
+  "topic_dictionary_id": "AADEL-TOPICS-Y1-20261224-R2",
+  "provenance": "Categories, descriptions, aliases and review notes are Aadel annotations written for matching. They are not official university statements and need academic review.",
+  "usage": "Each alias in aliases_en and aliases_ar resolves to exactly one topic after normalization. Entries in ambiguous_aliases are not in those lists: never resolve them automatically, use course context or a reviewer.",
+  "normalization": [
+    "Unicode NFKC and lowercase",
+    "Remove Arabic diacritics and tatweel, and Latin accents",
+    "Unify أ إ آ ٱ to ا, ى and ئ to ي, ؤ to و, ة to ه",
+    "Remove apostrophes and periods, replace other punctuation except + # ^ with a space",
+    "Collapse spaces"
+  ],
+  "topic_count": 405,
+  "alias_count": 3767,
+  "aliases": [
+    {
+      "topic_id": "AI_FUNDAMENTALS",
+      "aliases_en": [
+        "Artificial intelligence concepts and applications",
+        "Artificial intelligence",
+        "Artificial intelligence fundamentals",
+        "AI basics",
+        "Introduction to artificial intelligence",
+        "AI applications"
+      ],
+      "aliases_ar": [
+        "مفاهيم الذكاء الاصطناعي وتطبيقاته",
+        "الذكاء الاصطناعي",
+        "أساسيات الذكاء الاصطناعي",
+        "مقدمة في الذكاء الاصطناعي",
+        "تطبيقات الذكاء الاصطناعي"
+      ]
+    },
+    {
+      "topic_id": "AI_MACHINE_LEARNING",
+      "aliases_en": [
+        "Machine learning overview",
+        "Machine learning",
+        "ML basics",
+        "Introduction to machine learning"
+      ],
+      "aliases_ar": [
+        "لمحة عن تعلم الآلة",
+        "تعلم الآلة",
+        "التعلم الآلي",
+        "تعليم الآلة",
+        "مقدمة في تعلم الآلة"
+      ]
+    },
+    {
+      "topic_id": "ALGO_CORRECTNESS",
+      "aliases_en": [
+        "Informal correctness reasoning",
+        "Algorithm correctness",
+        "Correctness of algorithms",
+        "Program correctness reasoning"
+      ],
+      "aliases_ar": [
+        "الاستدلال على صحة الخوارزمية",
+        "صحة الخوارزميات",
+        "صحة الخوارزمية",
+        "برهان صحة الخوارزمية"
+      ]
+    },
+    {
+      "topic_id": "ALGO_DESIGN",
+      "aliases_en": [
+        "Algorithm design",
+        "Designing algorithms",
+        "Algorithmic problem solving",
+        "Algorithm development"
+      ],
+      "aliases_ar": [
+        "تصميم الخوارزميات",
+        "تصميم الخوارزمية",
+        "بناء الخوارزميات",
+        "حل المسائل بالخوارزميات"
+      ]
+    },
+    {
+      "topic_id": "ALGO_EFFICIENCY",
+      "aliases_en": [
+        "Algorithm efficiency",
+        "Algorithm complexity",
+        "Computational complexity of algorithms",
+        "Time and space complexity",
+        "Algorithm analysis"
+      ],
+      "aliases_ar": [
+        "كفاءة الخوارزمية",
+        "تعقيد الخوارزميات",
+        "كفاءة الخوارزميات",
+        "فعالية الخوارزميات",
+        "التعقيد الزمني والمكاني",
+        "تحليل الخوارزميات"
+      ]
+    },
+    {
+      "topic_id": "ALGO_FLOWCHARTS",
+      "aliases_en": [
+        "Flowcharts",
+        "Flow charts",
+        "Flow diagrams",
+        "Flowcharting",
+        "Algorithm flowcharts"
+      ],
+      "aliases_ar": [
+        "المخططات التدفقية",
+        "المخطط التدفقي",
+        "المخططات الانسيابية",
+        "خرائط التدفق",
+        "مخططات سير العمليات"
+      ]
+    },
+    {
+      "topic_id": "ALGO_IMPLEMENT",
+      "aliases_en": [
+        "Algorithm implementation",
+        "Implementing algorithms",
+        "Coding algorithms",
+        "Translating algorithms into code"
+      ],
+      "aliases_ar": [
+        "تنفيذ الخوارزميات",
+        "تنفيذ الخوارزمية برمجياً",
+        "برمجة الخوارزميات",
+        "تحويل الخوارزمية إلى برنامج"
+      ]
+    },
+    {
+      "topic_id": "ARB_CASE_MARKS",
+      "aliases_en": [
+        "Arabic case and mood markers",
+        "Arabic inflection markers",
+        "I'rab markers",
+        "Arabic case endings"
+      ],
+      "aliases_ar": [
+        "علامات الإعراب الأصلية والفرعية",
+        "علامات الإعراب",
+        "العلامات الإعرابية",
+        "علامات الإعراب الفرعية",
+        "علامات الإعراب الأصلية"
+      ]
+    },
+    {
+      "topic_id": "ARB_COMMON_ERRORS",
+      "aliases_en": [
+        "Common errors in Arabic usage",
+        "Common Arabic mistakes",
+        "Arabic usage errors"
+      ],
+      "aliases_ar": [
+        "الأخطاء اللغوية الشائعة",
+        "الأخطاء الشائعة في اللغة العربية",
+        "الأغلاط اللغوية الشائعة",
+        "قل ولا تقل"
+      ]
+    },
+    {
+      "topic_id": "ARB_CONDITIONAL",
+      "aliases_en": [
+        "Arabic conditional sentences",
+        "Arabic conditional particles",
+        "Arabic conditionals"
+      ],
+      "aliases_ar": [
+        "الجملة الشرطية في العربية",
+        "أدوات الشرط",
+        "أدوات الشرط الجازمة",
+        "أدوات الشرط غير الجازمة",
+        "جواب الشرط",
+        "فعل الشرط"
+      ]
+    },
+    {
+      "topic_id": "ARB_EXCLAMATION",
+      "aliases_en": [
+        "Exclamation style",
+        "Arabic exclamation",
+        "Arabic exclamatory style",
+        "Ta'ajjub"
+      ],
+      "aliases_ar": [
+        "أسلوب التعجب",
+        "التعجب",
+        "صيغ التعجب",
+        "صيغتا التعجب",
+        "ما أفعله وأفعل به"
+      ]
+    },
+    {
+      "topic_id": "ARB_INCITEMENT_WARNING",
+      "aliases_en": [
+        "Incitement, warning and specification styles",
+        "Arabic incitement and warning",
+        "Arabic specification style",
+        "Ighra and tahdhir"
+      ],
+      "aliases_ar": [
+        "الإغراء والتحذير والاختصاص",
+        "أسلوب الإغراء",
+        "أسلوب التحذير",
+        "أسلوب الاختصاص",
+        "الإغراء والتحذير"
+      ]
+    },
+    {
+      "topic_id": "ARB_INNA",
+      "aliases_en": [
+        "Inna and its sisters",
+        "Inna and her sisters",
+        "Verb-like particles in Arabic"
+      ],
+      "aliases_ar": [
+        "إن وأخواتها",
+        "الأحرف المشبهة بالفعل",
+        "الحروف المشبهة بالفعل",
+        "الحروف الناسخة",
+        "كسر همزة إن"
+      ]
+    },
+    {
+      "topic_id": "ARB_INTERROGATIVE",
+      "aliases_en": [
+        "Interrogative style",
+        "Arabic interrogatives",
+        "Arabic question words",
+        "Arabic question particles"
+      ],
+      "aliases_ar": [
+        "أسلوب الاستفهام",
+        "الاستفهام",
+        "أدوات الاستفهام",
+        "أسماء الاستفهام",
+        "حروف الاستفهام"
+      ]
+    },
+    {
+      "topic_id": "ARB_KANA_KADA",
+      "aliases_en": [
+        "Kana, kada and their sisters",
+        "Kana and her sisters",
+        "Kada and her sisters",
+        "Arabic defective verbs"
+      ],
+      "aliases_ar": [
+        "كان وأخواتها وكاد وأخواتها",
+        "كان وأخواتها",
+        "كاد وأخواتها",
+        "الأفعال الناقصة",
+        "أفعال المقاربة والرجاء والشروع"
+      ]
+    },
+    {
+      "topic_id": "ARB_LEXICOGRAPHY",
+      "aliases_en": [
+        "Dictionaries and lexicography",
+        "Lexicography",
+        "Lexicology",
+        "Arabic dictionaries",
+        "Dictionary making"
+      ],
+      "aliases_ar": [
+        "المعاجم وصناعتها",
+        "علم المعاجم",
+        "صناعة المعاجم",
+        "المعاجم العربية",
+        "المعجم العربي",
+        "أنواع المعاجم"
+      ]
+    },
+    {
+      "topic_id": "ARB_LITERARY_TEXTS",
+      "aliases_en": [
+        "Reading and analysis of literary texts",
+        "Arabic literary texts",
+        "Arabic literature analysis",
+        "Analysis of Arabic poetry and prose"
+      ],
+      "aliases_ar": [
+        "قراءة النصوص الأدبية وتحليلها",
+        "النصوص الأدبية",
+        "تحليل النصوص الأدبية",
+        "التحليل الأدبي",
+        "دراسة النص الأدبي"
+      ]
+    },
+    {
+      "topic_id": "ARB_NEGATION",
+      "aliases_en": [
+        "Negation style",
+        "Arabic negation",
+        "Arabic negative particles"
+      ],
+      "aliases_ar": [
+        "أسلوب النفي",
+        "النفي في العربية",
+        "أدوات النفي",
+        "أحرف النفي",
+        "لا النافية للجنس"
+      ]
+    },
+    {
+      "topic_id": "ARB_NOMINAL_SENTENCE",
+      "aliases_en": [
+        "Nominal sentence: subject and predicate",
+        "Arabic nominal sentence",
+        "Mubtada and khabar",
+        "Arabic subject and predicate"
+      ],
+      "aliases_ar": [
+        "المبتدأ والخبر",
+        "الجملة الاسمية",
+        "ركنا الجملة الاسمية",
+        "أحكام المبتدأ والخبر"
+      ]
+    },
+    {
+      "topic_id": "ARB_NUMBERS",
+      "aliases_en": [
+        "Arabic number grammar",
+        "Arabic numerals grammar",
+        "Arabic number agreement",
+        "Arabic counting nouns"
+      ],
+      "aliases_ar": [
+        "العدد وكناياته",
+        "العدد والمعدود",
+        "أحكام العدد",
+        "كنايات العدد",
+        "تمييز العدد",
+        "إعراب العدد"
+      ]
+    },
+    {
+      "topic_id": "ARB_OATH",
+      "aliases_en": [
+        "Oath style",
+        "Arabic oath",
+        "Arabic oath style",
+        "Qasam"
+      ],
+      "aliases_ar": [
+        "أسلوب القسم",
+        "القسم في العربية",
+        "جملة القسم",
+        "جواب القسم",
+        "أدوات القسم",
+        "أحرف القسم"
+      ]
+    },
+    {
+      "topic_id": "ARB_PARSING",
+      "aliases_en": [
+        "Applied syntactic parsing of texts",
+        "Arabic parsing",
+        "Arabic syntactic analysis",
+        "I'rab practice"
+      ],
+      "aliases_ar": [
+        "الإعراب التطبيقي للنصوص",
+        "الإعراب",
+        "إعراب النصوص",
+        "إعراب الجمل",
+        "إعراب المفردات والجمل",
+        "تطبيقات نحوية",
+        "تدريبات نحوية"
+      ]
+    },
+    {
+      "topic_id": "ARB_PRAISE_BLAME",
+      "aliases_en": [
+        "Praise and blame style",
+        "Arabic praise and blame",
+        "Ni'ma and bi'sa"
+      ],
+      "aliases_ar": [
+        "أسلوب المدح والذم",
+        "المدح والذم",
+        "أفعال المدح والذم",
+        "نعم وبئس",
+        "حبذا ولا حبذا"
+      ]
+    },
+    {
+      "topic_id": "ARB_SUBJECT",
+      "aliases_en": [
+        "Subject and passive subject",
+        "Arabic verbal subject",
+        "Fa'il and na'ib al-fa'il",
+        "Arabic passive subject"
+      ],
+      "aliases_ar": [
+        "الفاعل ونائب الفاعل",
+        "الفاعل",
+        "نائب الفاعل",
+        "النائب عن الفاعل",
+        "أحكام الفاعل"
+      ]
+    },
+    {
+      "topic_id": "ARB_TERMINOLOGY",
+      "aliases_en": [
+        "Scientific terminology and term formation",
+        "Arabic scientific terminology",
+        "Term formation in Arabic",
+        "Arabization of terms"
+      ],
+      "aliases_ar": [
+        "المصطلح العلمي وطرائق وضعه",
+        "المصطلح العلمي",
+        "علم المصطلح",
+        "وضع المصطلحات",
+        "التعريب",
+        "الاشتقاق والنحت"
+      ]
+    },
+    {
+      "topic_id": "ARB_VERBS",
+      "aliases_en": [
+        "Arabic verb types, inflection and structure",
+        "Arabic verbs",
+        "Arabic verb inflection",
+        "Arabic verb tenses"
+      ],
+      "aliases_ar": [
+        "الأفعال: أنواعها وإعرابها وبناؤها",
+        "الأفعال في العربية",
+        "الفعل الماضي والمضارع والأمر",
+        "إعراب الأفعال وبناؤها",
+        "الفعل المضارع في العربية",
+        "أنواع الأفعال"
+      ]
+    },
+    {
+      "topic_id": "ARB_VOCATIVE",
+      "aliases_en": [
+        "Vocative style",
+        "Arabic vocative",
+        "Vocative particles in Arabic",
+        "Nida"
+      ],
+      "aliases_ar": [
+        "أسلوب النداء",
+        "النداء",
+        "المنادى",
+        "أدوات النداء",
+        "أحرف النداء",
+        "أنواع المنادى"
+      ]
+    },
+    {
+      "topic_id": "BIO_CANCER",
+      "aliases_en": [
+        "Cancer biology",
+        "Biology of cancer",
+        "Tumor biology",
+        "Cancer cell biology"
+      ],
+      "aliases_ar": [
+        "بيولوجيا السرطان",
+        "بيولوجيا الأورام",
+        "علم أحياء السرطان",
+        "الخلايا السرطانية"
+      ]
+    },
+    {
+      "topic_id": "BIO_CELL",
+      "aliases_en": [
+        "Cell organization",
+        "Cell structure",
+        "Cell structure and function",
+        "Cellular organization",
+        "Cell biology"
+      ],
+      "aliases_ar": [
+        "تنظيم الخلية",
+        "بنية الخلية",
+        "تركيب الخلية",
+        "بيولوجيا الخلية",
+        "علم الخلية"
+      ]
+    },
+    {
+      "topic_id": "BIO_COMPUTING",
+      "aliases_en": [
+        "Biology and computing",
+        "Computing in biology",
+        "Biology and computer science",
+        "Computational view of biology"
+      ],
+      "aliases_ar": [
+        "الأحياء والحوسبة",
+        "الأحياء والحاسوب",
+        "الحوسبة في علم الأحياء",
+        "علم الأحياء والحوسبة"
+      ]
+    },
+    {
+      "topic_id": "BIO_DIFFERENTIATION",
+      "aliases_en": [
+        "Cell differentiation",
+        "Cellular differentiation",
+        "Cell specialization"
+      ],
+      "aliases_ar": [
+        "التمايز الخلوي",
+        "تمايز الخلايا",
+        "تخصص الخلايا"
+      ]
+    },
+    {
+      "topic_id": "BIO_DNA_REPLICATION",
+      "aliases_en": [
+        "DNA replication and division",
+        "DNA replication",
+        "DNA duplication and cell division"
+      ],
+      "aliases_ar": [
+        "تضاعف الدنا وانقسام الخلية",
+        "تضاعف الدنا",
+        "تضاعف DNA",
+        "تضاعف الحمض النووي",
+        "استنساخ الدنا"
+      ]
+    },
+    {
+      "topic_id": "BIO_EVOLUTION",
+      "aliases_en": [
+        "Evolution",
+        "Biological evolution",
+        "Theory of evolution",
+        "Natural selection and evolution"
+      ],
+      "aliases_ar": [
+        "التطور",
+        "التطور الحيوي",
+        "التطور البيولوجي",
+        "نظرية التطور"
+      ]
+    },
+    {
+      "topic_id": "BIO_EXPRESSION",
+      "aliases_en": [
+        "Control of gene expression",
+        "Gene regulation",
+        "Regulation of gene expression",
+        "Gene expression control"
+      ],
+      "aliases_ar": [
+        "تنظيم التعبير الجيني",
+        "ضبط التعبير الجيني",
+        "تنظيم الجينات",
+        "تنظيم التعبير المورثي"
+      ]
+    },
+    {
+      "topic_id": "BIO_HEREDITY",
+      "aliases_en": [
+        "Genetic inheritance",
+        "Heredity",
+        "Inheritance of traits",
+        "Biological inheritance",
+        "Mendelian inheritance"
+      ],
+      "aliases_ar": [
+        "الوراثة الحيوية",
+        "الوراثة البيولوجية",
+        "انتقال الصفات الوراثية",
+        "الوراثة المندلية",
+        "علم الوراثة"
+      ]
+    },
+    {
+      "topic_id": "BIO_MOLECULES",
+      "aliases_en": [
+        "Biomolecular structure",
+        "Biomolecules",
+        "Biological macromolecules",
+        "Structure of biomolecules"
+      ],
+      "aliases_ar": [
+        "بنية الجزيئات الحيوية",
+        "الجزيئات الحيوية",
+        "الجزيئات الحيوية الكبيرة",
+        "تركيب الجزيئات الحيوية"
+      ]
+    },
+    {
+      "topic_id": "BIO_STEM_CELLS",
+      "aliases_en": [
+        "Stem cells",
+        "Stem cell biology",
+        "Stem cell"
+      ],
+      "aliases_ar": [
+        "الخلايا الجذعية",
+        "الخلية الجذعية",
+        "بيولوجيا الخلايا الجذعية",
+        "الخلايا الأرومية"
+      ]
+    },
+    {
+      "topic_id": "BIO_SYSTEMS",
+      "aliases_en": [
+        "Systems biology",
+        "System-level biology",
+        "Systems-level biology"
+      ],
+      "aliases_ar": [
+        "بيولوجيا النظم",
+        "علم أحياء النظم",
+        "بيولوجيا الأنظمة",
+        "علم الأحياء النظمي"
+      ]
+    },
+    {
+      "topic_id": "BIO_TRANSCRIPTION",
+      "aliases_en": [
+        "DNA transcription",
+        "Gene transcription",
+        "RNA synthesis"
+      ],
+      "aliases_ar": [
+        "النسخ الجيني",
+        "نسخ الدنا",
+        "نسخ الحمض النووي",
+        "النسخ الوراثي"
+      ]
+    },
+    {
+      "topic_id": "BIO_TRANSLATION",
+      "aliases_en": [
+        "Translation of genetic information",
+        "mRNA translation",
+        "Protein synthesis",
+        "Protein translation"
+      ],
+      "aliases_ar": [
+        "الترجمة الجينية",
+        "ترجمة الرنا الرسول",
+        "تركيب البروتين",
+        "تصنيع البروتين",
+        "الترجمة الوراثية"
+      ]
+    },
+    {
+      "topic_id": "CALC_ABS_VALUE",
+      "aliases_en": [
+        "Absolute value function and equations",
+        "Absolute value",
+        "Absolute value function",
+        "Absolute value equations",
+        "Modulus function"
+      ],
+      "aliases_ar": [
+        "تابع القيمة المطلقة ومعادلاته",
+        "القيمة المطلقة",
+        "تابع القيمة المطلقة",
+        "دالة القيمة المطلقة",
+        "معادلات القيمة المطلقة"
+      ]
+    },
+    {
+      "topic_id": "CALC_ANTIDERIVATIVES",
+      "aliases_en": [
+        "Antiderivatives",
+        "Antiderivative",
+        "Indefinite integrals",
+        "Indefinite integration",
+        "Primitive functions"
+      ],
+      "aliases_ar": [
+        "الدوال الأصلية",
+        "التابع الأصلي",
+        "التوابع الأصلية",
+        "الدالة الأصلية",
+        "التكامل غير المحدد",
+        "التكاملات غير المحددة"
+      ]
+    },
+    {
+      "topic_id": "CALC_ARC_LENGTH",
+      "aliases_en": [
+        "Arc length",
+        "Curve length",
+        "Length of a curve",
+        "Arc length of a curve"
+      ],
+      "aliases_ar": [
+        "طول القوس",
+        "طول المنحني",
+        "طول قوس من منحن",
+        "حساب طول القوس"
+      ]
+    },
+    {
+      "topic_id": "CALC_AREA",
+      "aliases_en": [
+        "Area between curves",
+        "Area between two curves",
+        "Area under a curve",
+        "Plane areas by integration"
+      ],
+      "aliases_ar": [
+        "المساحة بين منحنيين",
+        "المساحة بين المنحنيات",
+        "المساحة تحت المنحني",
+        "المساحات المستوية",
+        "حساب المساحات بالتكامل"
+      ]
+    },
+    {
+      "topic_id": "CALC_ARITH_GEOM_SEQUENCES",
+      "aliases_en": [
+        "Arithmetic and geometric sequences",
+        "Arithmetic sequences",
+        "Geometric sequences",
+        "Arithmetic progression",
+        "Geometric progression"
+      ],
+      "aliases_ar": [
+        "المتتاليات الحسابية والهندسية",
+        "المتتالية الحسابية",
+        "المتتالية الهندسية",
+        "المتوالية الحسابية",
+        "المتوالية الهندسية",
+        "المتواليات العددية والهندسية"
+      ]
+    },
+    {
+      "topic_id": "CALC_ASYMPTOTIC_COMPARISON",
+      "aliases_en": [
+        "Asymptotic comparison of functions",
+        "Asymptotic equivalence",
+        "Equivalent functions near a point",
+        "Big O and little o comparison of functions",
+        "Landau notation",
+        "Negligible functions"
+      ],
+      "aliases_ar": [
+        "المقارنة التقاربية بين التوابع",
+        "مقارنة التوابع",
+        "تكافؤ التوابع",
+        "التوابع المتكافئة",
+        "التابع المهمل أمام تابع",
+        "رموز لاندو",
+        "تكافؤ تابعين"
+      ]
+    },
+    {
+      "topic_id": "CALC_CHAIN_RULE",
+      "aliases_en": [
+        "Single-variable chain rule",
+        "Derivative of a composite function",
+        "Differentiation of composite functions"
+      ],
+      "aliases_ar": [
+        "اشتقاق التابع المركب",
+        "مشتق التابع المركب",
+        "اشتقاق الدالة المركبة",
+        "قاعدة التسلسل في الاشتقاق"
+      ]
+    },
+    {
+      "topic_id": "CALC_COMPOSITION",
+      "aliases_en": [
+        "Composite functions",
+        "Function composition",
+        "Composition of functions",
+        "Composite function"
+      ],
+      "aliases_ar": [
+        "التوابع المركبة",
+        "تركيب التوابع",
+        "التابع المركب",
+        "تركيب الدوال",
+        "الدوال المركبة",
+        "الدالة المركبة"
+      ]
+    },
+    {
+      "topic_id": "CALC_CONCAVITY",
+      "aliases_en": [
+        "Concavity and asymptotes",
+        "Concavity",
+        "Asymptotes",
+        "Inflection points",
+        "Oblique asymptotes",
+        "Convexity of a graph"
+      ],
+      "aliases_ar": [
+        "التقعر والمقاربات",
+        "التقعر",
+        "المقاربات",
+        "الخطوط المقاربة",
+        "نقاط الانعطاف",
+        "المقارب المائل",
+        "التحدب والتقعر"
+      ]
+    },
+    {
+      "topic_id": "CALC_CONTINUITY",
+      "aliases_en": [
+        "Continuous functions",
+        "Continuity of functions of one variable",
+        "Single-variable continuity"
+      ],
+      "aliases_ar": [
+        "استمرار التوابع",
+        "التوابع المستمرة",
+        "الدوال المستمرة",
+        "استمرار الدوال"
+      ]
+    },
+    {
+      "topic_id": "CALC_CONVERGENCE",
+      "aliases_en": [
+        "Series convergence tests",
+        "Convergence tests",
+        "Tests for convergence of series",
+        "Series convergence",
+        "Ratio test",
+        "Root test",
+        "Comparison test for series",
+        "D'Alembert test",
+        "Alternating series test"
+      ],
+      "aliases_ar": [
+        "اختبارات تقارب المتسلسلات",
+        "معايير تقارب المتسلسلات",
+        "اختبارات التقارب",
+        "معيار دالمبير",
+        "معيار كوشي للمتسلسلات",
+        "اختبار النسبة",
+        "تقارب السلاسل"
+      ]
+    },
+    {
+      "topic_id": "CALC_CURVE_SKETCH",
+      "aliases_en": [
+        "Function graph analysis",
+        "Curve sketching",
+        "Graph sketching",
+        "Graphing functions with derivatives",
+        "Study of function variation"
+      ],
+      "aliases_ar": [
+        "دراسة الدالة ورسم منحناها",
+        "دراسة تحولات التابع",
+        "رسم المنحنيات",
+        "دراسة تغيرات التابع",
+        "رسم الخط البياني للتابع",
+        "دراسة تغيرات الدالة"
+      ]
+    },
+    {
+      "topic_id": "CALC_DEFINITE_INTEGRALS",
+      "aliases_en": [
+        "Definite integration",
+        "Definite integral",
+        "Definite integrals",
+        "Properties of definite integrals",
+        "Integration over an interval"
+      ],
+      "aliases_ar": [
+        "التكامل المحدد",
+        "التكاملات المحددة",
+        "خواص التكامل المحدد",
+        "التكامل المحدود"
+      ]
+    },
+    {
+      "topic_id": "CALC_DERIVATIVES",
+      "aliases_en": [
+        "Derivatives and tangents",
+        "Derivative",
+        "Derivatives",
+        "Differentiation rules",
+        "Tangent lines"
+      ],
+      "aliases_ar": [
+        "المشتقات والمماسات",
+        "المشتق",
+        "المشتقات",
+        "قواعد الاشتقاق",
+        "المماس",
+        "مشتق التابع"
+      ]
+    },
+    {
+      "topic_id": "CALC_DOMAIN",
+      "aliases_en": [
+        "Domain of a function",
+        "Function domain",
+        "Domain of definition",
+        "Natural domain of a function of one variable"
+      ],
+      "aliases_ar": [
+        "مجموعة تعريف التابع",
+        "مجال التابع",
+        "مجال الدالة",
+        "منطلق التابع",
+        "مجموعة تعريف الدالة"
+      ]
+    },
+    {
+      "topic_id": "CALC_EXTREMA",
+      "aliases_en": [
+        "Extrema in one variable",
+        "Single-variable extrema",
+        "Maxima and minima of a function of one variable",
+        "Local extrema",
+        "Single-variable optimization"
+      ],
+      "aliases_ar": [
+        "القيم القصوى لمتغير واحد",
+        "النهايات المحلية",
+        "القيم الحدية لتابع بمتحول واحد",
+        "القيم العظمى والصغرى لمتغير واحد",
+        "القيم القصوى المحلية",
+        "ذروة التابع وقاعه"
+      ]
+    },
+    {
+      "topic_id": "CALC_FINITE_EXPANSIONS",
+      "aliases_en": [
+        "Finite Taylor expansions",
+        "Limited expansion",
+        "Limited development",
+        "Finite expansion",
+        "Taylor polynomials",
+        "Taylor–Young expansion",
+        "Développement limité"
+      ],
+      "aliases_ar": [
+        "النشر المحدود",
+        "النشور المحدودة",
+        "نشر تايلور يونغ",
+        "كثير حدود تايلور",
+        "كثيرات حدود تايلور",
+        "المنشور المحدود",
+        "النشر القوي"
+      ]
+    },
+    {
+      "topic_id": "CALC_FTC",
+      "aliases_en": [
+        "Fundamental theorem of calculus",
+        "FTC",
+        "Newton–Leibniz formula",
+        "Newton–Leibniz theorem"
+      ],
+      "aliases_ar": [
+        "المبرهنة الأساسية للتفاضل والتكامل",
+        "النظرية الأساسية في التفاضل والتكامل",
+        "المبرهنة الأساسية في التحليل",
+        "علاقة نيوتن لايبنتز",
+        "دستور نيوتن لايبنتز"
+      ]
+    },
+    {
+      "topic_id": "CALC_FUNCTIONS",
+      "aliases_en": [
+        "Functions of one variable",
+        "Single-variable functions",
+        "Real functions",
+        "Elementary functions",
+        "Real-valued functions of a real variable",
+        "Mathematical functions"
+      ],
+      "aliases_ar": [
+        "دوال متغير واحد",
+        "التوابع بمتحول واحد",
+        "التوابع الحقيقية",
+        "الدوال الحقيقية",
+        "التوابع الأولية",
+        "التوابع الرياضية",
+        "الدوال الرياضية"
+      ]
+    },
+    {
+      "topic_id": "CALC_FUNCTION_CLASSES",
+      "aliases_en": [
+        "Differentiability classes and smooth functions",
+        "Smooth functions",
+        "Differentiability classes",
+        "Continuously differentiable functions",
+        "C^k functions"
+      ],
+      "aliases_ar": [
+        "صفوف التوابع والتوابع الصقيلة",
+        "التوابع الصقيلة",
+        "صفوف التوابع",
+        "الدوال الملساء",
+        "التوابع من الصف C^k",
+        "توابع قابلة للاشتقاق باستمرار"
+      ]
+    },
+    {
+      "topic_id": "CALC_FUNCTION_PROPERTIES",
+      "aliases_en": [
+        "Parity, periodicity, monotonicity and boundedness of functions",
+        "Even and odd functions",
+        "Periodic functions",
+        "Monotonic functions",
+        "Bounded functions",
+        "Function parity"
+      ],
+      "aliases_ar": [
+        "زوجية التوابع ودوريتها واطرادها ومحدوديتها",
+        "خواص التوابع",
+        "التابع الزوجي والتابع الفردي",
+        "التوابع الدورية",
+        "التوابع المطردة",
+        "التوابع المحدودة",
+        "خصائص الدوال"
+      ]
+    },
+    {
+      "topic_id": "CALC_HYPERBOLIC",
+      "aliases_en": [
+        "Hyperbolic and inverse hyperbolic functions",
+        "Hyperbolic functions",
+        "Inverse hyperbolic functions",
+        "sinh, cosh and tanh"
+      ],
+      "aliases_ar": [
+        "التوابع القطعية (الزائدية) والقطعية العكسية",
+        "التوابع القطعية",
+        "التوابع الزائدية",
+        "الدوال الزائدية",
+        "التوابع القطعية العكسية",
+        "الدوال الزائدية العكسية"
+      ]
+    },
+    {
+      "topic_id": "CALC_HYPERBOLIC_INTEGRALS",
+      "aliases_en": [
+        "Integrals of hyperbolic and exponential functions",
+        "Hyperbolic integrals",
+        "Integration of hyperbolic functions",
+        "Integration of exponential functions"
+      ],
+      "aliases_ar": [
+        "تكاملات التوابع القطعية والأسية",
+        "تكامل التوابع القطعية",
+        "تكامل التوابع الأسية",
+        "تكاملات الدوال الزائدية",
+        "تكامل الدوال القطعية والأسية"
+      ]
+    },
+    {
+      "topic_id": "CALC_IMPLICIT_DIFF",
+      "aliases_en": [
+        "Implicit differentiation",
+        "Implicit derivative",
+        "Differentiation of implicit functions"
+      ],
+      "aliases_ar": [
+        "الاشتقاق الضمني",
+        "اشتقاق التابع الضمني",
+        "المشتق الضمني",
+        "اشتقاق التوابع الضمنية"
+      ]
+    },
+    {
+      "topic_id": "CALC_IMPROPER",
+      "aliases_en": [
+        "Improper integration",
+        "Improper integrals",
+        "Improper integral",
+        "Convergence of improper integrals"
+      ],
+      "aliases_ar": [
+        "التكامل المعتل",
+        "التكاملات المعتلة",
+        "التكاملات الشاذة",
+        "التكامل الشاذ",
+        "التكامل غير الصحيح",
+        "التكاملات غير النظامية"
+      ]
+    },
+    {
+      "topic_id": "CALC_INTEGRAL_MVT",
+      "aliases_en": [
+        "Average value and mean value theorem for integrals",
+        "Mean value theorem for integrals",
+        "Average value of a function",
+        "Integral mean value theorem"
+      ],
+      "aliases_ar": [
+        "القيمة الوسطى للتكامل ومبرهنتها",
+        "مبرهنة القيمة الوسطى للتكاملات",
+        "القيمة المتوسطة للتابع",
+        "القيمة الوسطى لتابع",
+        "نظرية القيمة المتوسطة للتكامل"
+      ]
+    },
+    {
+      "topic_id": "CALC_INVERSE_FUNCTIONS",
+      "aliases_en": [
+        "Inverse functions",
+        "Inverse function",
+        "Inverse of a function",
+        "Derivative of an inverse function"
+      ],
+      "aliases_ar": [
+        "الدوال العكسية",
+        "التوابع العكسية",
+        "التابع العكسي",
+        "الدالة العكسية",
+        "مشتق التابع العكسي",
+        "التقابل العكسي"
+      ]
+    },
+    {
+      "topic_id": "CALC_INVERSE_SUBSTITUTION",
+      "aliases_en": [
+        "Inverse substitutions in integration",
+        "Inverse substitution",
+        "Trigonometric substitution",
+        "Inverse trigonometric substitution in integrals"
+      ],
+      "aliases_ar": [
+        "التعويضات العكسية في التكامل",
+        "التعويض العكسي",
+        "التعويض المثلثي",
+        "التعويضات المثلثية في التكامل"
+      ]
+    },
+    {
+      "topic_id": "CALC_IRRATIONAL_INTEGRALS",
+      "aliases_en": [
+        "Integration of irrational functions and Euler substitutions",
+        "Euler substitutions",
+        "Integration of irrational functions",
+        "Integrals with radicals"
+      ],
+      "aliases_ar": [
+        "تكامل التوابع الصماء وتحويلات أولر",
+        "تكامل التوابع الصماء",
+        "التكاملات الصماء",
+        "تحويلات أولر",
+        "تعويضات أويلر",
+        "تكامل الدوال الجذرية"
+      ]
+    },
+    {
+      "topic_id": "CALC_LHOPITAL",
+      "aliases_en": [
+        "Indeterminate limits and L'Hôpital's rule",
+        "L'Hopital's rule",
+        "L'Hospital's rule",
+        "L'Hôpital rule",
+        "Indeterminate forms"
+      ],
+      "aliases_ar": [
+        "حالات عدم التعيين وقاعدة لوبيتال",
+        "قاعدة لوبيتال",
+        "قاعدة أوبيتال",
+        "حالات عدم التعيين",
+        "إزالة عدم التعيين"
+      ]
+    },
+    {
+      "topic_id": "CALC_LIMITS",
+      "aliases_en": [
+        "Limit of a function",
+        "Limits of functions of one variable",
+        "Single-variable limits"
+      ],
+      "aliases_ar": [
+        "نهاية تابع",
+        "نهايات التوابع",
+        "نهاية الدالة",
+        "نهايات الدوال"
+      ]
+    },
+    {
+      "topic_id": "CALC_LINEAR_APPROX",
+      "aliases_en": [
+        "Linear approximation",
+        "Tangent line approximation",
+        "Linear approximation of one variable",
+        "First-order approximation",
+        "Differentials"
+      ],
+      "aliases_ar": [
+        "التقريب الخطي",
+        "التقريب بالمماس",
+        "التقريب من المرتبة الأولى",
+        "التقريب الخطي لتابع بمتحول واحد"
+      ]
+    },
+    {
+      "topic_id": "CALC_LOG",
+      "aliases_en": [
+        "Natural logarithm",
+        "Logarithmic function",
+        "Natural log",
+        "ln function",
+        "Logarithms"
+      ],
+      "aliases_ar": [
+        "اللوغاريتم الطبيعي",
+        "التابع اللوغاريتمي",
+        "اللوغاريتم النيبري",
+        "الدالة اللوغاريتمية",
+        "اللوغاريتمات",
+        "لوغاريتم طبيعي"
+      ]
+    },
+    {
+      "topic_id": "CALC_MACLAURIN",
+      "aliases_en": [
+        "Maclaurin series",
+        "Maclaurin expansion",
+        "Taylor series at zero",
+        "McLaurin series"
+      ],
+      "aliases_ar": [
+        "متسلسلات ماكلوران",
+        "متسلسلة ماكلوران",
+        "سلسلة ماكلوران",
+        "نشر ماكلوران",
+        "متسلسلات ماكلورين"
+      ]
+    },
+    {
+      "topic_id": "CALC_MVT",
+      "aliases_en": [
+        "Mean value theorem",
+        "MVT",
+        "Mean value theorem for derivatives",
+        "Rolle's theorem",
+        "Lagrange mean value theorem"
+      ],
+      "aliases_ar": [
+        "مبرهنة القيمة الوسطى",
+        "مبرهنة التزايدات المحدودة",
+        "مبرهنة رول",
+        "نظرية القيمة المتوسطة للمشتقات",
+        "نظرية رول",
+        "نظرية القيمة الوسطى"
+      ]
+    },
+    {
+      "topic_id": "CALC_PARTS",
+      "aliases_en": [
+        "Integration by parts",
+        "Partial integration",
+        "Integrating by parts"
+      ],
+      "aliases_ar": [
+        "التكامل بالتجزئة",
+        "التكامل بالأجزاء",
+        "المكاملة بالتجزئة",
+        "طريقة التجزئة في التكامل"
+      ]
+    },
+    {
+      "topic_id": "CALC_POLAR_LENGTH",
+      "aliases_en": [
+        "Polar arc length",
+        "Arc length in polar coordinates",
+        "Length of polar curves"
+      ],
+      "aliases_ar": [
+        "طول القوس بالإحداثيات القطبية",
+        "طول المنحني القطبي",
+        "طول القوس القطبي"
+      ]
+    },
+    {
+      "topic_id": "CALC_POWER_SERIES",
+      "aliases_en": [
+        "Power series",
+        "Power series expansion",
+        "Radius of convergence",
+        "Interval of convergence",
+        "Abel's theorem for power series"
+      ],
+      "aliases_ar": [
+        "المتسلسلات القوّية",
+        "متسلسلات القوى",
+        "متسلسلة القوى",
+        "سلاسل القوى",
+        "نصف قطر التقارب",
+        "مجال التقارب",
+        "متسلسلات القوى الصحيحة"
+      ]
+    },
+    {
+      "topic_id": "CALC_RATIONAL",
+      "aliases_en": [
+        "Integration of rational functions",
+        "Partial fractions",
+        "Integration by partial fractions",
+        "Partial fraction decomposition",
+        "Integrals of rational functions"
+      ],
+      "aliases_ar": [
+        "تكامل الدوال الكسرية",
+        "تفريق الكسور",
+        "التكامل بتفريق الكسور",
+        "تكامل الكسور العادية",
+        "تكامل التوابع الكسرية",
+        "الكسور الجزئية"
+      ]
+    },
+    {
+      "topic_id": "CALC_REDUCTION_FORMULAS",
+      "aliases_en": [
+        "Integration by reduction formulas",
+        "Reduction formulas",
+        "Recursive integration formulas",
+        "Reduction formulae"
+      ],
+      "aliases_ar": [
+        "التكامل بالتدريج",
+        "صيغ الاختزال في التكامل",
+        "التكامل التدريجي",
+        "دساتير التدريج",
+        "التكامل بالاختزال"
+      ]
+    },
+    {
+      "topic_id": "CALC_RELATED_RATES",
+      "aliases_en": [
+        "Related rates",
+        "Related rates problems",
+        "Related rates of change"
+      ],
+      "aliases_ar": [
+        "معدلات التغير المرتبطة",
+        "المعدلات المرتبطة",
+        "المعدلات الزمنية المرتبطة",
+        "مسائل المعدلات المرتبطة"
+      ]
+    },
+    {
+      "topic_id": "CALC_REV_SURFACE",
+      "aliases_en": [
+        "Surface area of revolution",
+        "Surface of revolution",
+        "Area of a surface of revolution"
+      ],
+      "aliases_ar": [
+        "مساحة السطح الدوراني",
+        "السطوح الدورانية",
+        "مساحة السطوح الدورانية",
+        "سطح الدوران"
+      ]
+    },
+    {
+      "topic_id": "CALC_REV_VOLUME",
+      "aliases_en": [
+        "Volume of a solid of revolution",
+        "Volumes of revolution",
+        "Solids of revolution",
+        "Disk and shell methods"
+      ],
+      "aliases_ar": [
+        "حجم الجسم الدوراني",
+        "حجم المجسمات الدورانية",
+        "حجوم الدوران",
+        "المجسمات الدورانية",
+        "الحجوم الدورانية"
+      ]
+    },
+    {
+      "topic_id": "CALC_RIEMANN",
+      "aliases_en": [
+        "Riemann sums",
+        "Riemann sum",
+        "Riemann integral sums"
+      ],
+      "aliases_ar": [
+        "مجاميع ريمان",
+        "مجموع ريمان",
+        "مجاميع ريمان التكاملية"
+      ]
+    },
+    {
+      "topic_id": "CALC_SEQUENCES",
+      "aliases_en": [
+        "Sequences",
+        "Sequence",
+        "Number sequences",
+        "Numerical sequences",
+        "Infinite sequences"
+      ],
+      "aliases_ar": [
+        "المتتاليات",
+        "المتتالية",
+        "المتتاليات العددية",
+        "المتواليات",
+        "المتتابعات"
+      ]
+    },
+    {
+      "topic_id": "CALC_SEQUENCE_LIMITS",
+      "aliases_en": [
+        "Convergence and limits of sequences",
+        "Limit of a sequence",
+        "Convergence of sequences",
+        "Convergent sequences",
+        "Sequence convergence"
+      ],
+      "aliases_ar": [
+        "تقارب المتتاليات ونهاياتها",
+        "نهاية متتالية",
+        "تقارب المتتاليات",
+        "نهايات المتتاليات",
+        "المتتاليات المتقاربة"
+      ]
+    },
+    {
+      "topic_id": "CALC_SERIES",
+      "aliases_en": [
+        "Infinite series",
+        "Numerical series",
+        "Series of numbers",
+        "Infinite sums",
+        "Geometric series"
+      ],
+      "aliases_ar": [
+        "المتسلسلات اللانهائية",
+        "المتسلسلات العددية",
+        "السلاسل العددية",
+        "السلاسل اللانهائية",
+        "المتسلسلة الهندسية",
+        "المتسلسلات غير المنتهية"
+      ]
+    },
+    {
+      "topic_id": "CALC_SIGMA_NOTATION",
+      "aliases_en": [
+        "Finite sums and sigma notation",
+        "Sigma notation",
+        "Summation notation",
+        "Finite sums",
+        "Sums and sigma notation"
+      ],
+      "aliases_ar": [
+        "المجاميع المنتهية ورمز سيغما",
+        "رمز المجموع",
+        "رمز سيغما للمجموع",
+        "المجاميع المنتهية"
+      ]
+    },
+    {
+      "topic_id": "CALC_SUBSTITUTION",
+      "aliases_en": [
+        "Integration by substitution",
+        "u-substitution",
+        "Substitution method for integrals",
+        "Integration by change of variable in one variable"
+      ],
+      "aliases_ar": [
+        "التكامل بالتبديل",
+        "التكامل بالتعويض",
+        "طريقة تغيير المتحول",
+        "التكامل بتغيير المتحول",
+        "المكاملة بالتعويض"
+      ]
+    },
+    {
+      "topic_id": "CALC_TAYLOR",
+      "aliases_en": [
+        "Taylor series",
+        "Taylor series expansion",
+        "Taylor series representation"
+      ],
+      "aliases_ar": [
+        "متسلسلات تايلور",
+        "متسلسلة تايلور",
+        "سلسلة تايلور",
+        "سلاسل تايلور",
+        "منشور تايلور اللانهائي"
+      ]
+    },
+    {
+      "topic_id": "CALC_TAYLOR_REMAINDER",
+      "aliases_en": [
+        "Taylor remainder and approximation error",
+        "Taylor remainder",
+        "Lagrange remainder",
+        "Taylor approximation error",
+        "Taylor's theorem with remainder"
+      ],
+      "aliases_ar": [
+        "باقي تايلور وخطأ التقريب",
+        "باقي تايلور",
+        "باقي لاغرانج",
+        "خطأ التقريب بكثير حدود تايلور",
+        "باقي النشر"
+      ]
+    },
+    {
+      "topic_id": "CALC_TRANSCENDENTAL",
+      "aliases_en": [
+        "Exponential and inverse trigonometric functions",
+        "Exponential functions",
+        "Exponential function",
+        "Inverse trigonometric functions",
+        "Arcsine, arccosine and arctangent"
+      ],
+      "aliases_ar": [
+        "الدوال الأسية والمثلثية العكسية",
+        "التابع الأسي",
+        "التوابع الأسية",
+        "الدالة الأسية",
+        "التوابع المثلثية العكسية",
+        "الدوال المثلثية العكسية"
+      ]
+    },
+    {
+      "topic_id": "CALC_TRIG_FUNCTIONS",
+      "aliases_en": [
+        "Trigonometric functions",
+        "Trigonometry",
+        "Sine and cosine functions",
+        "Trig functions",
+        "Trigonometric identities"
+      ],
+      "aliases_ar": [
+        "التوابع المثلثية",
+        "الدوال المثلثية",
+        "النسب المثلثية",
+        "المثلثات",
+        "المتطابقات المثلثية",
+        "التابع المثلثي"
+      ]
+    },
+    {
+      "topic_id": "CALC_TRIG_INTEGRALS",
+      "aliases_en": [
+        "Trigonometric integrals",
+        "Integration of trigonometric functions",
+        "Integrals of trigonometric functions",
+        "Weierstrass substitution"
+      ],
+      "aliases_ar": [
+        "تكاملات التوابع المثلثية",
+        "تكامل التوابع المثلثية",
+        "التكاملات المثلثية",
+        "تكاملات الدوال المثلثية",
+        "تكامل الدوال المثلثية"
+      ]
+    },
+    {
+      "topic_id": "CAREER_COMM",
+      "aliases_en": [
+        "Social communication",
+        "Interpersonal communication",
+        "Social communication skills"
+      ],
+      "aliases_ar": [
+        "التواصل الاجتماعي",
+        "مهارات التواصل",
+        "مهارات التواصل الاجتماعي",
+        "التواصل بين الأشخاص"
+      ]
+    },
+    {
+      "topic_id": "CAREER_COVER",
+      "aliases_en": [
+        "Cover letters",
+        "Cover letter",
+        "Cover letter writing",
+        "Job application letter"
+      ],
+      "aliases_ar": [
+        "خطابات التقديم",
+        "رسالة التغطية",
+        "رسالة التقديم",
+        "خطاب التقديم",
+        "رسالة طلب وظيفة"
+      ]
+    },
+    {
+      "topic_id": "CAREER_CV",
+      "aliases_en": [
+        "Résumé writing",
+        "CV writing",
+        "Resume writing",
+        "Curriculum vitae",
+        "Writing a CV"
+      ],
+      "aliases_ar": [
+        "كتابة السيرة الذاتية",
+        "السيرة الذاتية",
+        "إعداد السيرة الذاتية",
+        "كتابة CV"
+      ]
+    },
+    {
+      "topic_id": "CAREER_INTERVIEW",
+      "aliases_en": [
+        "Interview preparation",
+        "Job interviews",
+        "Job interview skills",
+        "Employment interview preparation"
+      ],
+      "aliases_ar": [
+        "التحضير للمقابلات",
+        "مقابلات العمل",
+        "مقابلة العمل",
+        "مهارات مقابلة التوظيف",
+        "الاستعداد لمقابلة العمل"
+      ]
+    },
+    {
+      "topic_id": "CAREER_NETWORK",
+      "aliases_en": [
+        "Online professional networking",
+        "Professional networking",
+        "LinkedIn networking",
+        "Online career networking"
+      ],
+      "aliases_ar": [
+        "بناء شبكة علاقات مهنية إلكترونية",
+        "التشبيك المهني",
+        "شبكة العلاقات المهنية",
+        "بناء العلاقات المهنية عبر الإنترنت"
+      ]
+    },
+    {
+      "topic_id": "CAREER_PATH",
+      "aliases_en": [
+        "Career planning",
+        "Career path planning",
+        "Career development planning",
+        "Career goals"
+      ],
+      "aliases_ar": [
+        "التخطيط للمسار المهني",
+        "تخطيط المسار المهني",
+        "التخطيط المهني",
+        "تطوير المسار المهني"
+      ]
+    },
+    {
+      "topic_id": "CAREER_RESOURCES",
+      "aliases_en": [
+        "Campus career services",
+        "University career center",
+        "Career services",
+        "Campus career center"
+      ],
+      "aliases_ar": [
+        "خدمات التوجيه المهني الجامعية",
+        "مركز التوجيه المهني",
+        "خدمات الإرشاد المهني",
+        "مركز المهن في الجامعة"
+      ]
+    },
+    {
+      "topic_id": "CAREER_SEARCH",
+      "aliases_en": [
+        "Job search",
+        "Job hunting",
+        "Job search strategies",
+        "Finding employment"
+      ],
+      "aliases_ar": [
+        "البحث عن فرص عمل",
+        "البحث عن عمل",
+        "البحث عن وظيفة",
+        "استراتيجيات البحث عن عمل"
+      ]
+    },
+    {
+      "topic_id": "CAREER_SELF",
+      "aliases_en": [
+        "Self-assessment",
+        "Career self-assessment",
+        "Self-evaluation of strengths and interests"
+      ],
+      "aliases_ar": [
+        "التقييم الذاتي",
+        "تقييم الذات",
+        "التقييم الذاتي المهني",
+        "معرفة نقاط القوة والضعف"
+      ]
+    },
+    {
+      "topic_id": "CAREER_SPEECH",
+      "aliases_en": [
+        "Speech and body language",
+        "Public speaking",
+        "Body language",
+        "Nonverbal communication"
+      ],
+      "aliases_ar": [
+        "الإلقاء ولغة الجسد",
+        "لغة الجسد",
+        "فن الإلقاء",
+        "التحدث أمام الجمهور",
+        "التواصل غير اللفظي"
+      ]
+    },
+    {
+      "topic_id": "CIR_AC",
+      "aliases_en": [
+        "Alternating current",
+        "AC",
+        "AC circuits",
+        "Alternating voltage",
+        "AC current"
+      ],
+      "aliases_ar": [
+        "التيار المتناوب",
+        "دارات التيار المتناوب",
+        "الجهد المتناوب",
+        "التيار المتردد",
+        "دوائر التيار المتردد"
+      ]
+    },
+    {
+      "topic_id": "CIR_BASICS",
+      "aliases_en": [
+        "Circuit fundamentals",
+        "Electric circuits",
+        "Electrical circuit basics",
+        "DC circuits",
+        "Direct current circuits"
+      ],
+      "aliases_ar": [
+        "أساسيات الدارات الكهربائية",
+        "الدارات الكهربائية",
+        "الدوائر الكهربائية",
+        "مبادئ الدارات الكهربائية",
+        "دارات التيار المستمر",
+        "الدارة الكهربائية"
+      ]
+    },
+    {
+      "topic_id": "CIR_BJT",
+      "aliases_en": [
+        "Bipolar junction transistors",
+        "BJT",
+        "Bipolar transistor",
+        "NPN and PNP transistors",
+        "BJT transistor"
+      ],
+      "aliases_ar": [
+        "الترانزستور ثنائي القطبية",
+        "ترانزستور BJT",
+        "الترانزستور ثنائي الوصلة",
+        "الترانزستور القطبي",
+        "ترانزستور NPN",
+        "ترانزستور PNP"
+      ]
+    },
+    {
+      "topic_id": "CIR_CURRENT",
+      "aliases_en": [
+        "Electric current",
+        "Current intensity",
+        "Amperage",
+        "Flow of electric charge"
+      ],
+      "aliases_ar": [
+        "التيار الكهربائي",
+        "شدة التيار",
+        "شدة التيار الكهربائي",
+        "تيار كهربائي"
+      ]
+    },
+    {
+      "topic_id": "CIR_DIODES",
+      "aliases_en": [
+        "P–N junction and diode circuits",
+        "Diode",
+        "Diodes",
+        "P-N junction",
+        "PN junction",
+        "Diode circuits",
+        "Forward and reverse bias"
+      ],
+      "aliases_ar": [
+        "الوصلة P-N ودارات الديود",
+        "الديود",
+        "الثنائي نصف الناقل",
+        "الصمام الثنائي",
+        "الوصلة الثنائية",
+        "دارات الديود",
+        "الانحياز الأمامي والعكسي"
+      ]
+    },
+    {
+      "topic_id": "CIR_DIVIDERS",
+      "aliases_en": [
+        "Voltage and current dividers",
+        "Voltage divider",
+        "Current divider",
+        "Voltage divider rule",
+        "Current divider rule"
+      ],
+      "aliases_ar": [
+        "مقسم الجهد ومقسم التيار",
+        "مقسم الجهد",
+        "مقسم التيار",
+        "مجزئ الجهد",
+        "مجزئ التيار",
+        "قاسم الجهد",
+        "قاسم التيار"
+      ]
+    },
+    {
+      "topic_id": "CIR_INDUCTORS",
+      "aliases_en": [
+        "Inductors in circuits",
+        "Inductor",
+        "Inductors",
+        "Coils in circuits",
+        "Inductors in series and parallel"
+      ],
+      "aliases_ar": [
+        "الوشائع في الدارات",
+        "الوشيعة",
+        "الوشائع",
+        "الملف الحثي",
+        "المحث",
+        "المحاثات في الدارات",
+        "وصل الوشائع"
+      ]
+    },
+    {
+      "topic_id": "CIR_KIRCHHOFF",
+      "aliases_en": [
+        "Kirchhoff's current and voltage laws",
+        "Kirchhoff's laws",
+        "Kirchhoff laws",
+        "KCL",
+        "KVL",
+        "Kirchhoff's current law",
+        "Kirchhoff's voltage law"
+      ],
+      "aliases_ar": [
+        "قانونا كيرشوف للتيار والجهد",
+        "قانونا كيرشوف",
+        "قوانين كيرشوف",
+        "قانون كيرشوف للتيارات",
+        "قانون كيرشوف للجهود",
+        "قانون العقد",
+        "قانون الحلقات"
+      ]
+    },
+    {
+      "topic_id": "CIR_NORTON",
+      "aliases_en": [
+        "Norton's theorem",
+        "Norton equivalent",
+        "Norton equivalent circuit",
+        "Norton theorem"
+      ],
+      "aliases_ar": [
+        "نظرية نورتن",
+        "مبرهنة نورتن",
+        "مكافئ نورتن",
+        "دارة نورتن المكافئة",
+        "نظرية نورتون"
+      ]
+    },
+    {
+      "topic_id": "CIR_OHM",
+      "aliases_en": [
+        "Ohm's law",
+        "Ohms law",
+        "Ohm law",
+        "Voltage-current-resistance relation"
+      ],
+      "aliases_ar": [
+        "قانون أوم",
+        "قانون اوم",
+        "علاقة أوم"
+      ]
+    },
+    {
+      "topic_id": "CIR_OPEN_SHORT",
+      "aliases_en": [
+        "Open and short circuits",
+        "Open circuit",
+        "Short circuit",
+        "Open-circuit and short-circuit"
+      ],
+      "aliases_ar": [
+        "الدارة المفتوحة والدارة المقصورة",
+        "الدارة المفتوحة",
+        "الدارة المقصورة",
+        "القصر الكهربائي",
+        "دارة القصر",
+        "الدائرة المفتوحة ودائرة القصر"
+      ]
+    },
+    {
+      "topic_id": "CIR_POWER",
+      "aliases_en": [
+        "Power in resistive circuits",
+        "Electric power",
+        "Electrical power",
+        "Power dissipation in resistors"
+      ],
+      "aliases_ar": [
+        "الاستطاعة في الدارات الأومية",
+        "الاستطاعة الكهربائية",
+        "القدرة الكهربائية",
+        "الاستطاعة المبددة في المقاومة"
+      ]
+    },
+    {
+      "topic_id": "CIR_RC",
+      "aliases_en": [
+        "Source-free RC circuits",
+        "RC circuit",
+        "RC circuits",
+        "Natural response of an RC circuit",
+        "Capacitor discharge"
+      ],
+      "aliases_ar": [
+        "دارات RC بدون منبع",
+        "دارة RC",
+        "دارات RC",
+        "تفريغ المكثفة",
+        "الدارة ذات المقاومة والمكثفة"
+      ]
+    },
+    {
+      "topic_id": "CIR_RESISTANCE",
+      "aliases_en": [
+        "Resistance",
+        "Electrical resistance",
+        "Electric resistance",
+        "Resistor",
+        "Resistors"
+      ],
+      "aliases_ar": [
+        "المقاومة الكهربائية",
+        "المقاومة الأومية",
+        "المقاومات الكهربائية",
+        "المقاوم",
+        "مقاومة كهربائية"
+      ]
+    },
+    {
+      "topic_id": "CIR_RL",
+      "aliases_en": [
+        "Source-free RL circuits",
+        "RL circuit",
+        "RL circuits",
+        "Natural response of an RL circuit"
+      ],
+      "aliases_ar": [
+        "دارات RL بدون منبع",
+        "دارة RL",
+        "دارات RL",
+        "الدارة ذات المقاومة والوشيعة"
+      ]
+    },
+    {
+      "topic_id": "CIR_SEMICONDUCTORS",
+      "aliases_en": [
+        "Semiconductors and doping",
+        "Semiconductors",
+        "Semiconductor",
+        "Semiconductor doping",
+        "N-type and P-type semiconductors"
+      ],
+      "aliases_ar": [
+        "أنصاف النواقل والإشابة",
+        "أنصاف النواقل",
+        "أشباه الموصلات",
+        "نصف الناقل",
+        "الإشابة",
+        "التطعيم في أشباه الموصلات"
+      ]
+    },
+    {
+      "topic_id": "CIR_SERIES_PARALLEL",
+      "aliases_en": [
+        "Series and parallel resistor networks",
+        "Resistors in series and parallel",
+        "Equivalent resistance",
+        "Series circuits",
+        "Parallel circuits"
+      ],
+      "aliases_ar": [
+        "وصل المقاومات على التسلسل والتفرع",
+        "المقاومة المكافئة",
+        "الوصل على التسلسل",
+        "الوصل على التفرع",
+        "المقاومات على التوالي والتوازي",
+        "توصيل المقاومات"
+      ]
+    },
+    {
+      "topic_id": "CIR_SOURCES",
+      "aliases_en": [
+        "Connection of voltage and current sources",
+        "Voltage sources",
+        "Current sources",
+        "Sources in series and parallel"
+      ],
+      "aliases_ar": [
+        "وصل منابع الجهد والتيار",
+        "منابع الجهد",
+        "منابع التيار",
+        "مصادر الجهد",
+        "مصادر التيار",
+        "وصل المنابع"
+      ]
+    },
+    {
+      "topic_id": "CIR_SOURCE_TRANSFORMATION",
+      "aliases_en": [
+        "Source transformation",
+        "Source transformations",
+        "Voltage-to-current source conversion",
+        "Source conversion"
+      ],
+      "aliases_ar": [
+        "تحويل المنابع",
+        "تحويل المصادر",
+        "تحويل منبع الجهد إلى منبع تيار",
+        "تحويل المصدر"
+      ]
+    },
+    {
+      "topic_id": "CIR_SUPERPOSITION",
+      "aliases_en": [
+        "Superposition theorem",
+        "Superposition theorem in circuits",
+        "Superposition method for circuits"
+      ],
+      "aliases_ar": [
+        "نظرية التراكب",
+        "مبرهنة التراكب",
+        "نظرية التراكب في الدارات",
+        "طريقة التراكب في الدارات"
+      ]
+    },
+    {
+      "topic_id": "CIR_THEVENIN",
+      "aliases_en": [
+        "Thévenin's theorem",
+        "Thevenin equivalent",
+        "Thevenin equivalent circuit",
+        "Thevenin theorem"
+      ],
+      "aliases_ar": [
+        "نظرية ثيفنين",
+        "مبرهنة ثيفنين",
+        "نظرية تيفنن",
+        "مكافئ ثيفنين",
+        "دارة ثيفنين المكافئة",
+        "نظرية ثفنن"
+      ]
+    },
+    {
+      "topic_id": "CS_ANALOG",
+      "aliases_en": [
+        "Analog computation",
+        "Analog computing",
+        "Analogue computation",
+        "Analog computers"
+      ],
+      "aliases_ar": [
+        "الحوسبة التماثلية",
+        "الحوسبة التناظرية",
+        "الحاسوب التماثلي",
+        "الحاسوب التناظري"
+      ]
+    },
+    {
+      "topic_id": "CS_BINARY_ARITHMETIC",
+      "aliases_en": [
+        "Binary arithmetic and complements",
+        "Binary arithmetic",
+        "Two's complement",
+        "One's complement",
+        "Binary addition and subtraction"
+      ],
+      "aliases_ar": [
+        "العمليات الحسابية الثنائية والمتممات",
+        "الحساب الثنائي",
+        "المتمم الثنائي",
+        "المتمم الأحادي",
+        "الجمع والطرح الثنائي",
+        "المتمم إلى اثنين"
+      ]
+    },
+    {
+      "topic_id": "CS_BINARY_REP",
+      "aliases_en": [
+        "Binary encoding of values",
+        "Binary representation",
+        "Binary encoding",
+        "Bit representation of values"
+      ],
+      "aliases_ar": [
+        "التمثيل الثنائي للقيم",
+        "التمثيل الثنائي",
+        "الترميز الثنائي",
+        "تمثيل القيم بالبتات"
+      ]
+    },
+    {
+      "topic_id": "CS_BOOT",
+      "aliases_en": [
+        "BIOS and boot process",
+        "BIOS",
+        "Boot process",
+        "Booting",
+        "Computer startup process"
+      ],
+      "aliases_ar": [
+        "نظام BIOS وعملية الإقلاع",
+        "الإقلاع",
+        "إقلاع الحاسوب",
+        "عملية الإقلاع",
+        "نظام الدخل والخرج الأساسي"
+      ]
+    },
+    {
+      "topic_id": "CS_BUSES",
+      "aliases_en": [
+        "System buses",
+        "Computer buses",
+        "Data bus",
+        "Address bus",
+        "Control bus"
+      ],
+      "aliases_ar": [
+        "مسارات نقل المعلومات في الحاسوب",
+        "النواقل في الحاسوب",
+        "مسارات النقل",
+        "ناقل المعطيات",
+        "ناقل العناوين",
+        "ناقل البيانات",
+        "مسرى المعطيات"
+      ]
+    },
+    {
+      "topic_id": "CS_CHARACTER_IMAGE_ENCODING",
+      "aliases_en": [
+        "Character, BCD and image encoding",
+        "Character encoding",
+        "ASCII",
+        "Unicode",
+        "Binary-coded decimal",
+        "Image encoding"
+      ],
+      "aliases_ar": [
+        "ترميز المحارف وBCD والصور",
+        "ترميز المحارف",
+        "ترميز الأحرف",
+        "ترميز الصور",
+        "ترميز ASCII",
+        "ترميز يونيكود",
+        "ترميز BCD"
+      ]
+    },
+    {
+      "topic_id": "CS_COMPRESSION",
+      "aliases_en": [
+        "Data compression",
+        "Compression",
+        "Lossless and lossy compression",
+        "File compression"
+      ],
+      "aliases_ar": [
+        "ضغط المعلومات",
+        "ضغط البيانات",
+        "ضغط المعطيات",
+        "ضغط الملفات",
+        "الضغط مع فقد وبدون فقد"
+      ]
+    },
+    {
+      "topic_id": "CS_COMPUTER_TYPES",
+      "aliases_en": [
+        "Types of computers",
+        "Computer types",
+        "Classification of computers",
+        "Categories of computers"
+      ],
+      "aliases_ar": [
+        "أنواع الحواسيب",
+        "تصنيف الحواسيب",
+        "أنواع الحاسوب",
+        "أصناف الحواسيب"
+      ]
+    },
+    {
+      "topic_id": "CS_DATA_REP",
+      "aliases_en": [
+        "Data representation",
+        "Representation of data",
+        "Data representation in computers"
+      ],
+      "aliases_ar": [
+        "تمثيل البيانات",
+        "تمثيل المعطيات",
+        "تمثيل البيانات في الحاسوب",
+        "تمثيل المعلومات داخل الحاسوب"
+      ]
+    },
+    {
+      "topic_id": "CS_DIGITAL",
+      "aliases_en": [
+        "Digital computation",
+        "Digital computing",
+        "Digital computers"
+      ],
+      "aliases_ar": [
+        "الحوسبة الرقمية",
+        "الحاسوب الرقمي",
+        "الحوسبة بالقيم المتقطعة"
+      ]
+    },
+    {
+      "topic_id": "CS_DIGITIZATION",
+      "aliases_en": [
+        "Analog-to-digital conversion of data",
+        "Digitization",
+        "Digitisation",
+        "Analog-to-digital conversion",
+        "A/D conversion",
+        "Sampling and quantization"
+      ],
+      "aliases_ar": [
+        "تحويل المعطيات من الشكل التماثلي إلى الرقمي",
+        "التحويل التماثلي الرقمي",
+        "الرقمنة",
+        "التقطيع والتكميم",
+        "تحويل الإشارة التماثلية إلى رقمية"
+      ]
+    },
+    {
+      "topic_id": "CS_ERROR_DETECTION",
+      "aliases_en": [
+        "Parity-based error detection",
+        "Parity bit",
+        "Parity check",
+        "Error detection with parity"
+      ],
+      "aliases_ar": [
+        "كشف الأخطاء بخانة التدقيق",
+        "بت التدقيق",
+        "خانة التدقيق",
+        "كشف الأخطاء",
+        "بت الازدواجية",
+        "بت التكافؤ"
+      ]
+    },
+    {
+      "topic_id": "CS_ETHICS",
+      "aliases_en": [
+        "Ethics in programming",
+        "Computing ethics",
+        "Software ethics",
+        "Programming ethics",
+        "Computer ethics"
+      ],
+      "aliases_ar": [
+        "أخلاقيات البرمجة",
+        "أخلاقيات الحوسبة",
+        "أخلاقيات البرمجيات",
+        "أخلاقيات المهنة البرمجية",
+        "أخلاقيات المعلوماتية"
+      ]
+    },
+    {
+      "topic_id": "CS_FLOATING_POINT",
+      "aliases_en": [
+        "Fixed-point and floating-point representation",
+        "Floating point",
+        "Fixed point representation",
+        "Floating-point numbers",
+        "IEEE 754"
+      ],
+      "aliases_ar": [
+        "تمثيل الأعداد بالفاصلة الثابتة والعائمة",
+        "الفاصلة العائمة",
+        "الفاصلة الثابتة",
+        "النقطة العائمة",
+        "تمثيل الأعداد الحقيقية",
+        "الأعداد ذات الفاصلة العائمة"
+      ]
+    },
+    {
+      "topic_id": "CS_HARVARD",
+      "aliases_en": [
+        "Harvard architecture",
+        "Harvard model",
+        "Harvard computer architecture"
+      ],
+      "aliases_ar": [
+        "معمارية هارفارد",
+        "بنية هارفارد",
+        "معمارية هارفرد",
+        "نموذج هارفارد"
+      ]
+    },
+    {
+      "topic_id": "CS_HISTORY",
+      "aliases_en": [
+        "Computer generations and history",
+        "History of computers",
+        "Computer history",
+        "Generations of computers",
+        "History of computing"
+      ],
+      "aliases_ar": [
+        "أجيال الحواسيب وتاريخها",
+        "تاريخ الحاسوب",
+        "أجيال الحاسوب",
+        "تطور الحواسيب",
+        "تاريخ الحوسبة"
+      ]
+    },
+    {
+      "topic_id": "CS_INSTRUCTION_CYCLE",
+      "aliases_en": [
+        "Instruction execution cycle",
+        "Fetch-decode-execute cycle",
+        "Instruction cycle",
+        "Machine cycle"
+      ],
+      "aliases_ar": [
+        "دورة تنفيذ التعليمة",
+        "دورة التعليمة",
+        "دورة الجلب والتنفيذ",
+        "جلب التعليمات وفك ترميزها وتنفيذها"
+      ]
+    },
+    {
+      "topic_id": "CS_INTERRUPTS_DMA",
+      "aliases_en": [
+        "Interrupts and direct memory access",
+        "Interrupts",
+        "Direct memory access",
+        "DMA",
+        "Hardware interrupts"
+      ],
+      "aliases_ar": [
+        "المقاطعات والدخول المباشر إلى الذاكرة",
+        "المقاطعات",
+        "مقاطعات المعالج",
+        "الوصول المباشر إلى الذاكرة",
+        "النفاذ المباشر إلى الذاكرة"
+      ]
+    },
+    {
+      "topic_id": "CS_LANG_PROCESSORS",
+      "aliases_en": [
+        "Language processors",
+        "Language translators",
+        "Compilers, interpreters and assemblers",
+        "Programming language translators"
+      ],
+      "aliases_ar": [
+        "معالجات لغات البرمجة",
+        "مترجمات لغات البرمجة",
+        "المترجمات والمفسرات",
+        "برامج الترجمة",
+        "المجمع والمترجم والمفسر"
+      ]
+    },
+    {
+      "topic_id": "CS_LAW",
+      "aliases_en": [
+        "Legal issues in software",
+        "Software law",
+        "Legal aspects of software",
+        "Computer law"
+      ],
+      "aliases_ar": [
+        "المسائل القانونية للبرمجيات",
+        "قانون البرمجيات",
+        "القضايا القانونية للبرمجيات",
+        "الجوانب القانونية للبرمجيات"
+      ]
+    },
+    {
+      "topic_id": "CS_LINUX",
+      "aliases_en": [
+        "Linux command line",
+        "Linux shell",
+        "Linux commands",
+        "Linux terminal"
+      ],
+      "aliases_ar": [
+        "سطر أوامر لينكس",
+        "أوامر لينكس",
+        "طرفية لينكس",
+        "صدفة لينكس",
+        "سطر الأوامر في لينكس"
+      ]
+    },
+    {
+      "topic_id": "CS_MEMORY",
+      "aliases_en": [
+        "Main memory and cache",
+        "Main memory",
+        "Cache memory",
+        "RAM and ROM",
+        "Random access memory",
+        "Primary memory"
+      ],
+      "aliases_ar": [
+        "الذاكرة الرئيسية والذاكرة المخبئية",
+        "الذاكرة الرئيسية",
+        "الذاكرة المخبئية",
+        "ذاكرة الوصول العشوائي",
+        "الذاكرة الخبيئة",
+        "ذاكرة الكاش",
+        "ذاكرة القراءة فقط"
+      ]
+    },
+    {
+      "topic_id": "CS_NUMBER_SYSTEMS",
+      "aliases_en": [
+        "Number systems and base conversion",
+        "Number systems",
+        "Base conversion",
+        "Numeral systems",
+        "Binary, octal and hexadecimal"
+      ],
+      "aliases_ar": [
+        "أنظمة العد والتحويل بينها",
+        "أنظمة العد",
+        "أنظمة التعداد",
+        "النظام الثنائي",
+        "التحويل بين أنظمة العد",
+        "النظم العددية",
+        "النظام الست عشري"
+      ]
+    },
+    {
+      "topic_id": "CS_ORGANIZATION",
+      "aliases_en": [
+        "Computer organization",
+        "Structure of a computer",
+        "Computer structure",
+        "Functional units of a computer"
+      ],
+      "aliases_ar": [
+        "تنظيم الحاسوب",
+        "بنية الحاسوب",
+        "تنظيم الحواسيب",
+        "مكونات الحاسوب الوظيفية"
+      ]
+    },
+    {
+      "topic_id": "CS_OS",
+      "aliases_en": [
+        "Operating systems",
+        "Operating system",
+        "OS"
+      ],
+      "aliases_ar": [
+        "نظم التشغيل",
+        "نظام التشغيل",
+        "أنظمة التشغيل",
+        "أساسيات نظم التشغيل"
+      ]
+    },
+    {
+      "topic_id": "CS_PERFORMANCE",
+      "aliases_en": [
+        "Computer performance factors",
+        "Computer performance",
+        "Processor performance",
+        "Clock speed and cores"
+      ],
+      "aliases_ar": [
+        "العوامل المؤثرة في أداء الحاسوب",
+        "أداء الحاسوب",
+        "أداء المعالج",
+        "سرعة الحاسوب",
+        "تردد المعالج"
+      ]
+    },
+    {
+      "topic_id": "CS_REGISTERS",
+      "aliases_en": [
+        "CPU registers",
+        "Processor registers",
+        "Registers",
+        "Program counter and instruction register"
+      ],
+      "aliases_ar": [
+        "مسجلات المعالج",
+        "المسجلات",
+        "السجلات في المعالج",
+        "سجلات المعالج",
+        "عداد البرنامج"
+      ]
+    },
+    {
+      "topic_id": "CS_STORAGE",
+      "aliases_en": [
+        "Secondary storage",
+        "Auxiliary storage",
+        "Secondary memory",
+        "Hard disks and SSDs",
+        "Storage devices"
+      ],
+      "aliases_ar": [
+        "وحدات التخزين الثانوية",
+        "التخزين الثانوي",
+        "الذاكرة الثانوية",
+        "وسائط التخزين",
+        "القرص الصلب",
+        "أجهزة التخزين"
+      ]
+    },
+    {
+      "topic_id": "CS_TURING",
+      "aliases_en": [
+        "Turing machine",
+        "Turing machines",
+        "Turing model of computation"
+      ],
+      "aliases_ar": [
+        "آلة تورنغ",
+        "آلة تورينغ",
+        "آلة تورينج",
+        "نموذج تورنغ"
+      ]
+    },
+    {
+      "topic_id": "CS_UI",
+      "aliases_en": [
+        "User interfaces",
+        "User interface",
+        "UI",
+        "Graphical user interface",
+        "GUI"
+      ],
+      "aliases_ar": [
+        "واجهات المستخدم",
+        "واجهة المستخدم",
+        "الواجهة الرسومية",
+        "واجهات الاستخدام",
+        "واجهة المستخدم الرسومية"
+      ]
+    },
+    {
+      "topic_id": "CS_UNIX",
+      "aliases_en": [
+        "Unix development environment",
+        "Unix environment",
+        "Unix programming environment",
+        "Unix tools"
+      ],
+      "aliases_ar": [
+        "بيئة التطوير يونكس",
+        "بيئة يونكس",
+        "نظام يونكس",
+        "أدوات يونكس",
+        "بيئة يونيكس"
+      ]
+    },
+    {
+      "topic_id": "CS_VON_NEUMANN",
+      "aliases_en": [
+        "Von Neumann architecture",
+        "Von Neumann model",
+        "Stored-program computer",
+        "Von Neumann machine"
+      ],
+      "aliases_ar": [
+        "معمارية فون نيومان",
+        "بنية فون نيومان",
+        "نموذج فون نيومان",
+        "آلة فون نيومان",
+        "معمارية فون نويمان"
+      ]
+    },
+    {
+      "topic_id": "DIGITAL_ADDERS",
+      "aliases_en": [
+        "Binary adders",
+        "Half adder",
+        "Full adder",
+        "Adder circuits",
+        "Ripple-carry adder"
+      ],
+      "aliases_ar": [
+        "دارات الجمع الثنائي",
+        "الجامع النصفي",
+        "الجامع الكامل",
+        "دارة الجامع",
+        "الجوامع الثنائية"
+      ]
+    },
+    {
+      "topic_id": "DIGITAL_BOOLEAN",
+      "aliases_en": [
+        "Boolean logic and truth tables",
+        "Boolean algebra",
+        "Boolean logic",
+        "Boolean functions"
+      ],
+      "aliases_ar": [
+        "المنطق البولياني وجداول الحقيقة",
+        "الجبر البولياني",
+        "جبر بول",
+        "المنطق البولي",
+        "التوابع البوليانية",
+        "الجبر المنطقي"
+      ]
+    },
+    {
+      "topic_id": "DIGITAL_COMBINATIONAL",
+      "aliases_en": [
+        "Combinational circuits",
+        "Combinational logic",
+        "Combinational logic circuits"
+      ],
+      "aliases_ar": [
+        "الدارات التوافقية",
+        "الدارات المنطقية التوافقية",
+        "المنطق التوافقي",
+        "الدوائر التركيبية",
+        "الدارات التركيبية"
+      ]
+    },
+    {
+      "topic_id": "DIGITAL_GATES",
+      "aliases_en": [
+        "Logic gates",
+        "Digital logic gates",
+        "Logical gates",
+        "AND, OR and NOT gates"
+      ],
+      "aliases_ar": [
+        "البوابات المنطقية",
+        "البوابات الرقمية",
+        "البوابة المنطقية",
+        "بوابات AND وOR وNOT"
+      ]
+    },
+    {
+      "topic_id": "DS_BST",
+      "aliases_en": [
+        "Binary search trees",
+        "BST",
+        "Binary search tree"
+      ],
+      "aliases_ar": [
+        "أشجار البحث الثنائية",
+        "شجرة البحث الثنائية",
+        "شجرة بحث ثنائي",
+        "أشجار البحث الثنائي"
+      ]
+    },
+    {
+      "topic_id": "DS_DYNAMIC",
+      "aliases_en": [
+        "Dynamic data structures",
+        "Linked lists",
+        "Linked list",
+        "Linked data structures"
+      ],
+      "aliases_ar": [
+        "بنى المعطيات الديناميكية",
+        "القوائم المترابطة",
+        "القائمة المترابطة",
+        "هياكل البيانات الديناميكية",
+        "السلاسل المترابطة",
+        "القوائم المتصلة"
+      ]
+    },
+    {
+      "topic_id": "DS_PRIORITY_QUEUE",
+      "aliases_en": [
+        "Priority queues",
+        "Priority queue",
+        "Priority queue ADT"
+      ],
+      "aliases_ar": [
+        "أرتال الأولوية",
+        "رتل الأولوية",
+        "رتل ذو أولوية",
+        "طابور الأولوية",
+        "طوابير الأولوية"
+      ]
+    },
+    {
+      "topic_id": "DS_QUEUE",
+      "aliases_en": [
+        "Queues",
+        "FIFO queue",
+        "FIFO",
+        "Queue data structure"
+      ],
+      "aliases_ar": [
+        "الأرتال",
+        "الطابور",
+        "الطوابير",
+        "بنية الرتل"
+      ]
+    },
+    {
+      "topic_id": "DS_STACK",
+      "aliases_en": [
+        "Stacks",
+        "LIFO stack",
+        "LIFO",
+        "Stack data structure"
+      ],
+      "aliases_ar": [
+        "المكدسات",
+        "بنية المكدس",
+        "المكدسة",
+        "الستاك"
+      ]
+    },
+    {
+      "topic_id": "DS_TREES",
+      "aliases_en": [
+        "Trees",
+        "Tree data structure",
+        "Tree structures",
+        "Binary trees"
+      ],
+      "aliases_ar": [
+        "الأشجار",
+        "بنية الشجرة",
+        "الأشجار في بنى المعطيات",
+        "الشجرة الثنائية",
+        "هياكل البيانات الشجرية"
+      ]
+    },
+    {
+      "topic_id": "EAP_APA",
+      "aliases_en": [
+        "APA citation",
+        "APA style",
+        "APA referencing",
+        "APA format"
+      ],
+      "aliases_ar": [
+        "التوثيق وفق APA",
+        "أسلوب APA",
+        "نظام APA للتوثيق",
+        "توثيق المراجع بنظام APA"
+      ]
+    },
+    {
+      "topic_id": "EAP_ARGUMENT",
+      "aliases_en": [
+        "Argumentation",
+        "Argumentative writing",
+        "Building an argument",
+        "Academic argument"
+      ],
+      "aliases_ar": [
+        "الحجاج وتبرير الرأي",
+        "الكتابة الحجاجية",
+        "بناء الحجة",
+        "الحجاج الأكاديمي"
+      ]
+    },
+    {
+      "topic_id": "EAP_CONTEXT",
+      "aliases_en": [
+        "Vocabulary in context",
+        "Guessing meaning from context",
+        "Context clues",
+        "Inferring word meaning"
+      ],
+      "aliases_ar": [
+        "فهم المفردات من السياق",
+        "تخمين المعنى من السياق",
+        "استنتاج معنى الكلمة من السياق",
+        "دلائل السياق"
+      ]
+    },
+    {
+      "topic_id": "EAP_CRITICAL",
+      "aliases_en": [
+        "Critical evaluation",
+        "Critical reading",
+        "Critical thinking about texts",
+        "Critical analysis of texts"
+      ],
+      "aliases_ar": [
+        "التقييم النقدي",
+        "القراءة النقدية",
+        "التفكير النقدي في النصوص",
+        "التحليل النقدي للنصوص"
+      ]
+    },
+    {
+      "topic_id": "EAP_DISCUSS",
+      "aliases_en": [
+        "Academic discussion",
+        "Class discussion skills",
+        "Academic speaking",
+        "Group discussion"
+      ],
+      "aliases_ar": [
+        "المناقشة الأكاديمية",
+        "مهارات النقاش الأكاديمي",
+        "المحادثة الأكاديمية",
+        "النقاش الصفي"
+      ]
+    },
+    {
+      "topic_id": "EAP_ESSAY",
+      "aliases_en": [
+        "Academic essay writing",
+        "Essay writing",
+        "Academic essays",
+        "Academic essay"
+      ],
+      "aliases_ar": [
+        "كتابة المقال الأكاديمي",
+        "كتابة المقالات الأكاديمية",
+        "المقال الأكاديمي",
+        "كتابة مقال بالإنجليزية"
+      ]
+    },
+    {
+      "topic_id": "EAP_FACTS",
+      "aliases_en": [
+        "Fact and opinion",
+        "Fact versus opinion",
+        "Distinguishing fact from opinion"
+      ],
+      "aliases_ar": [
+        "التمييز بين الحقائق والآراء",
+        "الحقيقة والرأي",
+        "التمييز بين الحقيقة والرأي"
+      ]
+    },
+    {
+      "topic_id": "EAP_INFER",
+      "aliases_en": [
+        "Reading inferences",
+        "Making inferences",
+        "Inference in reading",
+        "Reading between the lines"
+      ],
+      "aliases_ar": [
+        "الاستنتاج من النص",
+        "الاستدلال من النص",
+        "الاستنتاج القرائي",
+        "فهم المعنى الضمني"
+      ]
+    },
+    {
+      "topic_id": "EAP_INTERVIEW",
+      "aliases_en": [
+        "Reflective interviews",
+        "Reflective interview",
+        "Interview-based reflection"
+      ],
+      "aliases_ar": [
+        "المقابلات التأملية",
+        "المقابلة التأملية",
+        "مقابلة مع تأمل كتابي"
+      ]
+    },
+    {
+      "topic_id": "EAP_LIBRARY",
+      "aliases_en": [
+        "Library and database research",
+        "Library research",
+        "Academic database search",
+        "Library skills"
+      ],
+      "aliases_ar": [
+        "البحث المكتبي وقواعد البيانات",
+        "البحث في المكتبة",
+        "البحث في قواعد البيانات الأكاديمية",
+        "مهارات استخدام المكتبة"
+      ]
+    },
+    {
+      "topic_id": "EAP_LISTEN",
+      "aliases_en": [
+        "Academic listening",
+        "Lecture listening",
+        "Listening to lectures",
+        "Listening comprehension"
+      ],
+      "aliases_ar": [
+        "الاستماع الأكاديمي",
+        "الاستماع إلى المحاضرات",
+        "فهم المسموع",
+        "مهارات الاستماع"
+      ]
+    },
+    {
+      "topic_id": "EAP_NOTES",
+      "aliases_en": [
+        "Note-taking",
+        "Note taking",
+        "Taking notes",
+        "Lecture notes skills"
+      ],
+      "aliases_ar": [
+        "تدوين الملاحظات",
+        "أخذ الملاحظات",
+        "تسجيل الملاحظات",
+        "كتابة الملاحظات"
+      ]
+    },
+    {
+      "topic_id": "EAP_PARAGRAPHS",
+      "aliases_en": [
+        "Extended paragraphs",
+        "Paragraph writing",
+        "Extended paragraph writing",
+        "Topic sentence and support"
+      ],
+      "aliases_ar": [
+        "كتابة الفقرات المطولة",
+        "كتابة الفقرة",
+        "الفقرة المطولة",
+        "كتابة الفقرات"
+      ]
+    },
+    {
+      "topic_id": "EAP_PARAPHRASE",
+      "aliases_en": [
+        "Paraphrasing",
+        "Paraphrase",
+        "Restating in your own words"
+      ],
+      "aliases_ar": [
+        "إعادة الصياغة",
+        "إعادة صياغة النص",
+        "صياغة الفكرة بأسلوب آخر"
+      ]
+    },
+    {
+      "topic_id": "EAP_PLAN",
+      "aliases_en": [
+        "Brainstorming and outlining",
+        "Brainstorming",
+        "Essay outline",
+        "Outlining",
+        "Prewriting"
+      ],
+      "aliases_ar": [
+        "توليد الأفكار وبناء المخطط",
+        "العصف الذهني",
+        "مخطط المقال",
+        "التخطيط للكتابة",
+        "ما قبل الكتابة"
+      ]
+    },
+    {
+      "topic_id": "EAP_PROMPTS",
+      "aliases_en": [
+        "Writing prompt analysis",
+        "Analyzing writing prompts",
+        "Understanding essay questions",
+        "Task analysis in writing"
+      ],
+      "aliases_ar": [
+        "تحليل المطلوب الكتابي",
+        "فهم سؤال الكتابة",
+        "تحليل سؤال المقال",
+        "تحليل موضوع الكتابة"
+      ]
+    },
+    {
+      "topic_id": "EAP_QUOTE",
+      "aliases_en": [
+        "Quotation",
+        "Quoting sources",
+        "Direct quotation",
+        "Using quotations"
+      ],
+      "aliases_ar": [
+        "الاقتباس",
+        "الاقتباس المباشر",
+        "الاستشهاد بنص حرفي",
+        "الاقتباس من المصادر"
+      ]
+    },
+    {
+      "topic_id": "EAP_READING",
+      "aliases_en": [
+        "Academic reading",
+        "Reading academic texts",
+        "Academic reading skills"
+      ],
+      "aliases_ar": [
+        "القراءة الأكاديمية",
+        "قراءة النصوص الأكاديمية",
+        "مهارات القراءة الأكاديمية"
+      ]
+    },
+    {
+      "topic_id": "EAP_SEMINAR",
+      "aliases_en": [
+        "Seminars and presentations",
+        "Academic presentations",
+        "Oral presentations",
+        "Seminar presentation"
+      ],
+      "aliases_ar": [
+        "الندوات والعروض الشفهية",
+        "العروض الشفهية",
+        "تقديم العروض الأكاديمية",
+        "العرض الشفهي"
+      ]
+    },
+    {
+      "topic_id": "EAP_SKIM",
+      "aliases_en": [
+        "Skimming and scanning",
+        "Skimming",
+        "Scanning a text",
+        "Speed reading for gist"
+      ],
+      "aliases_ar": [
+        "التصفح والبحث عن معلومات محددة",
+        "القراءة السريعة",
+        "القراءة الخاطفة",
+        "المسح القرائي"
+      ]
+    },
+    {
+      "topic_id": "EAP_SUMMARY",
+      "aliases_en": [
+        "Summarizing",
+        "Summary writing",
+        "Summarising",
+        "Writing a summary"
+      ],
+      "aliases_ar": [
+        "التلخيص",
+        "كتابة الملخص",
+        "تلخيص النصوص",
+        "تلخيص نص"
+      ]
+    },
+    {
+      "topic_id": "EAP_SYNTHESIS",
+      "aliases_en": [
+        "Synthesis of sources",
+        "Synthesizing sources",
+        "Source synthesis",
+        "Integrating sources"
+      ],
+      "aliases_ar": [
+        "دمج معلومات المصادر",
+        "توليف المصادر",
+        "الربط بين المصادر",
+        "دمج المصادر"
+      ]
+    },
+    {
+      "topic_id": "EAP_TEXT_STRUCTURE",
+      "aliases_en": [
+        "Text structure and audience",
+        "Text organization",
+        "Audience and purpose",
+        "Structure of a text"
+      ],
+      "aliases_ar": [
+        "بنية النص والجمهور",
+        "تنظيم النص",
+        "بنية النص",
+        "الغرض والجمهور المستهدف"
+      ]
+    },
+    {
+      "topic_id": "EM_AMPERE",
+      "aliases_en": [
+        "Ampère law",
+        "Ampere's law",
+        "Ampère's circuital law",
+        "Ampere law"
+      ],
+      "aliases_ar": [
+        "قانون أمبير",
+        "نظرية أمبير",
+        "قانون أمبير الدائري"
+      ]
+    },
+    {
+      "topic_id": "EM_BIOT_SAVART",
+      "aliases_en": [
+        "Biot–Savart law",
+        "Biot-Savart law",
+        "Law of Biot and Savart",
+        "Magnetic field of a current element"
+      ],
+      "aliases_ar": [
+        "قانون بيو–سافار",
+        "قانون بيوت سافار",
+        "قانون بيو سافار",
+        "الحقل المغناطيسي لعنصر تيار"
+      ]
+    },
+    {
+      "topic_id": "EM_B_FIELD",
+      "aliases_en": [
+        "Magnetic field",
+        "Magnetic fields",
+        "B-field",
+        "Magnetism"
+      ],
+      "aliases_ar": [
+        "الحقل المغناطيسي",
+        "المجال المغناطيسي",
+        "الحقول المغناطيسية",
+        "المغناطيسية",
+        "الحقل المغنطيسي"
+      ]
+    },
+    {
+      "topic_id": "EM_CAPACITANCE",
+      "aliases_en": [
+        "Capacitance",
+        "Capacitors",
+        "Capacitor",
+        "Electrical capacitance",
+        "Capacitors in series and parallel"
+      ],
+      "aliases_ar": [
+        "السعة الكهربائية",
+        "المكثفات",
+        "المكثفة",
+        "سعة المكثفة",
+        "وصل المكثفات",
+        "المكثف الكهربائي",
+        "المواسعة"
+      ]
+    },
+    {
+      "topic_id": "EM_CHARGE",
+      "aliases_en": [
+        "Electric charge",
+        "Electrical charge",
+        "Electric charges",
+        "Conservation of charge"
+      ],
+      "aliases_ar": [
+        "الشحنة الكهربائية",
+        "الشحنات الكهربائية",
+        "الشحنة",
+        "انحفاظ الشحنة"
+      ]
+    },
+    {
+      "topic_id": "EM_COULOMB",
+      "aliases_en": [
+        "Coulomb's law",
+        "Coulomb law",
+        "Coulomb force",
+        "Electrostatic force"
+      ],
+      "aliases_ar": [
+        "قانون كولوم",
+        "القوة الكهربائية بين شحنتين",
+        "القوة الكولومية",
+        "قانون كولومب",
+        "القوة الكهروستاتيكية"
+      ]
+    },
+    {
+      "topic_id": "EM_DIPOLE",
+      "aliases_en": [
+        "Electric and magnetic dipoles",
+        "Electric dipole",
+        "Magnetic dipole",
+        "Dipole moment",
+        "Magnetic dipole moment"
+      ],
+      "aliases_ar": [
+        "ثنائيات القطب الكهربائية والمغناطيسية",
+        "ثنائي القطب الكهربائي",
+        "ثنائي القطب المغناطيسي",
+        "عزم ثنائي القطب"
+      ]
+    },
+    {
+      "topic_id": "EM_E_FIELD",
+      "aliases_en": [
+        "Electric field",
+        "Electric fields",
+        "Electrostatic field",
+        "E-field"
+      ],
+      "aliases_ar": [
+        "الحقل الكهربائي",
+        "المجال الكهربائي",
+        "الحقول الكهربائية",
+        "الحقل الكهربائي الساكن",
+        "شدة الحقل الكهربائي"
+      ]
+    },
+    {
+      "topic_id": "EM_GAUSS",
+      "aliases_en": [
+        "Gauss law",
+        "Gauss's law",
+        "Gauss' law",
+        "Gauss law of electrostatics"
+      ],
+      "aliases_ar": [
+        "قانون غاوس",
+        "قانون غوص",
+        "نظرية غاوس في الكهرباء",
+        "قانون جاوس"
+      ]
+    },
+    {
+      "topic_id": "EM_INDUCTION",
+      "aliases_en": [
+        "Faraday induction",
+        "Electromagnetic induction",
+        "Faraday's law",
+        "Faraday's law of induction"
+      ],
+      "aliases_ar": [
+        "التحريض وفق قانون فاراداي",
+        "التحريض الكهرطيسي",
+        "قانون فاراداي",
+        "الحث الكهرومغناطيسي",
+        "التحريض الكهرومغناطيسي"
+      ]
+    },
+    {
+      "topic_id": "EM_OSCILLATIONS",
+      "aliases_en": [
+        "Electromagnetic oscillations",
+        "LC oscillations",
+        "LC circuit oscillations",
+        "Electromagnetic oscillation"
+      ],
+      "aliases_ar": [
+        "الاهتزازات الكهرطيسية",
+        "الاهتزازات الكهرومغناطيسية",
+        "دارة LC المهتزة",
+        "الدارة المهتزة",
+        "الاهتزازات الكهربائية"
+      ]
+    },
+    {
+      "topic_id": "EM_POTENTIAL",
+      "aliases_en": [
+        "Electric potential",
+        "Electrostatic potential",
+        "Potential difference",
+        "Electric potential difference"
+      ],
+      "aliases_ar": [
+        "الكمون الكهربائي",
+        "الجهد الكهربائي",
+        "فرق الكمون",
+        "الكمون الكهروستاتيكي",
+        "فرق الكمون الكهربائي"
+      ]
+    },
+    {
+      "topic_id": "EM_POTENTIAL_ENERGY",
+      "aliases_en": [
+        "Electric potential energy",
+        "Electrostatic potential energy",
+        "Potential energy of charges"
+      ],
+      "aliases_ar": [
+        "الطاقة الكامنة الكهربائية",
+        "الطاقة الكامنة الكهروستاتيكية",
+        "طاقة الوضع الكهربائية",
+        "الطاقة الكامنة لجملة شحنات"
+      ]
+    },
+    {
+      "topic_id": "ENG_CONDITIONALS",
+      "aliases_en": [
+        "English conditionals",
+        "If clauses",
+        "First, second and third conditional",
+        "Zero conditional",
+        "If-sentences"
+      ],
+      "aliases_ar": [
+        "الجمل الشرطية في الإنجليزية",
+        "الجمل الشرطية الإنجليزية",
+        "قاعدة if",
+        "حالات if الشرطية",
+        "الشرط في الإنجليزية"
+      ]
+    },
+    {
+      "topic_id": "ENG_FUTURE_FORMS",
+      "aliases_en": [
+        "Future forms",
+        "English future tense",
+        "Will and going to",
+        "Future tenses in English"
+      ],
+      "aliases_ar": [
+        "صيغ المستقبل",
+        "المستقبل في الإنجليزية",
+        "زمن المستقبل",
+        "استخدام will وgoing to",
+        "المستقبل البسيط"
+      ]
+    },
+    {
+      "topic_id": "ENG_FUTURE_TIME_CLAUSES",
+      "aliases_en": [
+        "Future time clauses",
+        "Time clauses about the future",
+        "When, until and as soon as clauses",
+        "Future time clause"
+      ],
+      "aliases_ar": [
+        "الجمل الزمنية الدالة على المستقبل",
+        "الجمل الزمنية المستقبلية",
+        "الروابط الزمنية للمستقبل"
+      ]
+    },
+    {
+      "topic_id": "ENG_PERFECT_PAST",
+      "aliases_en": [
+        "Present perfect and past simple",
+        "Present perfect",
+        "Past simple",
+        "Simple past tense",
+        "Present perfect versus past simple"
+      ],
+      "aliases_ar": [
+        "الحاضر التام والماضي البسيط",
+        "المضارع التام",
+        "الماضي البسيط",
+        "الحاضر التام",
+        "زمن الماضي البسيط"
+      ]
+    },
+    {
+      "topic_id": "ENG_PRESENT_TENSES",
+      "aliases_en": [
+        "Present simple and present continuous",
+        "Present simple",
+        "Present continuous",
+        "Present progressive",
+        "Simple present tense"
+      ],
+      "aliases_ar": [
+        "الحاضر البسيط والحاضر المستمر",
+        "المضارع البسيط",
+        "المضارع المستمر",
+        "الحاضر البسيط",
+        "الحاضر المستمر"
+      ]
+    },
+    {
+      "topic_id": "ENG_PRONUNCIATION",
+      "aliases_en": [
+        "English sounds and phonetic symbols",
+        "English pronunciation",
+        "Phonetic symbols",
+        "English phonetics",
+        "IPA symbols for English"
+      ],
+      "aliases_ar": [
+        "أصوات الإنجليزية ورموزها الصوتية",
+        "النطق في الإنجليزية",
+        "الرموز الصوتية",
+        "لفظ الكلمات الإنجليزية",
+        "الصوتيات الإنجليزية"
+      ]
+    },
+    {
+      "topic_id": "ENG_READING",
+      "aliases_en": [
+        "General English reading comprehension",
+        "English reading comprehension",
+        "General English reading",
+        "Reading short English texts"
+      ],
+      "aliases_ar": [
+        "الفهم القرائي في الإنجليزية العامة",
+        "فهم المقروء بالإنجليزية",
+        "نصوص القراءة الإنجليزية",
+        "القراءة في الإنجليزية العامة"
+      ]
+    },
+    {
+      "topic_id": "ENG_VOCABULARY",
+      "aliases_en": [
+        "General English vocabulary",
+        "English vocabulary",
+        "Everyday English words",
+        "Basic English vocabulary"
+      ],
+      "aliases_ar": [
+        "مفردات اللغة الإنجليزية العامة",
+        "المفردات الإنجليزية",
+        "الكلمات الإنجليزية",
+        "مفردات إنجليزية"
+      ]
+    },
+    {
+      "topic_id": "GEOM_3D",
+      "aliases_en": [
+        "Three-dimensional analytic geometry",
+        "3D analytic geometry",
+        "Solid analytic geometry",
+        "Analytic geometry in space"
+      ],
+      "aliases_ar": [
+        "الهندسة التحليلية الفراغية",
+        "الهندسة التحليلية في الفراغ",
+        "الهندسة الفراغية التحليلية",
+        "الهندسة التحليلية ثلاثية الأبعاد"
+      ]
+    },
+    {
+      "topic_id": "GEOM_COORDINATES",
+      "aliases_en": [
+        "Cartesian, cylindrical and spherical coordinates",
+        "Cylindrical coordinates",
+        "Spherical coordinates",
+        "3D coordinate systems"
+      ],
+      "aliases_ar": [
+        "الإحداثيات الديكارتية والأسطوانية والكروية",
+        "الإحداثيات الأسطوانية",
+        "الإحداثيات الكروية",
+        "جمل الإحداثيات في الفراغ",
+        "أنظمة الإحداثيات الفراغية"
+      ]
+    },
+    {
+      "topic_id": "GEOM_LINES_PLANES",
+      "aliases_en": [
+        "Lines and planes",
+        "Lines and planes in space",
+        "Equation of a plane",
+        "Equation of a line in space"
+      ],
+      "aliases_ar": [
+        "المستقيمات والمستويات",
+        "معادلة المستوي",
+        "معادلة المستقيم في الفراغ",
+        "المستقيم والمستوي في الفراغ"
+      ]
+    },
+    {
+      "topic_id": "GEOM_PARAM_PLANE",
+      "aliases_en": [
+        "Parametric plane curves",
+        "Parametric curves in the plane",
+        "Plane parametric curves"
+      ],
+      "aliases_ar": [
+        "المنحنيات المستوية الوسيطية",
+        "المنحنيات الوسيطية المستوية",
+        "المعادلات البارامترية"
+      ]
+    },
+    {
+      "topic_id": "GEOM_POLAR",
+      "aliases_en": [
+        "Polar coordinates",
+        "Polar coordinate system",
+        "Polar curves",
+        "Polar graphs"
+      ],
+      "aliases_ar": [
+        "الإحداثيات القطبية",
+        "جملة الإحداثيات القطبية",
+        "المنحنيات القطبية",
+        "النظام القطبي"
+      ]
+    },
+    {
+      "topic_id": "GEOM_QUADRICS",
+      "aliases_en": [
+        "Quadric surfaces",
+        "Quadrics",
+        "Quadratic surfaces",
+        "Ellipsoids, paraboloids and hyperboloids"
+      ],
+      "aliases_ar": [
+        "سطوح الدرجة الثانية",
+        "السطوح التربيعية",
+        "السطوح من الدرجة الثانية",
+        "سطوح تربيعية"
+      ]
+    },
+    {
+      "topic_id": "GEOM_SPACE_CURVES",
+      "aliases_en": [
+        "Parametric space curves",
+        "Space curves",
+        "Curves in space"
+      ],
+      "aliases_ar": [
+        "المنحنيات الفراغية الوسيطية",
+        "المنحنيات الفراغية",
+        "المنحنيات في الفراغ",
+        "التوابع الشعاعية لوسيط واحد"
+      ]
+    },
+    {
+      "topic_id": "IT_COLLAB",
+      "aliases_en": [
+        "Online communication and collaboration",
+        "Online collaboration",
+        "Online communication tools",
+        "Collaborative tools"
+      ],
+      "aliases_ar": [
+        "التواصل والتعاون عبر الإنترنت",
+        "التعاون عبر الإنترنت",
+        "أدوات التعاون الإلكتروني",
+        "العمل التعاوني عبر الإنترنت"
+      ]
+    },
+    {
+      "topic_id": "IT_DECISION",
+      "aliases_en": [
+        "Computer-aided decisions",
+        "Decision support with computers",
+        "Computer-supported decision making"
+      ],
+      "aliases_ar": [
+        "دعم القرار بالحاسوب",
+        "دعم القرار",
+        "اتخاذ القرار بمساعدة الحاسوب"
+      ]
+    },
+    {
+      "topic_id": "IT_EVALUATE",
+      "aliases_en": [
+        "Information quality",
+        "Evaluating information",
+        "Evaluating online sources",
+        "Source credibility"
+      ],
+      "aliases_ar": [
+        "جودة المعلومات",
+        "تقييم المعلومات",
+        "موثوقية المصادر",
+        "تقييم مصادر الإنترنت",
+        "مصداقية المصادر"
+      ]
+    },
+    {
+      "topic_id": "IT_FILES",
+      "aliases_en": [
+        "Files and directories",
+        "File management",
+        "Files and folders",
+        "Directory structure"
+      ],
+      "aliases_ar": [
+        "الملفات والمجلدات",
+        "إدارة الملفات",
+        "الملفات والأدلة",
+        "تنظيم الملفات والمجلدات"
+      ]
+    },
+    {
+      "topic_id": "IT_HARDWARE",
+      "aliases_en": [
+        "PC components and specifications",
+        "Computer hardware",
+        "PC hardware",
+        "Hardware components",
+        "Computer specifications"
+      ],
+      "aliases_ar": [
+        "مكونات الحاسوب ومواصفاته",
+        "العتاد",
+        "عتاد الحاسوب",
+        "العتاد الصلب",
+        "مكونات الحاسوب المادية",
+        "مواصفات الحاسوب"
+      ]
+    },
+    {
+      "topic_id": "IT_HCI",
+      "aliases_en": [
+        "Human-computer interaction",
+        "HCI",
+        "Human–computer interaction",
+        "Usability"
+      ],
+      "aliases_ar": [
+        "التفاعل بين الإنسان والحاسوب",
+        "تفاعل الإنسان مع الحاسوب",
+        "قابلية الاستخدام",
+        "التفاعل بين الإنسان والآلة الحاسوبية"
+      ]
+    },
+    {
+      "topic_id": "IT_HEALTH",
+      "aliases_en": [
+        "Safe computer use",
+        "Computer ergonomics",
+        "Healthy computer use",
+        "Ergonomics at the computer"
+      ],
+      "aliases_ar": [
+        "الاستخدام الصحي والآمن للحاسوب",
+        "الاستخدام الصحي للحاسوب",
+        "الأرغونوميا الحاسوبية",
+        "السلامة الصحية عند استخدام الحاسوب"
+      ]
+    },
+    {
+      "topic_id": "IT_INSTALL",
+      "aliases_en": [
+        "Application installation and removal",
+        "Software installation",
+        "Installing and uninstalling software",
+        "Program installation"
+      ],
+      "aliases_ar": [
+        "تثبيت التطبيقات وإزالتها",
+        "تثبيت البرامج",
+        "إزالة البرامج",
+        "تنصيب البرامج",
+        "تثبيت البرمجيات"
+      ]
+    },
+    {
+      "topic_id": "IT_IP",
+      "aliases_en": [
+        "Intellectual property and attribution",
+        "Intellectual property",
+        "Copyright",
+        "Plagiarism",
+        "Attribution of sources"
+      ],
+      "aliases_ar": [
+        "الملكية الفكرية ونسب المصادر",
+        "الملكية الفكرية",
+        "حقوق النشر",
+        "حقوق المؤلف",
+        "الانتحال",
+        "السرقة العلمية"
+      ]
+    },
+    {
+      "topic_id": "IT_LITERACY",
+      "aliases_en": [
+        "Information literacy",
+        "Information skills",
+        "Information literacy skills"
+      ],
+      "aliases_ar": [
+        "الكفاءة المعلوماتية",
+        "الثقافة المعلوماتية",
+        "الوعي المعلوماتي",
+        "محو الأمية المعلوماتية"
+      ]
+    },
+    {
+      "topic_id": "IT_MAINTENANCE",
+      "aliases_en": [
+        "PC troubleshooting and maintenance",
+        "Computer maintenance",
+        "Computer troubleshooting",
+        "PC repair basics"
+      ],
+      "aliases_ar": [
+        "استكشاف الأعطال والصيانة",
+        "صيانة الحاسوب",
+        "استكشاف أعطال الحاسوب",
+        "إصلاح الحاسوب"
+      ]
+    },
+    {
+      "topic_id": "IT_MEDIA",
+      "aliases_en": [
+        "Digital media formats",
+        "Multimedia file formats",
+        "Image, audio and video formats",
+        "Media file formats"
+      ],
+      "aliases_ar": [
+        "صيغ الوسائط الرقمية",
+        "صيغ ملفات الوسائط",
+        "تنسيقات الوسائط المتعددة",
+        "صيغ الصور والصوت والفيديو"
+      ]
+    },
+    {
+      "topic_id": "IT_SEARCH",
+      "aliases_en": [
+        "Online research",
+        "Web search",
+        "Internet search",
+        "Search engines",
+        "Internet research"
+      ],
+      "aliases_ar": [
+        "البحث الإلكتروني",
+        "البحث عبر الإنترنت",
+        "محركات البحث",
+        "البحث في الإنترنت"
+      ]
+    },
+    {
+      "topic_id": "IT_SECURITY",
+      "aliases_en": [
+        "Basic computer security",
+        "Computer security",
+        "Computer security basics",
+        "Malware protection",
+        "Basic cybersecurity"
+      ],
+      "aliases_ar": [
+        "مبادئ أمن الحاسوب",
+        "أمن الحاسوب",
+        "أساسيات أمن المعلومات",
+        "الأمن السيبراني الأساسي",
+        "الحماية من البرمجيات الخبيثة"
+      ]
+    },
+    {
+      "topic_id": "IT_SHEET",
+      "aliases_en": [
+        "Spreadsheets and charts",
+        "Spreadsheets",
+        "Microsoft Excel",
+        "Excel",
+        "Spreadsheet formulas"
+      ],
+      "aliases_ar": [
+        "الجداول الإلكترونية والرسوم",
+        "الجداول الإلكترونية",
+        "برنامج إكسل",
+        "جداول البيانات",
+        "أوراق العمل الإلكترونية"
+      ]
+    },
+    {
+      "topic_id": "IT_SLIDES",
+      "aliases_en": [
+        "Multimedia presentations",
+        "Presentation software",
+        "PowerPoint",
+        "Slide presentations"
+      ],
+      "aliases_ar": [
+        "برنامج بوربوينت",
+        "شرائح العرض",
+        "عروض الوسائط المتعددة",
+        "إعداد العروض التقديمية"
+      ]
+    },
+    {
+      "topic_id": "IT_SOFTWARE",
+      "aliases_en": [
+        "Software fundamentals",
+        "Software basics",
+        "Types of software",
+        "System and application software"
+      ],
+      "aliases_ar": [
+        "أساسيات البرمجيات",
+        "أنواع البرمجيات",
+        "برمجيات النظام والتطبيقات",
+        "مفهوم البرمجيات",
+        "البرمجيات"
+      ]
+    },
+    {
+      "topic_id": "IT_WINDOWS",
+      "aliases_en": [
+        "Windows desktop",
+        "Microsoft Windows",
+        "Windows environment",
+        "Windows operating environment"
+      ],
+      "aliases_ar": [
+        "بيئة ويندوز",
+        "نظام ويندوز",
+        "سطح مكتب ويندوز",
+        "استخدام ويندوز"
+      ]
+    },
+    {
+      "topic_id": "IT_WORD",
+      "aliases_en": [
+        "Word processing",
+        "Microsoft Word",
+        "Word processor",
+        "Document formatting"
+      ],
+      "aliases_ar": [
+        "معالجة النصوص",
+        "برنامج وورد",
+        "معالج النصوص",
+        "تحرير المستندات",
+        "تنسيق المستندات"
+      ]
+    },
+    {
+      "topic_id": "LA_BASIS",
+      "aliases_en": [
+        "Coordinates and bases",
+        "Basis of a vector space",
+        "Vector space basis",
+        "Bases",
+        "Standard basis",
+        "Coordinate vectors"
+      ],
+      "aliases_ar": [
+        "الإحداثيات والأسس",
+        "أساس الفضاء المتجهي",
+        "قاعدة الفضاء المتجهي",
+        "الأساس في الفضاء الشعاعي",
+        "القاعدة القياسية",
+        "إحداثيات متجه بالنسبة لأساس"
+      ]
+    },
+    {
+      "topic_id": "LA_CHANGE_BASIS",
+      "aliases_en": [
+        "Change of basis",
+        "Change-of-basis matrix",
+        "Transition matrix between bases",
+        "Basis change"
+      ],
+      "aliases_ar": [
+        "تغيير الأساس",
+        "تغيير القاعدة",
+        "مصفوفة الانتقال بين أساسين",
+        "تبديل الأساس"
+      ]
+    },
+    {
+      "topic_id": "LA_CHARACTERISTIC_EQUATION",
+      "aliases_en": [
+        "Characteristic equation and Cayley–Hamilton theorem",
+        "Characteristic polynomial",
+        "Characteristic equation of a matrix",
+        "Cayley-Hamilton theorem"
+      ],
+      "aliases_ar": [
+        "المعادلة المميزة ومبرهنة كايلي هاملتون",
+        "كثير الحدود المميز",
+        "الحدودية المميزة",
+        "المعادلة المميزة",
+        "مبرهنة كايلي هاملتون",
+        "نظرية كايلي هاملتون"
+      ]
+    },
+    {
+      "topic_id": "LA_COFACTOR",
+      "aliases_en": [
+        "Cofactor expansion",
+        "Cofactors",
+        "Minors and cofactors",
+        "Laplace expansion",
+        "Laplace expansion of determinants"
+      ],
+      "aliases_ar": [
+        "النشر بالمتممات الجبرية",
+        "المتممات الجبرية",
+        "المتمم الجبري",
+        "نشر لابلاس",
+        "الصغائر والمتممات",
+        "طريقة بيزو",
+        "نشر المحدد"
+      ]
+    },
+    {
+      "topic_id": "LA_COMPOSITION",
+      "aliases_en": [
+        "Composition and inversion of maps",
+        "Composition of linear maps",
+        "Inverse linear transformation",
+        "Invertible linear maps"
+      ],
+      "aliases_ar": [
+        "تركيب التحويلات وعكسها",
+        "تركيب التحويلات الخطية",
+        "عكس التحويل الخطي",
+        "التحويل الخطي العكوس"
+      ]
+    },
+    {
+      "topic_id": "LA_CRAMER",
+      "aliases_en": [
+        "Cramer rule",
+        "Cramer's rule",
+        "Cramer method",
+        "Cramer's method"
+      ],
+      "aliases_ar": [
+        "قاعدة كرامر",
+        "طريقة كرامر",
+        "دساتير كرامر",
+        "قانون كرامر",
+        "قاعدة كريمر"
+      ]
+    },
+    {
+      "topic_id": "LA_DETERMINANTS",
+      "aliases_en": [
+        "Determinants",
+        "Determinant",
+        "Determinant of a matrix",
+        "Matrix determinant",
+        "Sarrus rule"
+      ],
+      "aliases_ar": [
+        "المحددات",
+        "المحدد",
+        "محدد المصفوفة",
+        "محددات المصفوفات",
+        "طريقة ساروس"
+      ]
+    },
+    {
+      "topic_id": "LA_DIAGONALIZATION",
+      "aliases_en": [
+        "Diagonalization",
+        "Matrix diagonalization",
+        "Diagonalizable matrices",
+        "Diagonalisation"
+      ],
+      "aliases_ar": [
+        "التقطير",
+        "إقطار المصفوفات",
+        "تقطير المصفوفة",
+        "جعل المصفوفة قطرية",
+        "قابلية المصفوفة للإقطار",
+        "استقطار المصفوفات"
+      ]
+    },
+    {
+      "topic_id": "LA_DIMENSION",
+      "aliases_en": [
+        "Dimension of a vector space",
+        "Vector space dimension"
+      ],
+      "aliases_ar": [
+        "بعد الفضاء المتجهي",
+        "بعد الفضاء الشعاعي",
+        "بعد فضاء متجهي"
+      ]
+    },
+    {
+      "topic_id": "LA_EIGENVALUES",
+      "aliases_en": [
+        "Eigenvalues",
+        "Eigenvalue",
+        "Eigenvalues of a matrix",
+        "Characteristic values"
+      ],
+      "aliases_ar": [
+        "القيم الذاتية",
+        "القيمة الذاتية",
+        "القيم الذاتية للمصفوفة",
+        "القيم المميزة للمصفوفة"
+      ]
+    },
+    {
+      "topic_id": "LA_EIGENVECTORS",
+      "aliases_en": [
+        "Eigenvectors",
+        "Eigenvector",
+        "Eigenspaces",
+        "Eigenvectors of a matrix",
+        "Characteristic vectors"
+      ],
+      "aliases_ar": [
+        "المتجهات الذاتية",
+        "المتجه الذاتي",
+        "الأشعة الذاتية",
+        "الشعاع الذاتي",
+        "الفضاءات الذاتية",
+        "الفضاء الذاتي",
+        "المتجهات المميزة"
+      ]
+    },
+    {
+      "topic_id": "LA_ELEMENTARY",
+      "aliases_en": [
+        "Elementary matrices",
+        "Elementary matrix",
+        "Elementary matrix of a row operation"
+      ],
+      "aliases_ar": [
+        "المصفوفات الأولية",
+        "المصفوفة الابتدائية",
+        "المصفوفات الابتدائية",
+        "المصفوفة الأولية"
+      ]
+    },
+    {
+      "topic_id": "LA_EUCLIDEAN",
+      "aliases_en": [
+        "Euclidean space",
+        "Euclidean spaces",
+        "R^n space",
+        "Euclidean n-space"
+      ],
+      "aliases_ar": [
+        "الفضاء الإقليدي",
+        "الفضاءات الإقليدية",
+        "الفضاء R^n",
+        "الفضاء الإقليدي ذو n بعد"
+      ]
+    },
+    {
+      "topic_id": "LA_GAUSS",
+      "aliases_en": [
+        "Gaussian elimination",
+        "Gauss elimination",
+        "Gauss-Jordan elimination",
+        "Row reduction",
+        "Row echelon form",
+        "Elementary row operations",
+        "Gauss method for linear systems"
+      ],
+      "aliases_ar": [
+        "الحذف الغاوسي",
+        "طريقة غاوس",
+        "طريقة غاوس جوردان",
+        "المصفوفة المدرجة سطرياً",
+        "الشكل المدرج السطري",
+        "التحويلات الأولية على الأسطر",
+        "حذف غاوس",
+        "طريقة الحذف لغاوس"
+      ]
+    },
+    {
+      "topic_id": "LA_GRAM_SCHMIDT",
+      "aliases_en": [
+        "Gram–Schmidt orthogonalization",
+        "Gram-Schmidt process",
+        "Gram–Schmidt algorithm",
+        "Orthonormalization"
+      ],
+      "aliases_ar": [
+        "خوارزمية غرام شميدت",
+        "طريقة غرام شميدت",
+        "غرام شميت",
+        "تعامد غرام شميدت",
+        "المعامدة والتنظيم"
+      ]
+    },
+    {
+      "topic_id": "LA_INDEPENDENCE",
+      "aliases_en": [
+        "Linear independence",
+        "Linearly independent vectors",
+        "Linear dependence",
+        "Linear dependence and independence"
+      ],
+      "aliases_ar": [
+        "الاستقلال الخطي",
+        "الاستقلال والارتباط الخطي",
+        "الارتباط الخطي",
+        "المتجهات المستقلة خطياً",
+        "الاستقلالية الخطية"
+      ]
+    },
+    {
+      "topic_id": "LA_INNER_PRODUCT",
+      "aliases_en": [
+        "Inner products",
+        "Inner product",
+        "Inner product spaces",
+        "Inner product space"
+      ],
+      "aliases_ar": [
+        "الجداء الداخلي",
+        "فضاءات الجداء الداخلي",
+        "الضرب الداخلي",
+        "فضاء الجداء الداخلي"
+      ]
+    },
+    {
+      "topic_id": "LA_INVERSE",
+      "aliases_en": [
+        "Matrix inverses",
+        "Inverse matrix",
+        "Matrix inverse",
+        "Matrix inversion",
+        "Invertible matrices",
+        "Adjugate matrix"
+      ],
+      "aliases_ar": [
+        "معكوس المصفوفة",
+        "مقلوب المصفوفة",
+        "المصفوفة العكسية",
+        "معكوس مصفوفة مربعة",
+        "قابلية المصفوفة للقلب",
+        "مقلوب مصفوفة",
+        "المصفوفة المساعدة"
+      ]
+    },
+    {
+      "topic_id": "LA_KERNEL_IMAGE",
+      "aliases_en": [
+        "Kernel and image of a linear map",
+        "Kernel of a linear map",
+        "Image of a linear map",
+        "Range of a linear transformation",
+        "Kernel and range"
+      ],
+      "aliases_ar": [
+        "نواة التحويل الخطي وصورته",
+        "نواة التحويل الخطي",
+        "صورة التحويل الخطي",
+        "النواة والصورة",
+        "نواة التطبيق الخطي",
+        "الصورة المباشرة للتحويل الخطي"
+      ]
+    },
+    {
+      "topic_id": "LA_MAPS",
+      "aliases_en": [
+        "Linear transformations",
+        "Linear maps",
+        "Linear map",
+        "Linear transformation",
+        "Linear mappings"
+      ],
+      "aliases_ar": [
+        "التحويلات الخطية",
+        "التطبيقات الخطية",
+        "التحويل الخطي",
+        "التطبيق الخطي",
+        "المؤثرات الخطية"
+      ]
+    },
+    {
+      "topic_id": "LA_MAP_MATRIX",
+      "aliases_en": [
+        "Matrix representation of a linear map",
+        "Matrix of a linear transformation",
+        "Matrix of a linear map",
+        "Matrices for linear transformations"
+      ],
+      "aliases_ar": [
+        "التمثيل المصفوفي للتطبيق الخطي",
+        "مصفوفة التطبيق الخطي",
+        "مصفوفة التحويل الخطي",
+        "تمثيل التطبيق الخطي بمصفوفة"
+      ]
+    },
+    {
+      "topic_id": "LA_MATRICES",
+      "aliases_en": [
+        "Matrices",
+        "Matrix",
+        "Matrix algebra",
+        "Matrix operations",
+        "Matrix multiplication",
+        "Matrix transpose"
+      ],
+      "aliases_ar": [
+        "المصفوفات الجبرية",
+        "جبر المصفوفات",
+        "العمليات على المصفوفات",
+        "جداء المصفوفات",
+        "ضرب المصفوفات",
+        "منقول المصفوفة",
+        "المصفوفات الرياضية"
+      ]
+    },
+    {
+      "topic_id": "LA_MATRIX_ENCRYPTION",
+      "aliases_en": [
+        "Matrix-based message encryption",
+        "Matrix cipher",
+        "Hill cipher",
+        "Encryption with matrices",
+        "Matrix codes"
+      ],
+      "aliases_ar": [
+        "تشفير الرسائل بالمصفوفات",
+        "تشفير هيل",
+        "الشيفرات المصفوفية",
+        "التشفير باستخدام المصفوفات",
+        "التشفير بالمصفوفات"
+      ]
+    },
+    {
+      "topic_id": "LA_MATRIX_POWERS",
+      "aliases_en": [
+        "Powers of a matrix",
+        "Matrix powers",
+        "Matrix power",
+        "Matrix exponentiation by an integer"
+      ],
+      "aliases_ar": [
+        "قوى المصفوفة",
+        "قوى المصفوفات",
+        "رفع المصفوفة إلى قوة",
+        "القوى الصحيحة للمصفوفة"
+      ]
+    },
+    {
+      "topic_id": "LA_ORTHOGONAL",
+      "aliases_en": [
+        "Orthogonality",
+        "Orthogonal vectors",
+        "Orthonormal sets",
+        "Orthogonal projection"
+      ],
+      "aliases_ar": [
+        "التعامد",
+        "تعامد المتجهات",
+        "المتجهات المتعامدة",
+        "الأشعة المتعامدة",
+        "الإسقاط المتعامد"
+      ]
+    },
+    {
+      "topic_id": "LA_ORTHO_DIAG",
+      "aliases_en": [
+        "Orthogonal diagonalization",
+        "Orthogonal diagonalization of symmetric matrices",
+        "Orthogonally diagonalizable matrices"
+      ],
+      "aliases_ar": [
+        "التقطير المتعامد",
+        "الإقطار المتعامد",
+        "تقطير المصفوفات المتناظرة بمصفوفة متعامدة"
+      ]
+    },
+    {
+      "topic_id": "LA_ORTHO_MATRIX",
+      "aliases_en": [
+        "Orthogonal matrices",
+        "Orthogonal matrix",
+        "Orthonormal column matrices"
+      ],
+      "aliases_ar": [
+        "المصفوفات المتعامدة",
+        "المصفوفة المتعامدة",
+        "مصفوفة متعامدة"
+      ]
+    },
+    {
+      "topic_id": "LA_RANK",
+      "aliases_en": [
+        "Rank and nullity",
+        "Matrix rank",
+        "Rank of a matrix",
+        "Nullity",
+        "Rank-nullity theorem"
+      ],
+      "aliases_ar": [
+        "الرتبة وبعد النواة",
+        "رتبة المصفوفة",
+        "انعدامية المصفوفة",
+        "الرتبة والانعدامية",
+        "مبرهنة الرتبة"
+      ]
+    },
+    {
+      "topic_id": "LA_SIMILARITY",
+      "aliases_en": [
+        "Similar matrices",
+        "Matrix similarity",
+        "Similarity transformation of matrices",
+        "Similar matrix"
+      ],
+      "aliases_ar": [
+        "المصفوفات المتشابهة",
+        "تشابه المصفوفات",
+        "المصفوفة المشابهة"
+      ]
+    },
+    {
+      "topic_id": "LA_SPACES",
+      "aliases_en": [
+        "Column, row and null spaces",
+        "Column space",
+        "Row space",
+        "Fundamental subspaces of a matrix"
+      ],
+      "aliases_ar": [
+        "فضاءات الأعمدة والأسطر والنواة",
+        "فضاء الأعمدة",
+        "فضاء الأسطر",
+        "الفضاءات المرافقة للمصفوفة",
+        "الفضاء المعدوم للمصفوفة"
+      ]
+    },
+    {
+      "topic_id": "LA_SPAN",
+      "aliases_en": [
+        "Spanning sets",
+        "Span",
+        "Linear span",
+        "Linear combinations",
+        "Spanning set",
+        "Generating sets"
+      ],
+      "aliases_ar": [
+        "المجموعات المولدة",
+        "المجموعة المولدة",
+        "التركيب الخطي",
+        "التراكيب الخطية",
+        "توليد الفضاء المتجهي",
+        "الامتداد الخطي"
+      ]
+    },
+    {
+      "topic_id": "LA_SPECIAL_MATRICES",
+      "aliases_en": [
+        "Special types of matrices",
+        "Types of matrices",
+        "Symmetric matrices",
+        "Diagonal matrix",
+        "Triangular matrices",
+        "Identity matrix",
+        "Hermitian matrices"
+      ],
+      "aliases_ar": [
+        "أنواع المصفوفات الخاصة",
+        "أنواع المصفوفات",
+        "المصفوفات المتناظرة",
+        "المصفوفة القطرية",
+        "المصفوفة المثلثية",
+        "المصفوفة الواحدية",
+        "مصفوفة الوحدة",
+        "المصفوفة الهرميتية"
+      ]
+    },
+    {
+      "topic_id": "LA_SUBSPACE",
+      "aliases_en": [
+        "Subspaces",
+        "Subspace",
+        "Vector subspaces",
+        "Linear subspace"
+      ],
+      "aliases_ar": [
+        "الفضاءات الجزئية",
+        "الفضاء المتجهي الجزئي",
+        "الفضاءات المتجهية الجزئية",
+        "الفضاء الشعاعي الجزئي",
+        "الفضاء الجزئي"
+      ]
+    },
+    {
+      "topic_id": "LA_SYSTEMS",
+      "aliases_en": [
+        "Linear systems",
+        "Systems of linear equations",
+        "Simultaneous linear equations",
+        "Homogeneous linear systems",
+        "Linear equation systems"
+      ],
+      "aliases_ar": [
+        "نظم المعادلات الخطية",
+        "جمل المعادلات الخطية",
+        "جملة المعادلات الخطية",
+        "أنظمة المعادلات الخطية",
+        "المعادلات الخطية الآنية",
+        "الجمل الخطية المتجانسة"
+      ]
+    },
+    {
+      "topic_id": "LA_VECTOR_SPACES",
+      "aliases_en": [
+        "Vector spaces",
+        "Vector space",
+        "Linear spaces",
+        "Linear space"
+      ],
+      "aliases_ar": [
+        "الفضاءات الشعاعية",
+        "الفضاءات المتجهية",
+        "الفضاء المتجهي",
+        "الفضاء الشعاعي",
+        "فضاء المتجهات",
+        "الفضاءات الخطية"
+      ]
+    },
+    {
+      "topic_id": "MATH_CARTESIAN_PRODUCT",
+      "aliases_en": [
+        "Cartesian product of sets",
+        "Cartesian product",
+        "Ordered pairs"
+      ],
+      "aliases_ar": [
+        "الجداء الديكارتي للمجموعات",
+        "الجداء الديكارتي",
+        "الضرب الديكارتي",
+        "الأزواج المرتبة",
+        "حاصل الضرب الديكارتي"
+      ]
+    },
+    {
+      "topic_id": "MATH_CONDITIONALS",
+      "aliases_en": [
+        "Conditional and biconditional propositions",
+        "Logical implication",
+        "Conditional propositions",
+        "Biconditional",
+        "If and only if",
+        "Contrapositive"
+      ],
+      "aliases_ar": [
+        "القضايا الشرطية أحادية وثنائية الجانب",
+        "القضية الشرطية",
+        "الاقتضاء المنطقي",
+        "الشرط المزدوج",
+        "القضية الشرطية المزدوجة",
+        "المكافئ العكسي",
+        "إذا وفقط إذا"
+      ]
+    },
+    {
+      "topic_id": "MATH_CROSS_PRODUCT",
+      "aliases_en": [
+        "Cross product",
+        "Vector product",
+        "Vector cross product",
+        "Cross product of vectors"
+      ],
+      "aliases_ar": [
+        "الجداء الشعاعي",
+        "الجداء المتجهي",
+        "الضرب الاتجاهي",
+        "الضرب المتجهي"
+      ]
+    },
+    {
+      "topic_id": "MATH_DOT_PRODUCT",
+      "aliases_en": [
+        "Dot product",
+        "Dot product of vectors",
+        "Scalar product of two vectors"
+      ],
+      "aliases_ar": [
+        "الجداء السلمي",
+        "الجداء العددي",
+        "الضرب النقطي",
+        "الضرب القياسي للمتجهات",
+        "الجداء السلمي لشعاعين"
+      ]
+    },
+    {
+      "topic_id": "MATH_EQUIVALENCE_RELATIONS",
+      "aliases_en": [
+        "Equivalence relations, classes and partitions",
+        "Equivalence relations",
+        "Equivalence relation",
+        "Equivalence classes",
+        "Partition of a set"
+      ],
+      "aliases_ar": [
+        "علاقات التكافؤ وصفوف التكافؤ والتجزئة",
+        "علاقة التكافؤ",
+        "علاقات التكافؤ",
+        "صفوف التكافؤ",
+        "تجزئة مجموعة",
+        "صف التكافؤ"
+      ]
+    },
+    {
+      "topic_id": "MATH_INDUCTION",
+      "aliases_en": [
+        "Mathematical induction",
+        "Proof by induction",
+        "Principle of mathematical induction",
+        "Induction proof"
+      ],
+      "aliases_ar": [
+        "الاستقراء الرياضي",
+        "البرهان بالتدريج",
+        "البرهان بالاستقراء",
+        "الاستقراء الرياضي التام",
+        "مبدأ الاستقراء الرياضي"
+      ]
+    },
+    {
+      "topic_id": "MATH_INFERENCE_RULES",
+      "aliases_en": [
+        "Arguments and rules of inference",
+        "Rules of inference",
+        "Inference rules",
+        "Logical arguments",
+        "Modus ponens",
+        "Modus tollens",
+        "Valid arguments"
+      ],
+      "aliases_ar": [
+        "المناقشات وقواعد الاستدلال",
+        "قواعد الاستدلال",
+        "قواعد الاستنتاج المنطقي",
+        "المناقشات المنطقية",
+        "الحجج المنطقية",
+        "الاستدلال المنطقي"
+      ]
+    },
+    {
+      "topic_id": "MATH_LOGICAL_EQUIVALENCE",
+      "aliases_en": [
+        "Logical equivalence, tautology and contradiction",
+        "Logical equivalence",
+        "Tautology",
+        "Tautologies and contradictions",
+        "Logical equivalences"
+      ],
+      "aliases_ar": [
+        "التكافؤ المنطقي والقضايا الصحيحة دوماً والتناقض",
+        "التكافؤ المنطقي",
+        "القضية الصحيحة دوماً",
+        "الطوطولوجيا",
+        "التناقض المنطقي",
+        "تحصيل الحاصل"
+      ]
+    },
+    {
+      "topic_id": "MATH_NUMBER_SETS",
+      "aliases_en": [
+        "Number sets, intervals and neighborhoods",
+        "Number sets",
+        "Sets of numbers",
+        "Real intervals",
+        "Neighborhood of a point",
+        "Real numbers"
+      ],
+      "aliases_ar": [
+        "المجموعات العددية والمجالات والجوار",
+        "المجموعات العددية",
+        "مجموعات الأعداد",
+        "المجالات الحقيقية",
+        "جوار نقطة",
+        "الأعداد الحقيقية",
+        "الفترات الحقيقية"
+      ]
+    },
+    {
+      "topic_id": "MATH_ORDER_RELATIONS",
+      "aliases_en": [
+        "Partial and total orders",
+        "Order relations",
+        "Partial order",
+        "Partially ordered sets",
+        "Posets",
+        "Total order",
+        "Hasse diagram"
+      ],
+      "aliases_ar": [
+        "علاقات الترتيب الجزئي والكلي",
+        "علاقة الترتيب",
+        "علاقات الترتيب",
+        "الترتيب الجزئي",
+        "الترتيب الكلي",
+        "المجموعات المرتبة جزئياً",
+        "مخطط هاس"
+      ]
+    },
+    {
+      "topic_id": "MATH_PREDICATES",
+      "aliases_en": [
+        "Predicates (propositional functions)",
+        "Predicates",
+        "Predicate logic",
+        "Propositional functions",
+        "Open sentences",
+        "Open statements"
+      ],
+      "aliases_ar": [
+        "القضايا المفتوحة (التابعية)",
+        "القضايا المفتوحة",
+        "القضية المفتوحة",
+        "منطق المحمولات",
+        "الجملة المفتوحة",
+        "التوابع القضوية"
+      ]
+    },
+    {
+      "topic_id": "MATH_PROOF_METHODS",
+      "aliases_en": [
+        "Mathematical proof methods",
+        "Proof techniques",
+        "Methods of proof",
+        "Direct proof",
+        "Proof by contradiction",
+        "Proof by contrapositive",
+        "Mathematical proof"
+      ],
+      "aliases_ar": [
+        "طرائق البرهان الرياضي",
+        "طرائق البرهان",
+        "طرق البرهان",
+        "البرهان المباشر",
+        "البرهان بنقض الفرض",
+        "البرهان بالتناقض",
+        "أساليب البرهان",
+        "البرهان بالخلف"
+      ]
+    },
+    {
+      "topic_id": "MATH_PROPOSITIONAL_LOGIC",
+      "aliases_en": [
+        "Propositional logic and logical connectives",
+        "Propositional logic",
+        "Propositional calculus",
+        "Logical connectives",
+        "Propositions",
+        "Sentential logic"
+      ],
+      "aliases_ar": [
+        "منطق القضايا والروابط المنطقية",
+        "منطق القضايا",
+        "الروابط المنطقية",
+        "القضايا المنطقية",
+        "أدوات الربط المنطقية",
+        "القضية المنطقية",
+        "حساب القضايا"
+      ]
+    },
+    {
+      "topic_id": "MATH_QUANTIFIERS",
+      "aliases_en": [
+        "Universal and existential quantifiers",
+        "Quantifiers",
+        "Universal quantifier",
+        "Existential quantifier",
+        "For all and there exists",
+        "Quantified statements"
+      ],
+      "aliases_ar": [
+        "المكممات: الشمول والوجود",
+        "المكممات",
+        "مكمم الشمول",
+        "مكمم الوجود",
+        "المكمم الكلي",
+        "المكمم الوجودي"
+      ]
+    },
+    {
+      "topic_id": "MATH_RELATIONS",
+      "aliases_en": [
+        "Binary relations and their properties",
+        "Binary relations",
+        "Binary relation",
+        "Relations on sets",
+        "Properties of relations",
+        "Reflexive, symmetric and transitive relations"
+      ],
+      "aliases_ar": [
+        "العلاقات الثنائية وخواصها",
+        "العلاقات الثنائية",
+        "العلاقة الثنائية",
+        "خواص العلاقات",
+        "العلاقات على المجموعات",
+        "العلاقات الرياضية"
+      ]
+    },
+    {
+      "topic_id": "MATH_SETS",
+      "aliases_en": [
+        "Sets, subsets and power sets",
+        "Sets",
+        "Subsets",
+        "Power set",
+        "Set theory basics",
+        "Mathematical sets"
+      ],
+      "aliases_ar": [
+        "المجموعات والمجموعات الجزئية ومجموعة القوى",
+        "المجموعات الرياضية",
+        "المجموعات الجزئية",
+        "مجموعة أجزاء مجموعة",
+        "مجموعة القوى",
+        "نظرية المجموعات"
+      ]
+    },
+    {
+      "topic_id": "MATH_SET_OPERATIONS",
+      "aliases_en": [
+        "Set operations and set algebra",
+        "Set operations",
+        "Union and intersection",
+        "Set algebra",
+        "Complement of a set",
+        "De Morgan's laws for sets"
+      ],
+      "aliases_ar": [
+        "العمليات على المجموعات وجبر المجموعات",
+        "العمليات على المجموعات",
+        "الاجتماع والتقاطع",
+        "جبر المجموعات",
+        "متمم مجموعة",
+        "الاتحاد والتقاطع",
+        "فرق مجموعتين"
+      ]
+    },
+    {
+      "topic_id": "MATH_TRIPLE_PRODUCT",
+      "aliases_en": [
+        "Scalar triple product",
+        "Mixed product",
+        "Triple product",
+        "Box product",
+        "Scalar triple product of vectors"
+      ],
+      "aliases_ar": [
+        "الجداء المختلط",
+        "الجداء الثلاثي السلمي",
+        "الضرب المختلط",
+        "الجداء المختلط لثلاثة أشعة"
+      ]
+    },
+    {
+      "topic_id": "MATH_VECTORS",
+      "aliases_en": [
+        "Vectors",
+        "Vector",
+        "Geometric vectors",
+        "Vector components",
+        "Vector addition"
+      ],
+      "aliases_ar": [
+        "المتجهات",
+        "الأشعة",
+        "الشعاع",
+        "المتجه",
+        "المتجهات الهندسية",
+        "جمع المتجهات",
+        "مركبات الشعاع"
+      ]
+    },
+    {
+      "topic_id": "MECH_CIRCULAR_MOTION",
+      "aliases_en": [
+        "Uniform circular motion",
+        "Circular motion",
+        "Centripetal acceleration",
+        "Centripetal force"
+      ],
+      "aliases_ar": [
+        "الحركة الدائرية المنتظمة",
+        "الحركة الدائرية",
+        "التسارع المركزي",
+        "القوة الجاذبة المركزية"
+      ]
+    },
+    {
+      "topic_id": "MECH_COLLISIONS",
+      "aliases_en": [
+        "Collisions",
+        "Collision",
+        "Elastic collisions",
+        "Inelastic collisions",
+        "Impact between bodies"
+      ],
+      "aliases_ar": [
+        "التصادمات",
+        "التصادم",
+        "التصادم المرن",
+        "التصادم غير المرن",
+        "الصدم"
+      ]
+    },
+    {
+      "topic_id": "MECH_CONSERVATIVE_FORCES",
+      "aliases_en": [
+        "Conservative and non-conservative forces",
+        "Conservative forces",
+        "Conservative force",
+        "Non-conservative forces",
+        "Dissipative forces"
+      ],
+      "aliases_ar": [
+        "القوى المحافظة وغير المحافظة",
+        "القوى المحافظة",
+        "القوة المحافظة",
+        "القوى غير المحافظة",
+        "القوى المبددة"
+      ]
+    },
+    {
+      "topic_id": "MECH_DYNAMICS",
+      "aliases_en": [
+        "Particle dynamics",
+        "Newton's laws",
+        "Newton's laws of motion",
+        "Dynamics of a particle",
+        "Dynamics"
+      ],
+      "aliases_ar": [
+        "ديناميكا الجسيم",
+        "قوانين نيوتن",
+        "قوانين نيوتن في الحركة",
+        "التحريك",
+        "علم التحريك",
+        "ديناميك النقطة المادية",
+        "الديناميكا"
+      ]
+    },
+    {
+      "topic_id": "MECH_ELASTICITY",
+      "aliases_en": [
+        "Elastic force and Hooke's law",
+        "Hooke's law",
+        "Spring force",
+        "Elastic force",
+        "Hooke law"
+      ],
+      "aliases_ar": [
+        "قوة المرونة وقانون هوك",
+        "قانون هوك",
+        "قوة النابض",
+        "قوة المرونة",
+        "قوة الإرجاع المرنة"
+      ]
+    },
+    {
+      "topic_id": "MECH_ENERGY_CONSERVATION",
+      "aliases_en": [
+        "Conservation of energy",
+        "Energy conservation",
+        "Conservation of mechanical energy",
+        "Law of conservation of energy"
+      ],
+      "aliases_ar": [
+        "انحفاظ الطاقة",
+        "مبدأ انحفاظ الطاقة",
+        "انحفاظ الطاقة الميكانيكية",
+        "حفظ الطاقة",
+        "قانون حفظ الطاقة"
+      ]
+    },
+    {
+      "topic_id": "MECH_FRICTION",
+      "aliases_en": [
+        "Friction",
+        "Friction force",
+        "Static and kinetic friction",
+        "Frictional force"
+      ],
+      "aliases_ar": [
+        "الاحتكاك",
+        "قوة الاحتكاك",
+        "الاحتكاك السكوني والحركي",
+        "قوى الاحتكاك"
+      ]
+    },
+    {
+      "topic_id": "MECH_GRAVITATION",
+      "aliases_en": [
+        "Gravitation and weight",
+        "Gravity",
+        "Universal gravitation",
+        "Gravitational force",
+        "Weight of a body",
+        "Newton's law of gravitation"
+      ],
+      "aliases_ar": [
+        "الجاذبية والوزن",
+        "الجاذبية",
+        "قانون الجذب العام",
+        "قوة الثقالة",
+        "الثقل",
+        "قوة الجاذبية",
+        "التجاذب الكتلي"
+      ]
+    },
+    {
+      "topic_id": "MECH_KINEMATICS",
+      "aliases_en": [
+        "Kinematics",
+        "Kinematics of a particle",
+        "Velocity and acceleration",
+        "Projectile motion",
+        "Description of motion"
+      ],
+      "aliases_ar": [
+        "وصف الحركة",
+        "علم الحركة المجردة",
+        "الكينماتيك",
+        "السرعة والتسارع",
+        "الحركيات",
+        "حركة القذائف"
+      ]
+    },
+    {
+      "topic_id": "MECH_MOMENTUM",
+      "aliases_en": [
+        "Linear momentum and impulse",
+        "Linear momentum",
+        "Momentum",
+        "Impulse",
+        "Momentum conservation",
+        "Quantity of motion"
+      ],
+      "aliases_ar": [
+        "كمية الحركة والدفع",
+        "كمية الحركة",
+        "الدفع",
+        "الزخم الخطي",
+        "الزخم",
+        "كمية التحرك",
+        "انحفاظ كمية الحركة"
+      ]
+    },
+    {
+      "topic_id": "MECH_OSCILLATIONS",
+      "aliases_en": [
+        "Oscillatory motion",
+        "Mechanical oscillations",
+        "Simple harmonic motion",
+        "Harmonic motion",
+        "Oscillatory motion of a particle"
+      ],
+      "aliases_ar": [
+        "الحركة الاهتزازية",
+        "الحركة التوافقية البسيطة",
+        "الاهتزازات الميكانيكية",
+        "الحركة الجيبية",
+        "الهزازة التوافقية",
+        "الحركة التذبذبية"
+      ]
+    },
+    {
+      "topic_id": "MECH_PARTICLE_SYSTEMS",
+      "aliases_en": [
+        "Particle systems",
+        "Systems of particles",
+        "System of particles"
+      ],
+      "aliases_ar": [
+        "جمل الجسيمات",
+        "جملة نقاط مادية",
+        "أنظمة الجسيمات",
+        "مركز العطالة"
+      ]
+    },
+    {
+      "topic_id": "MECH_POWER",
+      "aliases_en": [
+        "Mechanical power",
+        "Rate of doing work"
+      ],
+      "aliases_ar": [
+        "الاستطاعة الميكانيكية",
+        "القدرة الميكانيكية",
+        "معدل إنجاز العمل"
+      ]
+    },
+    {
+      "topic_id": "MECH_PRESSURE",
+      "aliases_en": [
+        "Pressure",
+        "Mechanical pressure",
+        "Force per unit area",
+        "Pressure in physics"
+      ],
+      "aliases_ar": [
+        "الضغط الفيزيائي",
+        "القوة على واحدة المساحة",
+        "الضغط الميكانيكي"
+      ]
+    },
+    {
+      "topic_id": "MECH_ROTATION",
+      "aliases_en": [
+        "Rotational dynamics",
+        "Rotational motion",
+        "Torque",
+        "Angular momentum",
+        "Rotation of a rigid body"
+      ],
+      "aliases_ar": [
+        "الحركة الدورانية",
+        "عزم القوة",
+        "العزم الحركي",
+        "دوران الجسم الصلب",
+        "الزخم الزاوي",
+        "ديناميك الدوران",
+        "عزم الدوران"
+      ]
+    },
+    {
+      "topic_id": "MECH_STATIC_EQUILIBRIUM",
+      "aliases_en": [
+        "Static equilibrium of a rigid body",
+        "Static equilibrium",
+        "Equilibrium of a rigid body",
+        "Conditions for equilibrium"
+      ],
+      "aliases_ar": [
+        "التوازن السكوني للجسم الصلب",
+        "التوازن السكوني",
+        "توازن الجسم الصلب",
+        "شروط التوازن"
+      ]
+    },
+    {
+      "topic_id": "MECH_WORK_ENERGY",
+      "aliases_en": [
+        "Work and energy",
+        "Work-energy theorem",
+        "Kinetic energy",
+        "Work done by a force",
+        "Mechanical work and energy"
+      ],
+      "aliases_ar": [
+        "العمل والطاقة",
+        "الطاقة الحركية",
+        "نظرية الطاقة الحركية",
+        "عمل القوة",
+        "نظرية العمل والطاقة",
+        "العمل الميكانيكي"
+      ]
+    },
+    {
+      "topic_id": "MULTI_CHAIN",
+      "aliases_en": [
+        "Multivariable chain rule",
+        "Chain rule for several variables",
+        "Chain rule for partial derivatives"
+      ],
+      "aliases_ar": [
+        "قاعدة السلسلة لعدة متغيرات",
+        "اشتقاق التوابع المركبة لعدة متحولات",
+        "قاعدة السلسلة للمشتقات الجزئية"
+      ]
+    },
+    {
+      "topic_id": "MULTI_CHANGE",
+      "aliases_en": [
+        "Change of integration variables",
+        "Jacobian",
+        "Change of variables in multiple integrals",
+        "Jacobian determinant"
+      ],
+      "aliases_ar": [
+        "تبديل المتغيرات في التكامل المتعدد",
+        "اليعقوبي",
+        "محدد جاكوبي",
+        "تغيير المتحولات في التكاملات المتعددة",
+        "تبديل المتحولات في التكامل المضاعف"
+      ]
+    },
+    {
+      "topic_id": "MULTI_CONTINUITY",
+      "aliases_en": [
+        "Multivariable continuity",
+        "Continuity in several variables",
+        "Continuity of functions of two variables"
+      ],
+      "aliases_ar": [
+        "استمرار الدوال متعددة المتغيرات",
+        "استمرار التوابع بمتحولين",
+        "الاستمرار لعدة متحولات",
+        "استمرار توابع متعددة المتحولات"
+      ]
+    },
+    {
+      "topic_id": "MULTI_DIRECTIONAL",
+      "aliases_en": [
+        "Directional derivatives",
+        "Directional derivative",
+        "Derivative in a direction"
+      ],
+      "aliases_ar": [
+        "المشتقات الاتجاهية",
+        "المشتق الاتجاهي",
+        "المشتق وفق اتجاه",
+        "المشتقات الموجهة"
+      ]
+    },
+    {
+      "topic_id": "MULTI_DOUBLE",
+      "aliases_en": [
+        "Double integrals",
+        "Double integral",
+        "Double integration",
+        "Iterated integrals in two variables",
+        "Fubini's theorem for double integrals"
+      ],
+      "aliases_ar": [
+        "التكاملات الثنائية",
+        "التكامل الثنائي",
+        "التكامل المضاعف",
+        "التكاملات المضاعفة",
+        "التكامل المضاعف الثنائي"
+      ]
+    },
+    {
+      "topic_id": "MULTI_EXTREMA",
+      "aliases_en": [
+        "Multivariable extrema",
+        "Maxima and minima of several variables",
+        "Critical points of two-variable functions",
+        "Second partial derivative test",
+        "Multivariable optimization"
+      ],
+      "aliases_ar": [
+        "القيم القصوى لعدة متغيرات",
+        "القيم الحدية لتابع بمتحولين",
+        "القيم العظمى والصغرى لعدة متغيرات",
+        "النقاط الحرجة لتابع بمتحولين",
+        "القيم القصوى لتابع بمتحولين"
+      ]
+    },
+    {
+      "topic_id": "MULTI_FUNCTIONS",
+      "aliases_en": [
+        "Functions of two variables and their domains",
+        "Functions of two variables",
+        "Two-variable functions",
+        "Domain of a function of two variables",
+        "Functions of several variables"
+      ],
+      "aliases_ar": [
+        "التوابع بمتحولين ومنطلقاتها",
+        "التوابع بمتحولين",
+        "دوال بمتغيرين",
+        "توابع عدة متحولات",
+        "منطلق التابع بمتحولين",
+        "الدوال متعددة المتغيرات"
+      ]
+    },
+    {
+      "topic_id": "MULTI_HIGHER",
+      "aliases_en": [
+        "Higher partial derivatives",
+        "Second-order partial derivatives",
+        "Mixed partial derivatives",
+        "Clairaut's theorem",
+        "Schwarz theorem for mixed partials"
+      ],
+      "aliases_ar": [
+        "المشتقات الجزئية العليا",
+        "المشتقات الجزئية من مراتب عليا",
+        "المشتقات المختلطة",
+        "مبرهنة كليرو",
+        "مبرهنة شفارتز للمشتقات المختلطة",
+        "المشتقات الجزئية الثانية"
+      ]
+    },
+    {
+      "topic_id": "MULTI_IMPLICIT",
+      "aliases_en": [
+        "Implicit functions of several variables",
+        "Implicit functions in several variables",
+        "Implicit partial differentiation",
+        "Implicit function theorem"
+      ],
+      "aliases_ar": [
+        "التوابع الضمنية بعدة متغيرات",
+        "التوابع الضمنية لعدة متحولات",
+        "الاشتقاق الجزئي الضمني",
+        "مبرهنة التابع الضمني"
+      ]
+    },
+    {
+      "topic_id": "MULTI_LAGRANGE",
+      "aliases_en": [
+        "Lagrange multipliers",
+        "Lagrange multiplier method",
+        "Method of Lagrange multipliers",
+        "Constrained extrema"
+      ],
+      "aliases_ar": [
+        "مضاعفات لاغرانج",
+        "طريقة مضاعفات لاغرانج",
+        "مضاريب لاغرانج",
+        "القيم القصوى المقيدة",
+        "ضوارب لاغرانج"
+      ]
+    },
+    {
+      "topic_id": "MULTI_LIMITS",
+      "aliases_en": [
+        "Multivariable limits",
+        "Limits in several variables",
+        "Limits of functions of two variables",
+        "Path test for limits"
+      ],
+      "aliases_ar": [
+        "نهايات الدوال متعددة المتغيرات",
+        "نهايات التوابع بمتحولين",
+        "نهايات توابع عدة متحولات",
+        "نهاية تابع بمتحولين",
+        "طريقة المسارات"
+      ]
+    },
+    {
+      "topic_id": "MULTI_PARTIAL",
+      "aliases_en": [
+        "Partial derivatives",
+        "Partial derivative",
+        "Partial differentiation",
+        "First-order partial derivatives"
+      ],
+      "aliases_ar": [
+        "المشتقات الجزئية",
+        "المشتق الجزئي",
+        "الاشتقاق الجزئي",
+        "التفاضل الجزئي"
+      ]
+    },
+    {
+      "topic_id": "MULTI_POLAR",
+      "aliases_en": [
+        "Double integration in polar coordinates",
+        "Double integrals in polar coordinates",
+        "Polar double integrals"
+      ],
+      "aliases_ar": [
+        "التكامل الثنائي بالإحداثيات القطبية",
+        "التكامل المضاعف بالإحداثيات القطبية",
+        "التكاملات الثنائية القطبية"
+      ]
+    },
+    {
+      "topic_id": "MULTI_SADDLE",
+      "aliases_en": [
+        "Saddle points",
+        "Saddle point",
+        "Saddle points of a surface"
+      ],
+      "aliases_ar": [
+        "النقاط السرجية",
+        "نقطة السرج",
+        "نقاط السرج",
+        "النقطة السرجية"
+      ]
+    },
+    {
+      "topic_id": "MULTI_SURFACE",
+      "aliases_en": [
+        "Surface parametrization and area",
+        "Parametric surfaces",
+        "Surface area of parametric surfaces",
+        "Parametrized surfaces"
+      ],
+      "aliases_ar": [
+        "التمثيل الوسيطي للسطوح ومساحتها",
+        "السطوح الوسيطية",
+        "مساحة السطح الوسيطي",
+        "التمثيل الوسيطي للسطح"
+      ]
+    },
+    {
+      "topic_id": "MULTI_TANGENT",
+      "aliases_en": [
+        "Tangent planes and linearization",
+        "Tangent plane",
+        "Tangent plane to a surface",
+        "Linearization in two variables"
+      ],
+      "aliases_ar": [
+        "المستويات المماسة والتقريب الخطي",
+        "المستوي المماس",
+        "المستوي المماس لسطح",
+        "التقريب الخطي بمتحولين"
+      ]
+    },
+    {
+      "topic_id": "MULTI_TRIPLE",
+      "aliases_en": [
+        "Triple integrals",
+        "Triple integral",
+        "Triple integration"
+      ],
+      "aliases_ar": [
+        "التكاملات الثلاثية",
+        "التكامل الثلاثي",
+        "التكاملات المضاعفة الثلاثية"
+      ]
+    },
+    {
+      "topic_id": "NET_DEVICES",
+      "aliases_en": [
+        "Network devices",
+        "Networking devices",
+        "Routers and switches",
+        "Network hardware",
+        "Hubs, switches and routers"
+      ],
+      "aliases_ar": [
+        "أجهزة الشبكة",
+        "أجهزة الشبكات",
+        "الموجهات والمبدلات",
+        "معدات الشبكة",
+        "الراوتر والسويتش",
+        "الموجه"
+      ]
+    },
+    {
+      "topic_id": "NET_FUNDAMENTALS",
+      "aliases_en": [
+        "Computer network fundamentals and types",
+        "Computer networks",
+        "Computer networking basics",
+        "LAN and WAN",
+        "Types of networks",
+        "Networking fundamentals"
+      ],
+      "aliases_ar": [
+        "أساسيات الشبكات الحاسوبية وأنواعها",
+        "الشبكات الحاسوبية",
+        "شبكات الحاسوب",
+        "أنواع الشبكات",
+        "أساسيات الشبكات",
+        "الشبكة المحلية والشبكة الواسعة",
+        "شبكات الكمبيوتر"
+      ]
+    },
+    {
+      "topic_id": "NET_OSI",
+      "aliases_en": [
+        "OSI reference model",
+        "OSI model",
+        "OSI layers",
+        "Seven-layer network model",
+        "Open Systems Interconnection model"
+      ],
+      "aliases_ar": [
+        "نموذج الاتصال المفتوح OSI",
+        "نموذج OSI",
+        "طبقات OSI",
+        "الطبقات السبع للشبكة",
+        "النموذج المرجعي OSI",
+        "نموذج الربط البيني للأنظمة المفتوحة"
+      ]
+    },
+    {
+      "topic_id": "NET_PROTOCOLS",
+      "aliases_en": [
+        "Network protocols",
+        "Communication protocols",
+        "TCP/IP",
+        "Networking protocols",
+        "Internet protocols"
+      ],
+      "aliases_ar": [
+        "بروتوكولات الشبكات",
+        "بروتوكولات الاتصال",
+        "بروتوكولات الشبكة",
+        "بروتوكول TCP/IP",
+        "بروتوكولات الإنترنت"
+      ]
+    },
+    {
+      "topic_id": "NET_TOPOLOGY",
+      "aliases_en": [
+        "Network topologies",
+        "Network topology",
+        "Star, bus and ring topologies",
+        "Network layout"
+      ],
+      "aliases_ar": [
+        "طوبولوجيا الشبكات",
+        "طبولوجيا الشبكة",
+        "الشبكة النجمية والحلقية والخطية",
+        "هيكلية الشبكات",
+        "تخطيط الشبكة"
+      ]
+    },
+    {
+      "topic_id": "OHS_CAMPUS",
+      "aliases_en": [
+        "Campus safety",
+        "University campus safety",
+        "Campus emergency procedures"
+      ],
+      "aliases_ar": [
+        "سلامة الحرم الجامعي",
+        "السلامة في الحرم الجامعي",
+        "السلامة الجامعية",
+        "إجراءات الطوارئ في الجامعة"
+      ]
+    },
+    {
+      "topic_id": "OHS_HAZARD",
+      "aliases_en": [
+        "Hazard recognition",
+        "Hazard identification",
+        "Identifying hazards",
+        "Workplace hazards"
+      ],
+      "aliases_ar": [
+        "تمييز المخاطر",
+        "تحديد المخاطر",
+        "التعرف على المخاطر",
+        "مخاطر العمل"
+      ]
+    },
+    {
+      "topic_id": "OHS_LAB",
+      "aliases_en": [
+        "Laboratory safety",
+        "Lab safety",
+        "Laboratory safety rules"
+      ],
+      "aliases_ar": [
+        "السلامة في المختبر",
+        "السلامة المخبرية",
+        "قواعد السلامة في المخبر",
+        "أمان المختبرات"
+      ]
+    },
+    {
+      "topic_id": "OHS_PREVENTION",
+      "aliases_en": [
+        "Prevention and corrective action",
+        "Accident prevention",
+        "Corrective and preventive action",
+        "Risk prevention at work"
+      ],
+      "aliases_ar": [
+        "الوقاية والإجراءات التصحيحية",
+        "الوقاية من الحوادث",
+        "الإجراءات التصحيحية والوقائية",
+        "الوقاية من المخاطر المهنية"
+      ]
+    },
+    {
+      "topic_id": "OOP_ABSTRACTION",
+      "aliases_en": [
+        "Abstraction and abstract classes",
+        "Abstract classes",
+        "Abstract class",
+        "Abstract methods",
+        "Object-oriented abstraction"
+      ],
+      "aliases_ar": [
+        "التجريد والأصناف المجردة",
+        "التجريد في البرمجة",
+        "الأصناف المجردة",
+        "الصنف المجرد",
+        "الكلاس المجرد",
+        "الدوال المجردة",
+        "التوابع المجردة"
+      ]
+    },
+    {
+      "topic_id": "OOP_CLASSES",
+      "aliases_en": [
+        "Classes and objects",
+        "Objects and classes",
+        "Class and object",
+        "Class instances",
+        "Attributes and methods"
+      ],
+      "aliases_ar": [
+        "الأصناف والكائنات",
+        "الأصناف",
+        "الكائنات",
+        "الصفوف والأغراض",
+        "الكلاسات والكائنات",
+        "الصنف والكائن",
+        "الفئات والكائنات"
+      ]
+    },
+    {
+      "topic_id": "OOP_CLASS_RELATIONSHIPS",
+      "aliases_en": [
+        "Association, aggregation and composition",
+        "Class relationships",
+        "Object composition",
+        "Aggregation and composition",
+        "Has-a relationship"
+      ],
+      "aliases_ar": [
+        "الارتباط والتجميع والتركيب بين الأصناف",
+        "العلاقات بين الأصناف",
+        "التجميع والتركيب بين الأصناف",
+        "علاقة يملك",
+        "العلاقات بين الكلاسات"
+      ]
+    },
+    {
+      "topic_id": "OOP_CONSTRUCTORS",
+      "aliases_en": [
+        "Constructors and object initialization",
+        "Constructor",
+        "Class constructors",
+        "Object initialization",
+        "Constructor chaining",
+        "Default constructor"
+      ],
+      "aliases_ar": [
+        "البواني وتهيئة الكائنات",
+        "الباني",
+        "البواني",
+        "المشيد",
+        "المشيدات",
+        "دالة البناء",
+        "تابع الباني",
+        "الباني الافتراضي"
+      ]
+    },
+    {
+      "topic_id": "OOP_ENCAPSULATION",
+      "aliases_en": [
+        "Encapsulation",
+        "Data encapsulation",
+        "Access modifiers",
+        "Getters and setters",
+        "Information hiding",
+        "Data hiding"
+      ],
+      "aliases_ar": [
+        "التغليف",
+        "التغليف البرمجي",
+        "الكبسلة",
+        "محددات الوصول",
+        "إخفاء البيانات",
+        "إخفاء المعلومات",
+        "تغليف البيانات"
+      ]
+    },
+    {
+      "topic_id": "OOP_FINAL",
+      "aliases_en": [
+        "Final variables, methods and classes",
+        "Final keyword",
+        "Java final modifier",
+        "Final classes and methods"
+      ],
+      "aliases_ar": [
+        "المتغيرات والتوابع والأصناف النهائية",
+        "الكلمة المفتاحية final",
+        "الأصناف النهائية",
+        "التوابع النهائية",
+        "المتغيرات النهائية"
+      ]
+    },
+    {
+      "topic_id": "OOP_INHERITANCE",
+      "aliases_en": [
+        "Class inheritance",
+        "Object-oriented inheritance",
+        "Superclass and subclass",
+        "Derived classes",
+        "Is-a relationship"
+      ],
+      "aliases_ar": [
+        "الوراثة البرمجية",
+        "وراثة الأصناف",
+        "الوراثة في البرمجة كائنية التوجه",
+        "الصنف الأب والصنف الابن",
+        "الأصناف المشتقة",
+        "التوريث البرمجي"
+      ]
+    },
+    {
+      "topic_id": "OOP_INTERFACES",
+      "aliases_en": [
+        "Programming interfaces in OOP",
+        "Java interfaces",
+        "Interface types",
+        "Interface implementation"
+      ],
+      "aliases_ar": [
+        "الواجهات البرمجية في Java",
+        "واجهات Java",
+        "تنفيذ الواجهات",
+        "الواجهات في البرمجة كائنية التوجه"
+      ]
+    },
+    {
+      "topic_id": "OOP_NESTED_CLASSES",
+      "aliases_en": [
+        "Nested, inner and anonymous classes",
+        "Inner classes",
+        "Nested classes",
+        "Anonymous classes",
+        "Local classes",
+        "Static nested classes"
+      ],
+      "aliases_ar": [
+        "الأصناف المتداخلة والداخلية والمجهولة",
+        "الأصناف الداخلية",
+        "الأصناف المتداخلة",
+        "الأصناف المجهولة",
+        "الكلاسات الداخلية",
+        "الصفوف الداخلية",
+        "الكلاسات المجهولة"
+      ]
+    },
+    {
+      "topic_id": "OOP_POLYMORPHISM",
+      "aliases_en": [
+        "Polymorphism",
+        "Method overriding",
+        "Dynamic binding",
+        "Subtype polymorphism",
+        "Dynamic dispatch",
+        "Polymorphic behavior"
+      ],
+      "aliases_ar": [
+        "تعدد الأشكال",
+        "التعددية الشكلية",
+        "إعادة تعريف التوابع",
+        "الربط الديناميكي",
+        "تعددية الأشكال",
+        "إعادة تعريف الدوال",
+        "البوليمورفيزم"
+      ]
+    },
+    {
+      "topic_id": "OOP_STATIC_MEMBERS",
+      "aliases_en": [
+        "Static members",
+        "Static fields and methods",
+        "Class members",
+        "Static keyword in Java",
+        "Class variables"
+      ],
+      "aliases_ar": [
+        "الأعضاء الساكنة",
+        "أعضاء الصنف الساكنة",
+        "المتغيرات الساكنة",
+        "الدوال الساكنة",
+        "متغيرات الصنف",
+        "الأعضاء الستاتيكية"
+      ]
+    },
+    {
+      "topic_id": "ORIENT_CENG",
+      "aliases_en": [
+        "Computer engineering studies",
+        "Introduction to computer engineering",
+        "Computer engineering orientation",
+        "Computer engineering program overview"
+      ],
+      "aliases_ar": [
+        "التعريف بدراسة هندسة الحاسوب",
+        "مدخل إلى هندسة الحاسوب",
+        "مقدمة في هندسة الحاسوب",
+        "التعريف بهندسة الحاسوب"
+      ]
+    },
+    {
+      "topic_id": "ORIENT_EXCHANGE",
+      "aliases_en": [
+        "Clubs and exchanges",
+        "Student exchange programs",
+        "Student clubs",
+        "Exchange opportunities"
+      ],
+      "aliases_ar": [
+        "النوادي والتبادل الطلابي",
+        "برامج التبادل الطلابي",
+        "النوادي الطلابية",
+        "الأندية الطلابية"
+      ]
+    },
+    {
+      "topic_id": "ORIENT_FACILITIES",
+      "aliases_en": [
+        "Computing facilities",
+        "Computer labs and services",
+        "Departmental computing resources"
+      ],
+      "aliases_ar": [
+        "مرافق الحوسبة",
+        "مخابر الحاسوب",
+        "مختبرات الحاسوب",
+        "موارد الحوسبة في القسم"
+      ]
+    },
+    {
+      "topic_id": "ORIENT_INTERNSHIPS",
+      "aliases_en": [
+        "Internship planning",
+        "Internships",
+        "Summer practice",
+        "Summer internship planning"
+      ],
+      "aliases_ar": [
+        "التخطيط للتدريب الصيفي",
+        "التدريب الصيفي",
+        "التدريب العملي الصيفي",
+        "التدريب الميداني"
+      ]
+    },
+    {
+      "topic_id": "ORIENT_RESEARCH",
+      "aliases_en": [
+        "Departmental research",
+        "Research areas of the department",
+        "Department research groups"
+      ],
+      "aliases_ar": [
+        "أبحاث القسم",
+        "مجالات البحث في القسم",
+        "مجموعات البحث في القسم",
+        "الأبحاث في القسم"
+      ]
+    },
+    {
+      "topic_id": "PHYS_DIMENSIONS",
+      "aliases_en": [
+        "Physical quantities, units and dimensional analysis",
+        "Dimensional analysis",
+        "SI units",
+        "Units of measurement",
+        "Physical quantities",
+        "Units and dimensions"
+      ],
+      "aliases_ar": [
+        "المقادير الفيزيائية والواحدات والتحليل البعدي",
+        "التحليل البعدي",
+        "معادلات الأبعاد",
+        "الواحدات الدولية",
+        "المقادير الفيزيائية",
+        "وحدات القياس",
+        "الواحدات والأبعاد"
+      ]
+    },
+    {
+      "topic_id": "PHYS_MEASUREMENT_ERROR",
+      "aliases_en": [
+        "Measurement error and uncertainty",
+        "Measurement errors",
+        "Measurement uncertainty",
+        "Absolute and relative error",
+        "Experimental error"
+      ],
+      "aliases_ar": [
+        "الخطأ والارتياب في القياس",
+        "أخطاء القياس",
+        "الارتياب في القياس",
+        "الخطأ المطلق والخطأ النسبي",
+        "الخطأ التجريبي"
+      ]
+    },
+    {
+      "topic_id": "PHYS_NUMERICAL_METHODS",
+      "aliases_en": [
+        "Scientific notation and rounding",
+        "Scientific notation",
+        "Rounding numbers",
+        "Powers of ten notation",
+        "Significant figures"
+      ],
+      "aliases_ar": [
+        "التدوين العلمي والتقريب",
+        "التدوين العلمي",
+        "الكتابة العلمية للأعداد",
+        "تقريب الأعداد",
+        "الترميز العلمي",
+        "الأرقام المعنوية"
+      ]
+    },
+    {
+      "topic_id": "PHYS_SCIENTIFIC_METHOD",
+      "aliases_en": [
+        "Scientific method",
+        "Steps of the scientific method",
+        "Scientific inquiry"
+      ],
+      "aliases_ar": [
+        "المنهج العلمي",
+        "خطوات المنهج العلمي",
+        "الطريقة العلمية",
+        "المنهج التجريبي"
+      ]
+    },
+    {
+      "topic_id": "PROG_ALIASING",
+      "aliases_en": [
+        "Reference aliasing",
+        "Object references",
+        "Shared references",
+        "Reference semantics"
+      ],
+      "aliases_ar": [
+        "تعدد الأسماء لنفس الكائن",
+        "المراجع إلى الكائنات",
+        "نسخ المرجع",
+        "المؤشر المرجعي للكائن",
+        "المتغيرات المرجعية"
+      ]
+    },
+    {
+      "topic_id": "PROG_ARRAYS",
+      "aliases_en": [
+        "Arrays",
+        "Array",
+        "One-dimensional arrays",
+        "Two-dimensional arrays",
+        "Array data structure"
+      ],
+      "aliases_ar": [
+        "المصفوفات البرمجية",
+        "المصفوفات في البرمجة",
+        "المصفوفة البرمجية",
+        "المصفوفات أحادية البعد",
+        "المصفوفات ثنائية البعد في البرمجة"
+      ]
+    },
+    {
+      "topic_id": "PROG_ASSIGNMENT",
+      "aliases_en": [
+        "Variables and assignment",
+        "Programming variables",
+        "Assignment statement",
+        "Variable declaration",
+        "Variables in programming"
+      ],
+      "aliases_ar": [
+        "المتغيرات والإسناد",
+        "المتحولات في البرمجة",
+        "المتغيرات البرمجية",
+        "تعليمة الإسناد",
+        "التصريح عن المتغيرات",
+        "الإسناد"
+      ]
+    },
+    {
+      "topic_id": "PROG_C",
+      "aliases_en": [
+        "C programming",
+        "C language",
+        "C programming language",
+        "Programming in C"
+      ],
+      "aliases_ar": [
+        "البرمجة بلغة C",
+        "لغة C",
+        "لغة سي",
+        "البرمجة بلغة سي"
+      ]
+    },
+    {
+      "topic_id": "PROG_CHANGE",
+      "aliases_en": [
+        "Adapting existing programs",
+        "Modifying existing code",
+        "Program modification",
+        "Code modification"
+      ],
+      "aliases_ar": [
+        "تعديل البرامج وفق المتطلبات",
+        "تعديل البرامج",
+        "تعديل الشيفرة",
+        "تعديل برنامج موجود"
+      ]
+    },
+    {
+      "topic_id": "PROG_COMPREHENSIONS",
+      "aliases_en": [
+        "List and set comprehensions",
+        "List comprehension",
+        "List comprehensions",
+        "Set comprehensions",
+        "Python comprehensions"
+      ],
+      "aliases_ar": [
+        "بناء القوائم والمجموعات بالتعبيرات المختصرة",
+        "اشتمال القوائم",
+        "التعابير المختصرة للقوائم",
+        "بناء القوائم المختصر"
+      ]
+    },
+    {
+      "topic_id": "PROG_CONDITIONS",
+      "aliases_en": [
+        "Conditional execution",
+        "If statements",
+        "If-else",
+        "Selection statements",
+        "Switch statement",
+        "Branching"
+      ],
+      "aliases_ar": [
+        "التعليمات الشرطية",
+        "البنى الشرطية",
+        "الجمل الشرطية في البرمجة",
+        "تعليمة if",
+        "تعليمة switch",
+        "بنى الاختيار",
+        "التنفيذ الشرطي"
+      ]
+    },
+    {
+      "topic_id": "PROG_CONTAINERS",
+      "aliases_en": [
+        "Strings, lists and tuples",
+        "Python lists",
+        "Lists and tuples",
+        "Python sequence types",
+        "Python strings"
+      ],
+      "aliases_ar": [
+        "السلاسل والقوائم والصفوف",
+        "القوائم والصفوف في بايثون",
+        "القوائم في بايثون",
+        "السلاسل النصية في بايثون",
+        "أنماط المتتابعات"
+      ]
+    },
+    {
+      "topic_id": "PROG_CPP",
+      "aliases_en": [
+        "C++ programming",
+        "C++",
+        "C++ language",
+        "C++ programming language",
+        "Programming in C++"
+      ],
+      "aliases_ar": [
+        "البرمجة بلغة C++",
+        "لغة C++",
+        "لغة سي بلس بلس",
+        "البرمجة بلغة سي بلس بلس"
+      ]
+    },
+    {
+      "topic_id": "PROG_C_LIB",
+      "aliases_en": [
+        "C standard library",
+        "Standard C library",
+        "C library functions",
+        "libc"
+      ],
+      "aliases_ar": [
+        "مكتبة C القياسية",
+        "مكتبة C المعيارية",
+        "توابع مكتبة C",
+        "مكتبات لغة C"
+      ]
+    },
+    {
+      "topic_id": "PROG_C_STRINGS",
+      "aliases_en": [
+        "C string functions",
+        "C strings",
+        "String handling in C",
+        "string.h functions"
+      ],
+      "aliases_ar": [
+        "دوال السلاسل النصية في C",
+        "السلاسل النصية في لغة C",
+        "السلاسل المحرفية في C",
+        "توابع السلاسل في C"
+      ]
+    },
+    {
+      "topic_id": "PROG_DYNAMIC_MEMORY",
+      "aliases_en": [
+        "Dynamic memory allocation",
+        "Dynamic memory",
+        "Heap allocation",
+        "malloc and free",
+        "Memory allocation at run time"
+      ],
+      "aliases_ar": [
+        "الحجز الديناميكي للذاكرة",
+        "حجز الذاكرة الديناميكي",
+        "التخصيص الديناميكي للذاكرة",
+        "الذاكرة الديناميكية",
+        "إدارة الذاكرة ديناميكياً"
+      ]
+    },
+    {
+      "topic_id": "PROG_ERRORS",
+      "aliases_en": [
+        "Compilation and runtime checks",
+        "Compile-time errors",
+        "Runtime errors",
+        "Syntax errors",
+        "Programming errors"
+      ],
+      "aliases_ar": [
+        "التحقق أثناء الترجمة والتشغيل",
+        "أخطاء الترجمة",
+        "أخطاء وقت التنفيذ",
+        "الأخطاء البرمجية",
+        "أخطاء وقت التشغيل",
+        "أخطاء الصياغة البرمجية"
+      ]
+    },
+    {
+      "topic_id": "PROG_EXECUTION_MODE",
+      "aliases_en": [
+        "Compilation and interpretation",
+        "Compilation versus interpretation",
+        "Compiled and interpreted languages",
+        "Compiling and interpreting"
+      ],
+      "aliases_ar": [
+        "الترجمة والتفسير",
+        "اللغات المترجمة والمفسرة",
+        "الفرق بين المترجم والمفسر",
+        "الترجمة البرمجية والتفسير"
+      ]
+    },
+    {
+      "topic_id": "PROG_EXPRESSIONS",
+      "aliases_en": [
+        "Expression evaluation",
+        "Expressions",
+        "Evaluating expressions",
+        "Arithmetic and logical expressions"
+      ],
+      "aliases_ar": [
+        "تقييم التعابير",
+        "التعابير البرمجية",
+        "التعابير الحسابية والمنطقية",
+        "حساب قيمة التعبير"
+      ]
+    },
+    {
+      "topic_id": "PROG_FILE_IO",
+      "aliases_en": [
+        "File input and output",
+        "File handling",
+        "File I/O",
+        "Reading and writing files"
+      ],
+      "aliases_ar": [
+        "القراءة من الملفات والكتابة فيها",
+        "التعامل مع الملفات برمجياً",
+        "قراءة الملفات وكتابتها",
+        "إدخال وإخراج الملفات"
+      ]
+    },
+    {
+      "topic_id": "PROG_FUNCTIONS",
+      "aliases_en": [
+        "Programming functions",
+        "Functions in programming",
+        "Subroutines",
+        "User-defined functions",
+        "Function definition and call"
+      ],
+      "aliases_ar": [
+        "الدوال البرمجية",
+        "التوابع البرمجية",
+        "التوابع في البرمجة",
+        "الدوال في البرمجة",
+        "البرامج الفرعية",
+        "تعريف التوابع واستدعاؤها"
+      ]
+    },
+    {
+      "topic_id": "PROG_IO",
+      "aliases_en": [
+        "Input and output",
+        "Console input and output",
+        "Standard input and output",
+        "I/O statements"
+      ],
+      "aliases_ar": [
+        "الإدخال والإخراج",
+        "الدخل والخرج في البرمجة",
+        "تعليمات الإدخال والإخراج",
+        "القراءة والطباعة على الشاشة"
+      ]
+    },
+    {
+      "topic_id": "PROG_JAVA",
+      "aliases_en": [
+        "Java programming",
+        "Java",
+        "Java language",
+        "Java programming language",
+        "Programming in Java"
+      ],
+      "aliases_ar": [
+        "البرمجة بلغة Java",
+        "لغة Java",
+        "لغة جافا",
+        "البرمجة بلغة جافا"
+      ]
+    },
+    {
+      "topic_id": "PROG_LOOPS",
+      "aliases_en": [
+        "Loops",
+        "Iteration",
+        "Loop statements",
+        "For and while loops",
+        "Repetition statements",
+        "Iterative control structures"
+      ],
+      "aliases_ar": [
+        "الحلقات التكرارية",
+        "حلقات التكرار",
+        "البنى التكرارية",
+        "حلقة for",
+        "حلقة while",
+        "التكرار البرمجي"
+      ]
+    },
+    {
+      "topic_id": "PROG_MODULAR",
+      "aliases_en": [
+        "Modular decomposition",
+        "Modular programming",
+        "Modularity",
+        "Program decomposition"
+      ],
+      "aliases_ar": [
+        "التقسيم إلى وحدات",
+        "البرمجة المعيارية",
+        "تجزئة البرنامج إلى وحدات"
+      ]
+    },
+    {
+      "topic_id": "PROG_NUMERIC_EFFECTS",
+      "aliases_en": [
+        "Overflow and truncation",
+        "Integer overflow",
+        "Numeric overflow",
+        "Arithmetic overflow"
+      ],
+      "aliases_ar": [
+        "الطفح والاقتطاع العددي",
+        "طفحان الأعداد",
+        "الطفح العددي",
+        "الفيض العددي",
+        "اقتطاع الأعداد"
+      ]
+    },
+    {
+      "topic_id": "PROG_OVERLOADING",
+      "aliases_en": [
+        "Function overloading",
+        "Method overloading",
+        "Overloading",
+        "Overloaded functions",
+        "Constructor overloading"
+      ],
+      "aliases_ar": [
+        "التحميل الزائد للتوابع",
+        "التحميل الزائد",
+        "تحميل التوابع",
+        "زيادة تحميل الدوال",
+        "التحميل الزائد للدوال"
+      ]
+    },
+    {
+      "topic_id": "PROG_PARADIGMS",
+      "aliases_en": [
+        "Programming paradigms",
+        "Programming styles",
+        "Procedural and object-oriented programming",
+        "Types of programming paradigms"
+      ],
+      "aliases_ar": [
+        "أنماط البرمجة",
+        "نماذج البرمجة",
+        "أساليب البرمجة",
+        "البرمجة الإجرائية وكائنية التوجه",
+        "مناهج البرمجة"
+      ]
+    },
+    {
+      "topic_id": "PROG_PARAMS",
+      "aliases_en": [
+        "Parameter passing",
+        "Call by value",
+        "Call by reference",
+        "Pass by value",
+        "Pass by reference",
+        "Arguments and parameters"
+      ],
+      "aliases_ar": [
+        "تمرير المعاملات",
+        "التمرير بالقيمة",
+        "التمرير بالمرجع",
+        "تمرير الوسطاء",
+        "تمرير البارامترات",
+        "الاستدعاء بالقيمة والاستدعاء بالمرجع"
+      ]
+    },
+    {
+      "topic_id": "PROG_POINTERS",
+      "aliases_en": [
+        "Pointers",
+        "Pointer",
+        "Pointer variables",
+        "Pointer arithmetic",
+        "Memory addresses and pointers"
+      ],
+      "aliases_ar": [
+        "المؤشرات",
+        "المؤشر",
+        "المؤشرات في البرمجة",
+        "المؤشرات والعناوين",
+        "مؤشرات الذاكرة"
+      ]
+    },
+    {
+      "topic_id": "PROG_PRECEDENCE",
+      "aliases_en": [
+        "Operator precedence",
+        "Precedence of operators",
+        "Operator priority",
+        "Order of operations in programming",
+        "Operator associativity"
+      ],
+      "aliases_ar": [
+        "أولويات العمليات",
+        "أولوية العمليات",
+        "أسبقية المعاملات",
+        "أولوية المعاملات",
+        "ترتيب العمليات الحسابية"
+      ]
+    },
+    {
+      "topic_id": "PROG_PYTHON",
+      "aliases_en": [
+        "Python programming",
+        "Python",
+        "Python language",
+        "Python programming language",
+        "Programming in Python"
+      ],
+      "aliases_ar": [
+        "البرمجة بلغة بايثون",
+        "لغة بايثون",
+        "لغة Python",
+        "البرمجة بلغة Python",
+        "لغة بايثن"
+      ]
+    },
+    {
+      "topic_id": "PROG_READABILITY",
+      "aliases_en": [
+        "Naming, indentation and readability",
+        "Code readability",
+        "Coding style",
+        "Code formatting",
+        "Clean code style",
+        "Naming conventions"
+      ],
+      "aliases_ar": [
+        "التسمية والإزاحة ومقروئية الشيفرة",
+        "أسلوب كتابة الشيفرة",
+        "تنسيق الكود",
+        "مقروئية الشيفرة",
+        "اصطلاحات التسمية",
+        "قابلية قراءة الكود"
+      ]
+    },
+    {
+      "topic_id": "PROG_RECURSION",
+      "aliases_en": [
+        "Recursion",
+        "Recursive functions",
+        "Recursive function",
+        "Recursive calls",
+        "Self-calling functions"
+      ],
+      "aliases_ar": [
+        "الاستدعاء الذاتي",
+        "العودية",
+        "التوابع العودية",
+        "الدوال العودية",
+        "التابع العودي",
+        "الاستدعاء العودي",
+        "الدوال ذاتية الاستدعاء"
+      ]
+    },
+    {
+      "topic_id": "PROG_RUNTIME",
+      "aliases_en": [
+        "Runtime and memory behavior",
+        "Runtime behavior",
+        "Call stack",
+        "Program memory layout",
+        "Stack and heap at run time"
+      ],
+      "aliases_ar": [
+        "سلوك وقت التشغيل والذاكرة",
+        "مكدس الاستدعاءات",
+        "سلوك البرنامج أثناء التنفيذ",
+        "توزيع الذاكرة أثناء التنفيذ"
+      ]
+    },
+    {
+      "topic_id": "PROG_SCOPE",
+      "aliases_en": [
+        "Variable scope and lifetime",
+        "Variable scope",
+        "Local and global variables",
+        "Scope rules",
+        "Lifetime of variables"
+      ],
+      "aliases_ar": [
+        "نطاق المتحولات ومدة حياتها",
+        "مجال رؤية المتحول",
+        "المتغيرات المحلية والعامة",
+        "نطاق المتغيرات",
+        "مدى المتغير",
+        "المتحولات المحلية والعامة"
+      ]
+    },
+    {
+      "topic_id": "PROG_SEQUENCE",
+      "aliases_en": [
+        "Sequential execution",
+        "Sequential control flow",
+        "Sequence structure",
+        "Sequential statements"
+      ],
+      "aliases_ar": [
+        "التنفيذ التسلسلي",
+        "البنية التسلسلية",
+        "التنفيذ المتتابع",
+        "التعليمات المتسلسلة"
+      ]
+    },
+    {
+      "topic_id": "PROG_SIDE_EFFECTS",
+      "aliases_en": [
+        "Side effects",
+        "Side effect",
+        "Side effects of functions",
+        "Function side effects"
+      ],
+      "aliases_ar": [
+        "الآثار الجانبية",
+        "الأثر الجانبي للتابع",
+        "التأثيرات الجانبية في البرمجة",
+        "الآثار الجانبية للدوال"
+      ]
+    },
+    {
+      "topic_id": "PROG_STORAGE",
+      "aliases_en": [
+        "Program storage",
+        "Storage classes",
+        "Storage of program data",
+        "Automatic and static storage"
+      ],
+      "aliases_ar": [
+        "تخزين البيانات في البرنامج",
+        "أصناف التخزين",
+        "تخزين المتغيرات",
+        "التخزين الساكن والآلي"
+      ]
+    },
+    {
+      "topic_id": "PROG_STRUCT",
+      "aliases_en": [
+        "C structures",
+        "Struct",
+        "Structs",
+        "Structures in C",
+        "struct type",
+        "Record types"
+      ],
+      "aliases_ar": [
+        "البنى في C",
+        "السجلات struct",
+        "النمط struct",
+        "التراكيب struct",
+        "البنية struct",
+        "السجلات في البرمجة"
+      ]
+    },
+    {
+      "topic_id": "PROG_TYPES",
+      "aliases_en": [
+        "Primitive data types",
+        "Data types",
+        "Primitive types",
+        "Basic data types",
+        "Built-in types"
+      ],
+      "aliases_ar": [
+        "أنماط البيانات الأساسية",
+        "أنواع البيانات",
+        "أنماط المعطيات",
+        "الأنماط الأولية",
+        "أنواع البيانات الأساسية",
+        "أنواع المتغيرات"
+      ]
+    },
+    {
+      "topic_id": "PROG_TYPE_CONVERSION",
+      "aliases_en": [
+        "Type conversion",
+        "Type casting",
+        "Casting",
+        "Implicit and explicit conversion",
+        "Type coercion"
+      ],
+      "aliases_ar": [
+        "تحويل الأنماط",
+        "تحويل الأنواع",
+        "التحويل بين الأنماط",
+        "القسر",
+        "التحويل الضمني والصريح للأنماط",
+        "تحويل أنماط البيانات"
+      ]
+    },
+    {
+      "topic_id": "PROG_UNION",
+      "aliases_en": [
+        "C unions",
+        "Union type in C",
+        "C union",
+        "Unions in C"
+      ],
+      "aliases_ar": [
+        "الاتحادات في C",
+        "النمط union",
+        "الاتحاد union في C",
+        "الاتحادات في لغة C"
+      ]
+    },
+    {
+      "topic_id": "VECTOR_CONSERVATIVE",
+      "aliases_en": [
+        "Conservative fields",
+        "Conservative vector fields",
+        "Potential functions of vector fields",
+        "Gradient fields"
+      ],
+      "aliases_ar": [
+        "الحقول المحافظة",
+        "الحقل المحافظ",
+        "الحقول الشعاعية المحافظة",
+        "حقول التدرج",
+        "تابع الكمون لحقل"
+      ]
+    },
+    {
+      "topic_id": "VECTOR_CURL",
+      "aliases_en": [
+        "Curl",
+        "Curl of a vector field",
+        "Rotor of a vector field",
+        "Rotational of a field"
+      ],
+      "aliases_ar": [
+        "دوّار حقل شعاعي",
+        "دوران الحقل الشعاعي",
+        "التفاف الحقل"
+      ]
+    },
+    {
+      "topic_id": "VECTOR_DIVERGENCE",
+      "aliases_en": [
+        "Divergence of a vector field",
+        "Field divergence"
+      ],
+      "aliases_ar": [
+        "تباعد الحقل الشعاعي",
+        "تفرق حقل شعاعي",
+        "تباعد حقل المتجهات"
+      ]
+    },
+    {
+      "topic_id": "VECTOR_FIELDS",
+      "aliases_en": [
+        "Vector fields",
+        "Vector field",
+        "Vector fields in the plane and space"
+      ],
+      "aliases_ar": [
+        "الحقول الشعاعية",
+        "الحقل الشعاعي",
+        "الحقول المتجهية",
+        "حقل المتجهات",
+        "الحقل المتجهي"
+      ]
+    },
+    {
+      "topic_id": "VECTOR_FLUX",
+      "aliases_en": [
+        "Flux integrals",
+        "Flux of a vector field",
+        "Flux integral",
+        "Surface integrals of vector fields"
+      ],
+      "aliases_ar": [
+        "تكاملات التدفق",
+        "تدفق الحقل الشعاعي",
+        "تكامل التدفق",
+        "التكاملات السطحية للحقول الشعاعية"
+      ]
+    },
+    {
+      "topic_id": "VECTOR_GRADIENT",
+      "aliases_en": [
+        "Gradient",
+        "Gradient vector",
+        "Gradient of a function",
+        "Nabla of a scalar function"
+      ],
+      "aliases_ar": [
+        "شعاع التدرج",
+        "تدرج التابع",
+        "متجه التدرج",
+        "الغراديان",
+        "الغراديان لتابع"
+      ]
+    },
+    {
+      "topic_id": "VECTOR_GREEN",
+      "aliases_en": [
+        "Green theorem in the plane",
+        "Green's theorem",
+        "Green theorem"
+      ],
+      "aliases_ar": [
+        "مبرهنة غرين في المستوي",
+        "مبرهنة غرين",
+        "نظرية غرين",
+        "نظرية جرين",
+        "علاقة غرين"
+      ]
+    },
+    {
+      "topic_id": "VECTOR_LINE_INTEGRAL",
+      "aliases_en": [
+        "Line integrals",
+        "Line integral",
+        "Curve integrals",
+        "Path integrals along curves"
+      ],
+      "aliases_ar": [
+        "التكاملات المنحنية",
+        "التكامل المنحني",
+        "التكامل الخطي على منحن",
+        "التكاملات الخطية",
+        "التكامل على طول منحن"
+      ]
+    },
+    {
+      "topic_id": "VECTOR_PATH_INDEPENDENCE",
+      "aliases_en": [
+        "Path independence",
+        "Independence of path",
+        "Path-independent line integrals"
+      ],
+      "aliases_ar": [
+        "الاستقلال عن المسار",
+        "استقلال التكامل المنحني عن المسار",
+        "عدم الارتباط بالمسار"
+      ]
+    },
+    {
+      "topic_id": "WAVE_DOPPLER",
+      "aliases_en": [
+        "Doppler effect",
+        "Doppler shift",
+        "Doppler's effect",
+        "Doppler phenomenon"
+      ],
+      "aliases_ar": [
+        "أثر دوبلر",
+        "مفعول دوبلر",
+        "ظاهرة دوبلر",
+        "تأثير دوبلر",
+        "انزياح دوبلر"
+      ]
+    },
+    {
+      "topic_id": "WAVE_PROPERTIES",
+      "aliases_en": [
+        "Wave properties and types",
+        "Waves",
+        "Wave properties",
+        "Wavelength and frequency",
+        "Transverse and longitudinal waves",
+        "Types of waves"
+      ],
+      "aliases_ar": [
+        "خواص الأمواج وأنواعها",
+        "الأمواج",
+        "الموجات",
+        "خواص الأمواج",
+        "طول الموجة والتواتر",
+        "الأمواج العرضية والطولية",
+        "خصائص الموجات",
+        "أنواع الأمواج"
+      ]
+    },
+    {
+      "topic_id": "WAVE_SOUND",
+      "aliases_en": [
+        "Sound waves and intensity level",
+        "Sound waves",
+        "Sound intensity",
+        "Sound intensity level",
+        "Decibel scale"
+      ],
+      "aliases_ar": [
+        "الأمواج الصوتية وسوية الشدة",
+        "الأمواج الصوتية",
+        "الموجات الصوتية",
+        "شدة الصوت",
+        "سوية شدة الصوت",
+        "الصوت",
+        "مقياس الديسيبل"
+      ]
+    }
+  ],
+  "ambiguous_aliases": [
+    {
+      "alias": "Power",
+      "language": "en",
+      "candidate_topic_ids": [
+        "MECH_POWER",
+        "CIR_POWER"
+      ],
+      "canonical_name_of": "MECH_POWER",
+      "reason_en": "Mechanical or electrical power."
+    },
+    {
+      "alias": "Functions",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_FUNCTIONS",
+        "PROG_FUNCTIONS",
+        "MULTI_FUNCTIONS"
+      ],
+      "canonical_name_of": "PROG_FUNCTIONS",
+      "reason_en": "Mathematical functions or program functions."
+    },
+    {
+      "alias": "Inheritance",
+      "language": "en",
+      "candidate_topic_ids": [
+        "OOP_INHERITANCE",
+        "BIO_HEREDITY"
+      ],
+      "canonical_name_of": "OOP_INHERITANCE",
+      "reason_en": "Class inheritance or biological inheritance."
+    },
+    {
+      "alias": "Translation",
+      "language": "en",
+      "candidate_topic_ids": [
+        "ARB_TERMINOLOGY",
+        "CS_LANG_PROCESSORS",
+        "BIO_TRANSLATION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Language, program or genetic translation."
+    },
+    {
+      "alias": "Transcription",
+      "language": "en",
+      "candidate_topic_ids": [
+        "BIO_TRANSCRIPTION",
+        "ENG_PRONUNCIATION"
+      ],
+      "canonical_name_of": "BIO_TRANSCRIPTION",
+      "reason_en": "Gene transcription or phonetic transcription."
+    },
+    {
+      "alias": "Continuity",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_CONTINUITY",
+        "MULTI_CONTINUITY"
+      ],
+      "canonical_name_of": "CALC_CONTINUITY",
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "Limits",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_LIMITS",
+        "MULTI_LIMITS",
+        "CALC_SEQUENCE_LIMITS"
+      ],
+      "canonical_name_of": "CALC_LIMITS",
+      "reason_en": "Limits of a function of one variable, of several variables, or of a sequence."
+    },
+    {
+      "alias": "Chain rule",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_CHAIN_RULE",
+        "MULTI_CHAIN"
+      ],
+      "canonical_name_of": "CALC_CHAIN_RULE",
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "Extrema",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_EXTREMA",
+        "MULTI_EXTREMA"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "Critical points",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_EXTREMA",
+        "MULTI_EXTREMA"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "Taylor expansion",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_TAYLOR",
+        "CALC_FINITE_EXPANSIONS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Infinite Taylor series or finite expansion with remainder."
+    },
+    {
+      "alias": "Taylor's theorem",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_FINITE_EXPANSIONS",
+        "CALC_TAYLOR_REMAINDER",
+        "CALC_TAYLOR"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Expansion, remainder estimate or series."
+    },
+    {
+      "alias": "Convergence",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_CONVERGENCE",
+        "CALC_SEQUENCE_LIMITS",
+        "CALC_IMPROPER",
+        "CALC_POWER_SERIES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Series, sequence, improper integral or power series."
+    },
+    {
+      "alias": "Divergence",
+      "language": "en",
+      "candidate_topic_ids": [
+        "VECTOR_DIVERGENCE",
+        "CALC_CONVERGENCE",
+        "CALC_IMPROPER"
+      ],
+      "canonical_name_of": "VECTOR_DIVERGENCE",
+      "reason_en": "Vector field operator or failure to converge."
+    },
+    {
+      "alias": "Linearization",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_LINEAR_APPROX",
+        "MULTI_TANGENT"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "Change of variables",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_SUBSTITUTION",
+        "MULTI_CHANGE"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Single or multiple integrals."
+    },
+    {
+      "alias": "Parametric equations",
+      "language": "en",
+      "candidate_topic_ids": [
+        "GEOM_PARAM_PLANE",
+        "GEOM_SPACE_CURVES",
+        "GEOM_LINES_PLANES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Plane curves, space curves or lines."
+    },
+    {
+      "alias": "Potential energy",
+      "language": "en",
+      "candidate_topic_ids": [
+        "MECH_WORK_ENERGY",
+        "EM_POTENTIAL_ENERGY",
+        "MECH_GRAVITATION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Mechanical, electric or gravitational."
+    },
+    {
+      "alias": "Differentiation",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_DERIVATIVES",
+        "BIO_DIFFERENTIATION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Calculus operation or cell specialization."
+    },
+    {
+      "alias": "Induction",
+      "language": "en",
+      "candidate_topic_ids": [
+        "MATH_INDUCTION",
+        "EM_INDUCTION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Proof method or electromagnetic effect."
+    },
+    {
+      "alias": "Dimension",
+      "language": "en",
+      "candidate_topic_ids": [
+        "LA_DIMENSION",
+        "PHYS_DIMENSIONS"
+      ],
+      "canonical_name_of": "LA_DIMENSION",
+      "reason_en": "Dimension of a vector space or of a physical quantity."
+    },
+    {
+      "alias": "Kernel",
+      "language": "en",
+      "candidate_topic_ids": [
+        "LA_KERNEL_IMAGE",
+        "LA_SPACES",
+        "CS_OS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Kernel of a linear map or matrix, or of an operating system."
+    },
+    {
+      "alias": "Null space",
+      "language": "en",
+      "candidate_topic_ids": [
+        "LA_SPACES",
+        "LA_KERNEL_IMAGE"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Null space of a matrix, also used for the kernel of a linear map."
+    },
+    {
+      "alias": "Interfaces",
+      "language": "en",
+      "candidate_topic_ids": [
+        "OOP_INTERFACES",
+        "CS_UI"
+      ],
+      "canonical_name_of": "OOP_INTERFACES",
+      "reason_en": "Programming interfaces or user interfaces."
+    },
+    {
+      "alias": "Composition",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_COMPOSITION",
+        "LA_COMPOSITION",
+        "OOP_CLASS_RELATIONSHIPS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Functions, linear maps or class relationships."
+    },
+    {
+      "alias": "Conditionals",
+      "language": "en",
+      "candidate_topic_ids": [
+        "PROG_CONDITIONS",
+        "MATH_CONDITIONALS",
+        "ENG_CONDITIONALS",
+        "ARB_CONDITIONAL"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Programming, logic, English or Arabic."
+    },
+    {
+      "alias": "Conditional statements",
+      "language": "en",
+      "candidate_topic_ids": [
+        "PROG_CONDITIONS",
+        "MATH_CONDITIONALS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Program statements or logical implication."
+    },
+    {
+      "alias": "Conditional sentences",
+      "language": "en",
+      "candidate_topic_ids": [
+        "ENG_CONDITIONALS",
+        "ARB_CONDITIONAL"
+      ],
+      "canonical_name_of": "ENG_CONDITIONALS",
+      "reason_en": "English or Arabic grammar."
+    },
+    {
+      "alias": "Conditional style",
+      "language": "en",
+      "candidate_topic_ids": [
+        "ARB_CONDITIONAL",
+        "ENG_CONDITIONALS"
+      ],
+      "canonical_name_of": "ARB_CONDITIONAL",
+      "reason_en": "The canonical Arabic topic name does not state the language."
+    },
+    {
+      "alias": "Arguments",
+      "language": "en",
+      "candidate_topic_ids": [
+        "MATH_INFERENCE_RULES",
+        "PROG_PARAMS",
+        "EAP_ARGUMENT"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Logical arguments, function arguments or academic argumentation."
+    },
+    {
+      "alias": "Negation",
+      "language": "en",
+      "candidate_topic_ids": [
+        "ARB_NEGATION",
+        "MATH_PROPOSITIONAL_LOGIC",
+        "DIGITAL_GATES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Arabic grammar, logic or the NOT gate."
+    },
+    {
+      "alias": "Scalar product",
+      "language": "en",
+      "candidate_topic_ids": [
+        "MATH_DOT_PRODUCT",
+        "LA_INNER_PRODUCT"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Dot product or general inner product."
+    },
+    {
+      "alias": "Stack",
+      "language": "en",
+      "candidate_topic_ids": [
+        "DS_STACK",
+        "PROG_RUNTIME"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Data structure or call stack."
+    },
+    {
+      "alias": "Queue",
+      "language": "en",
+      "candidate_topic_ids": [
+        "DS_QUEUE",
+        "DS_PRIORITY_QUEUE"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Plain queue or priority queue."
+    },
+    {
+      "alias": "Classes",
+      "language": "en",
+      "candidate_topic_ids": [
+        "OOP_CLASSES",
+        "MATH_EQUIVALENCE_RELATIONS",
+        "CALC_FUNCTION_CLASSES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Object-oriented, equivalence or differentiability classes."
+    },
+    {
+      "alias": "Contradiction",
+      "language": "en",
+      "candidate_topic_ids": [
+        "MATH_LOGICAL_EQUIVALENCE",
+        "MATH_PROOF_METHODS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Always-false proposition or proof by contradiction."
+    },
+    {
+      "alias": "Series",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_SERIES",
+        "CIR_SERIES_PARALLEL"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Infinite series or series connection."
+    },
+    {
+      "alias": "Memory",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CS_MEMORY",
+        "PROG_DYNAMIC_MEMORY",
+        "PROG_RUNTIME"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Hardware memory or program memory."
+    },
+    {
+      "alias": "Storage",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CS_STORAGE",
+        "PROG_STORAGE"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Storage devices or program storage classes."
+    },
+    {
+      "alias": "Aliasing",
+      "language": "en",
+      "candidate_topic_ids": [
+        "PROG_ALIASING",
+        "CS_DIGITIZATION"
+      ],
+      "canonical_name_of": "PROG_ALIASING",
+      "reason_en": "Shared references or a sampling effect."
+    },
+    {
+      "alias": "Presentations",
+      "language": "en",
+      "candidate_topic_ids": [
+        "EAP_SEMINAR",
+        "IT_SLIDES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Oral academic talk or slide software."
+    },
+    {
+      "alias": "Reading comprehension",
+      "language": "en",
+      "candidate_topic_ids": [
+        "ENG_READING",
+        "EAP_READING"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "General or academic English."
+    },
+    {
+      "alias": "Encoding",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CS_CHARACTER_IMAGE_ENCODING",
+        "CS_BINARY_REP",
+        "LA_MATRIX_ENCRYPTION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Data encoding or encryption."
+    },
+    {
+      "alias": "Nodes",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CIR_KIRCHHOFF",
+        "DS_TREES",
+        "NET_TOPOLOGY"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Circuit, tree or network nodes."
+    },
+    {
+      "alias": "Vector-valued functions",
+      "language": "en",
+      "candidate_topic_ids": [
+        "GEOM_SPACE_CURVES",
+        "VECTOR_FIELDS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Space curves or vector fields."
+    },
+    {
+      "alias": "Center of mass",
+      "language": "en",
+      "candidate_topic_ids": [
+        "MECH_PARTICLE_SYSTEMS",
+        "MECH_GRAVITATION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Particle systems, or loosely the center of gravity."
+    },
+    {
+      "alias": "Overflow",
+      "language": "en",
+      "candidate_topic_ids": [
+        "PROG_NUMERIC_EFFECTS",
+        "CS_BINARY_ARITHMETIC"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Program arithmetic or binary hardware arithmetic."
+    },
+    {
+      "alias": "Mean value",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CALC_MVT",
+        "CALC_INTEGRAL_MVT"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Theorem for derivatives or for integrals."
+    },
+    {
+      "alias": "Interviews",
+      "language": "en",
+      "candidate_topic_ids": [
+        "CAREER_INTERVIEW",
+        "EAP_INTERVIEW"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Job interviews or reflective interviews."
+    },
+    {
+      "alias": "الاستطاعة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MECH_POWER",
+        "CIR_POWER"
+      ],
+      "canonical_name_of": "MECH_POWER",
+      "reason_en": "Mechanical or electrical power."
+    },
+    {
+      "alias": "القدرة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MECH_POWER",
+        "CIR_POWER"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Mechanical or electrical power."
+    },
+    {
+      "alias": "التوابع",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_FUNCTIONS",
+        "PROG_FUNCTIONS",
+        "MULTI_FUNCTIONS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Mathematical functions or program functions."
+    },
+    {
+      "alias": "الدوال",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_FUNCTIONS",
+        "PROG_FUNCTIONS",
+        "MULTI_FUNCTIONS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Mathematical functions or program functions."
+    },
+    {
+      "alias": "الوراثة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "OOP_INHERITANCE",
+        "BIO_HEREDITY"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Class inheritance or biological inheritance."
+    },
+    {
+      "alias": "الترجمة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "ARB_TERMINOLOGY",
+        "CS_LANG_PROCESSORS",
+        "PROG_EXECUTION_MODE",
+        "BIO_TRANSLATION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Language, program or genetic translation."
+    },
+    {
+      "alias": "النسخ",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "BIO_TRANSCRIPTION",
+        "PROG_ALIASING"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Gene transcription or copying references."
+    },
+    {
+      "alias": "الاستمرار",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_CONTINUITY",
+        "MULTI_CONTINUITY"
+      ],
+      "canonical_name_of": "CALC_CONTINUITY",
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "الاستمرارية",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_CONTINUITY",
+        "MULTI_CONTINUITY"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "النهايات",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_LIMITS",
+        "MULTI_LIMITS",
+        "CALC_SEQUENCE_LIMITS",
+        "CALC_EXTREMA"
+      ],
+      "canonical_name_of": "CALC_LIMITS",
+      "reason_en": "Limits, and in Syrian usage also local extrema."
+    },
+    {
+      "alias": "قاعدة السلسلة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_CHAIN_RULE",
+        "MULTI_CHAIN"
+      ],
+      "canonical_name_of": "CALC_CHAIN_RULE",
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "القيم القصوى",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_EXTREMA",
+        "MULTI_EXTREMA"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "القيم الحدية",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_EXTREMA",
+        "MULTI_EXTREMA"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "النقاط الحرجة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_EXTREMA",
+        "MULTI_EXTREMA"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "مجموعة التعريف",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_DOMAIN",
+        "MULTI_FUNCTIONS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "One variable or several variables."
+    },
+    {
+      "alias": "نشر تايلور",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_TAYLOR",
+        "CALC_FINITE_EXPANSIONS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Infinite series or finite expansion."
+    },
+    {
+      "alias": "منشور تايلور",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_TAYLOR",
+        "CALC_FINITE_EXPANSIONS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Infinite series or finite expansion."
+    },
+    {
+      "alias": "التقارب",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_CONVERGENCE",
+        "CALC_SEQUENCE_LIMITS",
+        "CALC_IMPROPER",
+        "CALC_POWER_SERIES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Series, sequence, improper integral or power series."
+    },
+    {
+      "alias": "التباعد",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "VECTOR_DIVERGENCE",
+        "CALC_CONVERGENCE",
+        "CALC_IMPROPER"
+      ],
+      "canonical_name_of": "VECTOR_DIVERGENCE",
+      "reason_en": "Vector field operator or failure to converge."
+    },
+    {
+      "alias": "الدوران",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "VECTOR_CURL",
+        "MECH_ROTATION"
+      ],
+      "canonical_name_of": "VECTOR_CURL",
+      "reason_en": "Curl of a field or rotational motion."
+    },
+    {
+      "alias": "التدرج",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "VECTOR_GRADIENT",
+        "CALC_REDUCTION_FORMULAS"
+      ],
+      "canonical_name_of": "VECTOR_GRADIENT",
+      "reason_en": "Gradient, or step-by-step integration in loose usage."
+    },
+    {
+      "alias": "التفاضل",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_DERIVATIVES",
+        "CALC_LINEAR_APPROX"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Differentiation or the differential."
+    },
+    {
+      "alias": "الاشتقاق",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_DERIVATIVES",
+        "ARB_TERMINOLOGY"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Calculus differentiation or word derivation."
+    },
+    {
+      "alias": "تبديل المتحولات",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_SUBSTITUTION",
+        "MULTI_CHANGE"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Single or multiple integrals."
+    },
+    {
+      "alias": "المعادلات الوسيطية",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "GEOM_PARAM_PLANE",
+        "GEOM_SPACE_CURVES",
+        "GEOM_LINES_PLANES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Plane curves, space curves or lines."
+    },
+    {
+      "alias": "الطاقة الكامنة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MECH_WORK_ENERGY",
+        "EM_POTENTIAL_ENERGY",
+        "MECH_GRAVITATION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Mechanical, electric or gravitational."
+    },
+    {
+      "alias": "الاستقراء",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MATH_INDUCTION",
+        "PHYS_SCIENTIFIC_METHOD"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Mathematical induction or inductive scientific reasoning."
+    },
+    {
+      "alias": "التحريض",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "EM_INDUCTION",
+        "CIR_INDUCTORS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Faraday induction or inductors as circuit elements."
+    },
+    {
+      "alias": "البعد",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "LA_DIMENSION",
+        "PHYS_DIMENSIONS",
+        "PROG_ARRAYS"
+      ],
+      "canonical_name_of": "LA_DIMENSION",
+      "reason_en": "Vector space, physical quantity or array dimension."
+    },
+    {
+      "alias": "النواة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "LA_KERNEL_IMAGE",
+        "LA_SPACES",
+        "CS_OS",
+        "BIO_CELL"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Kernel of a map or matrix, operating system kernel or cell nucleus."
+    },
+    {
+      "alias": "الفضاء الصفري",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "LA_SPACES",
+        "LA_KERNEL_IMAGE"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Null space of a matrix, also used for the kernel of a linear map."
+    },
+    {
+      "alias": "الواجهات",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "OOP_INTERFACES",
+        "CS_UI"
+      ],
+      "canonical_name_of": "OOP_INTERFACES",
+      "reason_en": "Programming interfaces or user interfaces."
+    },
+    {
+      "alias": "الواجهة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "OOP_INTERFACES",
+        "CS_UI"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Programming interface or user interface."
+    },
+    {
+      "alias": "التركيب",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_COMPOSITION",
+        "LA_COMPOSITION",
+        "OOP_CLASS_RELATIONSHIPS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Functions, linear maps or class relationships."
+    },
+    {
+      "alias": "الجمل الشرطية",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "PROG_CONDITIONS",
+        "MATH_CONDITIONALS",
+        "ENG_CONDITIONALS",
+        "ARB_CONDITIONAL"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Programming, logic, English or Arabic."
+    },
+    {
+      "alias": "أسلوب الشرط",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "ARB_CONDITIONAL",
+        "ENG_CONDITIONALS"
+      ],
+      "canonical_name_of": "ARB_CONDITIONAL",
+      "reason_en": "Arabic grammar by default, but also used when teaching English."
+    },
+    {
+      "alias": "الشرط",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "ARB_CONDITIONAL",
+        "PROG_CONDITIONS",
+        "MATH_CONDITIONALS",
+        "ENG_CONDITIONALS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Arabic, programming, logic or English."
+    },
+    {
+      "alias": "المصفوفات",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "LA_MATRICES",
+        "PROG_ARRAYS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Mathematical matrices or program arrays."
+    },
+    {
+      "alias": "المصفوفة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "LA_MATRICES",
+        "PROG_ARRAYS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Mathematical matrix or program array."
+    },
+    {
+      "alias": "المكدس",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "DS_STACK",
+        "PROG_RUNTIME"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Data structure or call stack."
+    },
+    {
+      "alias": "الرتل",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "DS_QUEUE",
+        "DS_PRIORITY_QUEUE"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Plain queue or priority queue."
+    },
+    {
+      "alias": "القاعدة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "LA_BASIS",
+        "CIR_BJT"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Basis of a space or transistor base."
+    },
+    {
+      "alias": "الأساس",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "LA_BASIS",
+        "CS_NUMBER_SYSTEMS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Basis of a space or base of a number system."
+    },
+    {
+      "alias": "الصفوف",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "OOP_CLASSES",
+        "PROG_CONTAINERS",
+        "MATH_EQUIVALENCE_RELATIONS",
+        "DS_QUEUE"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Classes, tuples, equivalence classes or queues."
+    },
+    {
+      "alias": "الضرب السلمي",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MATH_DOT_PRODUCT",
+        "LA_INNER_PRODUCT",
+        "LA_MATRICES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Dot product, inner product or multiplication by a scalar."
+    },
+    {
+      "alias": "النفي",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "ARB_NEGATION",
+        "MATH_PROPOSITIONAL_LOGIC",
+        "DIGITAL_GATES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Arabic grammar, logic or the NOT gate."
+    },
+    {
+      "alias": "المفردات",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "ENG_VOCABULARY",
+        "ARB_LEXICOGRAPHY"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "English vocabulary or dictionary entries."
+    },
+    {
+      "alias": "التشفير",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "LA_MATRIX_ENCRYPTION",
+        "CS_CHARACTER_IMAGE_ENCODING"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Encryption, or encoding in loose usage."
+    },
+    {
+      "alias": "الترميز",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CS_CHARACTER_IMAGE_ENCODING",
+        "CS_BINARY_REP"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Character encoding or binary encoding."
+    },
+    {
+      "alias": "السجلات",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CS_REGISTERS",
+        "PROG_STRUCT"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "CPU registers or record types."
+    },
+    {
+      "alias": "النواقل",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CS_BUSES",
+        "CIR_SEMICONDUCTORS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Computer buses or electrical conductors."
+    },
+    {
+      "alias": "الحلقات",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "PROG_LOOPS",
+        "CIR_KIRCHHOFF"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Program loops or circuit loops."
+    },
+    {
+      "alias": "الضغط",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MECH_PRESSURE",
+        "CS_COMPRESSION"
+      ],
+      "canonical_name_of": "MECH_PRESSURE",
+      "reason_en": "Physical pressure or data compression."
+    },
+    {
+      "alias": "التكافؤ",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MATH_EQUIVALENCE_RELATIONS",
+        "MATH_LOGICAL_EQUIVALENCE",
+        "CALC_ASYMPTOTIC_COMPARISON"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Relations, propositions or functions."
+    },
+    {
+      "alias": "علاقة الاحتواء",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "OOP_CLASS_RELATIONSHIPS",
+        "MATH_SETS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Has-a class relationship or set inclusion."
+    },
+    {
+      "alias": "التجزئة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_PARTS",
+        "MATH_EQUIVALENCE_RELATIONS",
+        "CALC_RIEMANN"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Integration by parts, set partition or interval partition."
+    },
+    {
+      "alias": "السلاسل",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_SERIES",
+        "PROG_CONTAINERS",
+        "PROG_C_STRINGS"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Infinite series or text strings."
+    },
+    {
+      "alias": "الذاكرة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CS_MEMORY",
+        "PROG_DYNAMIC_MEMORY",
+        "PROG_RUNTIME"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Hardware memory or program memory."
+    },
+    {
+      "alias": "التخزين",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CS_STORAGE",
+        "PROG_STORAGE"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Storage devices or program storage classes."
+    },
+    {
+      "alias": "القيمة الوسطى",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CALC_MVT",
+        "CALC_INTEGRAL_MVT"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Theorem for derivatives or for integrals."
+    },
+    {
+      "alias": "العروض التقديمية",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "IT_SLIDES",
+        "EAP_SEMINAR"
+      ],
+      "canonical_name_of": "IT_SLIDES",
+      "reason_en": "Slide software or oral academic talk."
+    },
+    {
+      "alias": "مركز الكتلة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MECH_PARTICLE_SYSTEMS",
+        "MECH_GRAVITATION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Particle systems, or loosely the center of gravity."
+    },
+    {
+      "alias": "الأخطاء الشائعة",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "ARB_COMMON_ERRORS",
+        "PROG_ERRORS"
+      ],
+      "canonical_name_of": "ARB_COMMON_ERRORS",
+      "reason_en": "Arabic usage errors, or common errors in programming."
+    },
+    {
+      "alias": "الاتحاد",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MATH_SET_OPERATIONS",
+        "PROG_UNION"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Set union or the C union type."
+    },
+    {
+      "alias": "الجذر",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "DS_TREES",
+        "ARB_LEXICOGRAPHY"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Root of a tree or root of an Arabic word."
+    },
+    {
+      "alias": "الاستنتاج",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "MATH_INFERENCE_RULES",
+        "EAP_INFER"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Logical inference or reading inference."
+    },
+    {
+      "alias": "المقابلات",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "CAREER_INTERVIEW",
+        "EAP_INTERVIEW"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Job interviews or reflective interviews."
+    },
+    {
+      "alias": "المستقبل",
+      "language": "ar",
+      "candidate_topic_ids": [
+        "ENG_FUTURE_FORMS",
+        "ENG_FUTURE_TIME_CLAUSES"
+      ],
+      "canonical_name_of": null,
+      "reason_en": "Future verb forms or time clauses about the future."
+    }
+  ]
+}

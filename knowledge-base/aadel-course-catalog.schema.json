@@ -1,0 +1,662 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aadel | Academic year catalog v1",
+  "description": "Shared METU and Damascus contract. IDs for topics must denote the same concepts across catalogs. Give a local document a null URL, a filename and a source key. References resolve in sources. Use the same keys for unverified courses, nulls for missing scalar values and empty topic lists for missing descriptions.",
+  "validation_notes": "Additionally enforce unique course_id per dataset, unique topic_id per course, resolved references, semester totals, matching year, and preserve the original document edition.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "aadel.course-catalog.v1"
+    },
+    "dataset_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "institution": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name_ar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "country_code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "campus": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "name_en",
+        "name_ar",
+        "country_code",
+        "campus"
+      ],
+      "additionalProperties": false
+    },
+    "program": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "faculty_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "faculty_ar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name_ar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "degree": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "faculty_en",
+        "faculty_ar",
+        "name_en",
+        "name_ar",
+        "degree"
+      ],
+      "additionalProperties": false
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "curriculum_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "provenance": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "matching": {
+      "type": "object",
+      "properties": {
+        "basis": {
+          "const": "topic_id"
+        },
+        "use_hours": {
+          "const": false
+        },
+        "use_credits": {
+          "const": false
+        },
+        "require_student_pass_evidence": {
+          "type": "boolean"
+        },
+        "require_reviewer_for_decision": {
+          "type": "boolean"
+        },
+        "policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "importance": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coverage_type": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "basis",
+        "use_hours",
+        "use_credits",
+        "require_student_pass_evidence",
+        "require_reviewer_for_decision",
+        "policy",
+        "importance",
+        "coverage_type"
+      ],
+      "additionalProperties": false
+    },
+    "semesters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "semester": {
+            "enum": [
+              1,
+              2
+            ]
+          },
+          "course_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "local_credits": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "ects": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "lecture_hours_per_week": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "lab_hours_per_week": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          }
+        },
+        "required": [
+          "semester",
+          "course_count",
+          "local_credits",
+          "ects",
+          "lecture_hours_per_week",
+          "lab_hours_per_week"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "totals": {
+      "type": "object",
+      "properties": {
+        "course_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "local_credits": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "ects": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "required": [
+        "course_count",
+        "local_credits",
+        "ects"
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "courses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/course"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "dataset_id",
+    "as_of",
+    "institution",
+    "program",
+    "year",
+    "curriculum_version",
+    "provenance",
+    "matching",
+    "semesters",
+    "totals",
+    "sources",
+    "courses"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "source": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "term": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "filename": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "url",
+        "label",
+        "term"
+      ],
+      "additionalProperties": false
+    },
+    "course": {
+      "type": "object",
+      "properties": {
+        "course_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "catalog_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "name_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name_ar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "semester": {
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "offering_department": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "offered_terms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "local_credits": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "ects": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "lecture_hours_per_week": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "lab_hours_per_week": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "prerequisite_sets": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1
+              },
+              "minItems": 1
+            }
+          ]
+        },
+        "description_en": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "description_ar": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "description_source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "learning_outcomes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/outcome"
+          },
+          "minItems": 0
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/topic"
+          },
+          "minItems": 0
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/note"
+          },
+          "minItems": 0
+        },
+        "learning_outcomes_status": {
+          "enum": [
+            "summarized",
+            "unavailable",
+            "partial_conflict",
+            "pending"
+          ]
+        },
+        "verification_status": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "course_id",
+        "code",
+        "catalog_code",
+        "name_en",
+        "name_ar",
+        "year",
+        "semester",
+        "offering_department",
+        "language",
+        "offered_terms",
+        "local_credits",
+        "ects",
+        "lecture_hours_per_week",
+        "lab_hours_per_week",
+        "prerequisite_sets",
+        "description_en",
+        "description_ar",
+        "description_source_ids",
+        "learning_outcomes",
+        "topics",
+        "source_ids",
+        "notes",
+        "learning_outcomes_status",
+        "verification_status"
+      ],
+      "additionalProperties": false,
+      "description": "Keep unknown credit and hour fields null, including totals. Use local course_id even when official code is unknown. Use evidence.pages for local PDFs. Codes and numeric catalog codes are distinct strings."
+    },
+    "topic": {
+      "type": "object",
+      "properties": {
+        "topic_id": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$"
+        },
+        "name_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name_ar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coverage_type": {
+          "enum": [
+            null,
+            "THEORY",
+            "PRACTICAL",
+            "BOTH"
+          ]
+        },
+        "importance": {
+          "enum": [
+            null,
+            "CORE",
+            "SUPPORTING",
+            "INTRODUCTORY"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        },
+        "evidence_scope": {
+          "enum": [
+            "catalog",
+            "term_specific",
+            "lecture",
+            "mixed"
+          ]
+        },
+        "matching_policy": {
+          "enum": [
+            "candidate_evidence",
+            "review_only",
+            "planned_overview_only"
+          ]
+        }
+      },
+      "required": [
+        "topic_id",
+        "name_en",
+        "name_ar",
+        "coverage_type",
+        "importance",
+        "evidence",
+        "evidence_scope",
+        "matching_policy"
+      ],
+      "additionalProperties": false
+    },
+    "outcome": {
+      "type": "object",
+      "properties": {
+        "summary_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary_ar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "summary_en",
+        "summary_ar",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "note": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "detail": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "kind",
+        "detail",
+        "source_ids"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 0
+        },
+        "lecture": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "locator"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

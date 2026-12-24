@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import type pg from "pg";
 
-const migrationFile = new URL("../../migrations/001-aadel.sql", import.meta.url);
+const migrationFile = new URL("../../001-aadel.sql", import.meta.url);
 
 export async function runMigration(pool: pg.Pool): Promise<void> {
   const sql = await readFile(migrationFile, "utf8");

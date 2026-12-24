@@ -5,7 +5,7 @@ Node.js 24, Express 5, TypeScript, PostgreSQL 16. Backend only; no frontend.
 ## Project structure
 
 ```
-migrations/001-aadel.sql   Supplied SQL, unchanged
+001-aadel.sql              Supplied SQL, unchanged
 src/
   server.ts, app.ts, config.ts, errors.ts
   routes/  controllers/  services/  repositories/  middleware/  schemas/

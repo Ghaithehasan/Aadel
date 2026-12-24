@@ -12,9 +12,12 @@
     "start": "NODE_ENV=production node dist/server.js",
     "db:migrate": "tsx src/db/migrate.ts",
     "typecheck": "tsc -p tsconfig.test.json",
-    "test": "tsx --test --test-reporter=spec tests/*.test.ts"
+    "db:seed": "node seed.mjs",
+    "test": "tsx --test --test-concurrency=1 --test-reporter=spec tests/*.test.ts"
   },
   "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
     "bcrypt": "^6.0.0",
     "connect-pg-simple": "^10.0.0",
     "express": "^5.3.0",

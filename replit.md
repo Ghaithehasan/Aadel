@@ -4,10 +4,11 @@ Academic course equivalency platform (university Buildthon). Express + TypeScrip
 
 ## Run
 - Workflow "Start application" runs `npm run dev` on port 8000.
-- `npm run db:migrate`, `npm test`, `npm run build && npm start`.
-- Details: `docs/PHASE-1-REPORT.md`.
+- `npm run db:migrate`, `npm run db:seed`, `npm test`, `npm run build && npm start`.
+- Details: `docs/PHASE-1-REPORT.md`, `docs/PHASE-2-REPORT.md`.
 
 ## Constraints from the user
 - Backend only: no frontend, HTML, CSS or UI. The frontend is developed separately.
-- `migrations/001-aadel.sql` is the schema authority; do not redesign the database.
-- Do not generate fictional academic data; datasets arrive in Phase 2.
+- `001-aadel.sql` (root, read by `seed.mjs`) is the schema authority; do not redesign the database.
+- Do not generate or modify academic data in `knowledge-base/`; only METU and Damascus are operational.
+- Reuse `seed.mjs` and `engine/match.mjs` without rewriting them; `docs/Matching-Engine.md` is the matching contract.

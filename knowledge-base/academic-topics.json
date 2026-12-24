@@ -1,0 +1,3667 @@
+{
+  "schema_version": "aadel.academic-topics.v1",
+  "dataset_id": "AADEL-TOPICS-Y1-20261224-R2",
+  "as_of": "2026-12-24",
+  "source_dataset_ids": [
+    "METU-571-Y1-20261224-R2",
+    "DU-IE-Y1-20261224"
+  ],
+  "provenance": "Categories, descriptions, aliases and review notes are Aadel annotations written for matching. They are not official university statements and need academic review.",
+  "topic_count": 405,
+  "categories": {
+    "ACADEMIC_ENGLISH": {
+      "name_en": "Academic English",
+      "name_ar": "الإنجليزية الأكاديمية"
+    },
+    "AI": {
+      "name_en": "Artificial Intelligence",
+      "name_ar": "الذكاء الاصطناعي"
+    },
+    "ALGORITHMS": {
+      "name_en": "Algorithms",
+      "name_ar": "الخوارزميات"
+    },
+    "ARABIC_LANGUAGE": {
+      "name_en": "Arabic Language",
+      "name_ar": "اللغة العربية"
+    },
+    "BIOLOGY": {
+      "name_en": "Biology",
+      "name_ar": "علم الأحياء"
+    },
+    "CALCULUS": {
+      "name_en": "Single-Variable Calculus",
+      "name_ar": "التحليل بمتغير واحد"
+    },
+    "CAREER_SKILLS": {
+      "name_en": "Career Skills",
+      "name_ar": "المهارات المهنية"
+    },
+    "COMPUTER_SYSTEMS": {
+      "name_en": "Computer Systems",
+      "name_ar": "أنظمة الحاسوب"
+    },
+    "COMPUTING_PROFESSION": {
+      "name_en": "Computing Studies and Profession",
+      "name_ar": "دراسة الحوسبة ومهنتها"
+    },
+    "DATA_STRUCTURES": {
+      "name_en": "Data Structures",
+      "name_ar": "بنى المعطيات"
+    },
+    "DIGITAL_LOGIC": {
+      "name_en": "Digital Logic",
+      "name_ar": "المنطق الرقمي"
+    },
+    "DISCRETE_MATH": {
+      "name_en": "Logic, Sets and Discrete Mathematics",
+      "name_ar": "المنطق والمجموعات والرياضيات المتقطعة"
+    },
+    "ELECTRIC_CIRCUITS": {
+      "name_en": "Electrical and Electronic Circuits",
+      "name_ar": "الدارات الكهربائية والإلكترونية"
+    },
+    "ELECTROMAGNETISM": {
+      "name_en": "Electromagnetism",
+      "name_ar": "الكهرطيسية"
+    },
+    "ENGLISH_LANGUAGE": {
+      "name_en": "General English",
+      "name_ar": "الإنجليزية العامة"
+    },
+    "GEOMETRY": {
+      "name_en": "Vectors and Analytic Geometry",
+      "name_ar": "المتجهات والهندسة التحليلية"
+    },
+    "IT_SKILLS": {
+      "name_en": "Information Technology Skills",
+      "name_ar": "مهارات تقانة المعلومات"
+    },
+    "LINEAR_ALGEBRA": {
+      "name_en": "Linear Algebra",
+      "name_ar": "الجبر الخطي"
+    },
+    "MECHANICS": {
+      "name_en": "Mechanics",
+      "name_ar": "الميكانيك"
+    },
+    "MULTIVARIABLE_CALCULUS": {
+      "name_en": "Multivariable Calculus",
+      "name_ar": "التحليل بعدة متغيرات"
+    },
+    "NETWORKING": {
+      "name_en": "Computer Networks",
+      "name_ar": "الشبكات الحاسوبية"
+    },
+    "OBJECT_ORIENTED": {
+      "name_en": "Object-Oriented Programming",
+      "name_ar": "البرمجة كائنية التوجه"
+    },
+    "PHYSICS_FOUNDATIONS": {
+      "name_en": "Physics Foundations",
+      "name_ar": "أسس الفيزياء"
+    },
+    "PROGRAMMING": {
+      "name_en": "Programming",
+      "name_ar": "البرمجة"
+    },
+    "SAFETY": {
+      "name_en": "Occupational Health and Safety",
+      "name_ar": "الصحة والسلامة المهنية"
+    },
+    "VECTOR_CALCULUS": {
+      "name_en": "Vector Calculus",
+      "name_ar": "التحليل الشعاعي"
+    },
+    "WAVES": {
+      "name_en": "Waves",
+      "name_ar": "الأمواج"
+    }
+  },
+  "topics": [
+    {
+      "topic_id": "AI_FUNDAMENTALS",
+      "name_en": "Artificial intelligence concepts and applications",
+      "name_ar": "مفاهيم الذكاء الاصطناعي وتطبيقاته",
+      "category": "AI",
+      "description_en": "Basic concepts of artificial intelligence, its branches and its main applications.",
+      "description_ar": "المفاهيم الأولية للذكاء الاصطناعي وفروعه وأبرز تطبيقاته."
+    },
+    {
+      "topic_id": "AI_MACHINE_LEARNING",
+      "name_en": "Machine learning overview",
+      "name_ar": "لمحة عن تعلم الآلة",
+      "category": "AI",
+      "description_en": "Introductory view of systems that learn patterns from data instead of following explicit rules.",
+      "description_ar": "تعريف أولي بالأنظمة التي تتعلم الأنماط من البيانات بدلاً من اتباع قواعد صريحة."
+    },
+    {
+      "topic_id": "ALGO_CORRECTNESS",
+      "name_en": "Informal correctness reasoning",
+      "name_ar": "الاستدلال على صحة الخوارزمية",
+      "category": "ALGORITHMS",
+      "description_en": "Informal arguments that an algorithm gives the right result for all valid inputs.",
+      "description_ar": "حجج غير صورية تبين أن الخوارزمية تعطي النتيجة الصحيحة لكل المدخلات المقبولة."
+    },
+    {
+      "topic_id": "ALGO_DESIGN",
+      "name_en": "Algorithm design",
+      "name_ar": "تصميم الخوارزميات",
+      "category": "ALGORITHMS",
+      "description_en": "Turning a problem into a finite, ordered set of unambiguous steps.",
+      "description_ar": "تحويل المسألة إلى مجموعة منتهية ومرتبة من الخطوات الواضحة."
+    },
+    {
+      "topic_id": "ALGO_EFFICIENCY",
+      "name_en": "Algorithm efficiency",
+      "name_ar": "كفاءة الخوارزمية",
+      "category": "ALGORITHMS",
+      "description_en": "How the time and memory used by an algorithm grow with input size.",
+      "description_ar": "كيفية نمو الزمن والذاكرة اللازمين للخوارزمية مع حجم الدخل."
+    },
+    {
+      "topic_id": "ALGO_FLOWCHARTS",
+      "name_en": "Flowcharts",
+      "name_ar": "المخططات التدفقية",
+      "category": "ALGORITHMS",
+      "description_en": "Diagrams that show the steps and decisions of an algorithm with standard symbols.",
+      "description_ar": "رسوم تمثل خطوات الخوارزمية وقراراتها برموز معيارية."
+    },
+    {
+      "topic_id": "ALGO_IMPLEMENT",
+      "name_en": "Algorithm implementation",
+      "name_ar": "تنفيذ الخوارزميات",
+      "category": "ALGORITHMS",
+      "description_en": "Writing a designed algorithm as working code in a programming language.",
+      "description_ar": "كتابة الخوارزمية المصممة بصيغة برنامج يعمل بلغة برمجة."
+    },
+    {
+      "topic_id": "ARB_CASE_MARKS",
+      "name_en": "Arabic case and mood markers",
+      "name_ar": "علامات الإعراب الأصلية والفرعية",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Primary and secondary endings that mark the grammatical case or mood of Arabic words.",
+      "description_ar": "العلامات الأصلية والفرعية التي تبين الحالة الإعرابية للكلمة."
+    },
+    {
+      "topic_id": "ARB_COMMON_ERRORS",
+      "name_en": "Common errors in Arabic usage",
+      "name_ar": "الأخطاء الشائعة",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Frequent mistakes in Arabic wording, morphology, verb transitivity and structure, with corrections.",
+      "description_ar": "أخطاء متكررة في اللفظ والصرف وتعدية الأفعال وتركيب العبارة مع تصويبها."
+    },
+    {
+      "topic_id": "ARB_CONDITIONAL",
+      "name_en": "Conditional style",
+      "name_ar": "أسلوب الشرط",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Arabic conditional sentences: jussive and non-jussive tools, the condition clause and its answer.",
+      "description_ar": "الجملة الشرطية في العربية: الأدوات الجازمة وغير الجازمة وفعل الشرط وجوابه."
+    },
+    {
+      "topic_id": "ARB_EXCLAMATION",
+      "name_en": "Exclamation style",
+      "name_ar": "أسلوب التعجب",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Standard and idiomatic ways of expressing wonder in Arabic.",
+      "description_ar": "الصيغ القياسية والسماعية للتعبير عن التعجب."
+    },
+    {
+      "topic_id": "ARB_INCITEMENT_WARNING",
+      "name_en": "Incitement, warning and specification styles",
+      "name_ar": "الإغراء والتحذير والاختصاص",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Arabic structures for urging, warning and specifying, using an accusative noun with an omitted verb.",
+      "description_ar": "تراكيب الحض والتنبيه والتخصيص باسم منصوب بفعل محذوف."
+    },
+    {
+      "topic_id": "ARB_INNA",
+      "name_en": "Inna and its sisters",
+      "name_ar": "إن وأخواتها",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Verb-like particles that put the subject of a nominal sentence in the accusative.",
+      "description_ar": "أحرف تدخل على الجملة الاسمية فتنصب المبتدأ وترفع الخبر."
+    },
+    {
+      "topic_id": "ARB_INTERROGATIVE",
+      "name_en": "Interrogative style",
+      "name_ar": "أسلوب الاستفهام",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Arabic question particles and nouns, their parsing and their figurative meanings.",
+      "description_ar": "حروف الاستفهام وأسماؤه وإعرابها والمعاني التي تخرج إليها."
+    },
+    {
+      "topic_id": "ARB_KANA_KADA",
+      "name_en": "Kana, kada and their sisters",
+      "name_ar": "كان وأخواتها وكاد وأخواتها",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Defective verbs that raise the subject and put the predicate in the accusative, with verbs of approach, hope and beginning.",
+      "description_ar": "الأفعال الناقصة التي ترفع المبتدأ وتنصب الخبر، ومعها أفعال المقاربة والرجاء والشروع."
+    },
+    {
+      "topic_id": "ARB_LEXICOGRAPHY",
+      "name_en": "Dictionaries and lexicography",
+      "name_ar": "المعاجم وصناعتها",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Theory of dictionaries, how they are compiled, their types and how words are looked up.",
+      "description_ar": "نظرية المعاجم وصناعتها وأنواعها وطرائق البحث فيها."
+    },
+    {
+      "topic_id": "ARB_LITERARY_TEXTS",
+      "name_en": "Reading and analysis of literary texts",
+      "name_ar": "قراءة النصوص الأدبية وتحليلها",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Reading, understanding and appreciating selected Arabic poems and prose.",
+      "description_ar": "قراءة نصوص مختارة من الشعر والنثر العربي وفهمها وتذوقها."
+    },
+    {
+      "topic_id": "ARB_NEGATION",
+      "name_en": "Negation style",
+      "name_ar": "أسلوب النفي",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Arabic negation tools, what each one negates and its effect on the word that follows.",
+      "description_ar": "أدوات النفي ومعنى كل منها وأثرها في إعراب ما بعدها."
+    },
+    {
+      "topic_id": "ARB_NOMINAL_SENTENCE",
+      "name_en": "Nominal sentence: subject and predicate",
+      "name_ar": "المبتدأ والخبر",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Forms and rules of the subject and predicate of the Arabic nominal sentence.",
+      "description_ar": "صور المبتدأ والخبر وأحكامهما في الجملة الاسمية."
+    },
+    {
+      "topic_id": "ARB_NUMBERS",
+      "name_en": "Arabic number grammar",
+      "name_ar": "العدد وكناياته",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Agreement, definiteness and inflection of Arabic numerals, and words that stand for numbers.",
+      "description_ar": "مطابقة العدد للمعدود وتعريفه وإعرابه وتمييزه وكنايات العدد."
+    },
+    {
+      "topic_id": "ARB_OATH",
+      "name_en": "Oath style",
+      "name_ar": "أسلوب القسم",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Structure of the Arabic oath: its tools, the oath clause and its answer.",
+      "description_ar": "بناء أسلوب القسم: أدواته وجملة القسم وجوابه."
+    },
+    {
+      "topic_id": "ARB_PARSING",
+      "name_en": "Applied syntactic parsing of texts",
+      "name_ar": "الإعراب التطبيقي للنصوص",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Practical analysis of the grammatical role and ending of each word in a text.",
+      "description_ar": "تحديد الموقع الإعرابي للكلمات والجمل وعلاماتها في نص معين."
+    },
+    {
+      "topic_id": "ARB_PRAISE_BLAME",
+      "name_en": "Praise and blame style",
+      "name_ar": "أسلوب المدح والذم",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Fixed verbs and structures used in Arabic for praise and blame.",
+      "description_ar": "الأفعال الجامدة والتراكيب المستعملة لإنشاء المدح والذم."
+    },
+    {
+      "topic_id": "ARB_SUBJECT",
+      "name_en": "Subject and passive subject",
+      "name_ar": "الفاعل ونائب الفاعل",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "The doer of the verb in Arabic, its forms and rules, and the noun that replaces it in the passive.",
+      "description_ar": "الفاعل وصوره وأحكامه، وما ينوب عنه عند بناء الفعل للمجهول."
+    },
+    {
+      "topic_id": "ARB_TERMINOLOGY",
+      "name_en": "Scientific terminology and term formation",
+      "name_ar": "المصطلح العلمي وطرائق وضعه",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "What a scientific term is and how terms are formed: derivation, blending, translation and Arabization.",
+      "description_ar": "مفهوم المصطلح العلمي وشروطه وطرائق وضعه كالاشتقاق والنحت والترجمة والتعريب."
+    },
+    {
+      "topic_id": "ARB_VERBS",
+      "name_en": "Arabic verb types, inflection and structure",
+      "name_ar": "الأفعال: أنواعها وإعرابها وبناؤها",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Past, present and imperative verbs in Arabic and when they are inflected or fixed.",
+      "description_ar": "الفعل الماضي والمضارع والأمر وحالات بنائها وإعرابها."
+    },
+    {
+      "topic_id": "ARB_VOCATIVE",
+      "name_en": "Vocative style",
+      "name_ar": "أسلوب النداء",
+      "category": "ARABIC_LANGUAGE",
+      "description_en": "Arabic tools for calling or addressing, and the types and parsing of the addressee.",
+      "description_ar": "أدوات النداء وأقسام المنادى وإعرابه."
+    },
+    {
+      "topic_id": "BIO_CANCER",
+      "name_en": "Cancer biology",
+      "name_ar": "بيولوجيا السرطان",
+      "category": "BIOLOGY",
+      "description_en": "How loss of control over cell growth and division leads to cancer.",
+      "description_ar": "كيف يؤدي فقدان ضبط نمو الخلايا وانقسامها إلى السرطان."
+    },
+    {
+      "topic_id": "BIO_CELL",
+      "name_en": "Cell organization",
+      "name_ar": "تنظيم الخلية",
+      "category": "BIOLOGY",
+      "description_en": "Structure of the cell and the roles of its main components.",
+      "description_ar": "بنية الخلية ووظائف مكوناتها الرئيسية."
+    },
+    {
+      "topic_id": "BIO_COMPUTING",
+      "name_en": "Biology and computing",
+      "name_ar": "الأحياء والحوسبة",
+      "category": "BIOLOGY",
+      "description_en": "Links between biological systems and computing methods.",
+      "description_ar": "الصلات بين الأنظمة الحيوية وطرائق الحوسبة."
+    },
+    {
+      "topic_id": "BIO_DIFFERENTIATION",
+      "name_en": "Cell differentiation",
+      "name_ar": "التمايز الخلوي",
+      "category": "BIOLOGY",
+      "description_en": "How cells become specialized in structure and function.",
+      "description_ar": "كيف تتخصص الخلايا في بنيتها ووظيفتها."
+    },
+    {
+      "topic_id": "BIO_DNA_REPLICATION",
+      "name_en": "DNA replication and division",
+      "name_ar": "تضاعف الدنا وانقسام الخلية",
+      "category": "BIOLOGY",
+      "description_en": "Copying of DNA before cell division and its distribution to daughter cells.",
+      "description_ar": "نسخ مادة الدنا قبل انقسام الخلية وتوزيعها على الخليتين البنتين."
+    },
+    {
+      "topic_id": "BIO_EVOLUTION",
+      "name_en": "Evolution",
+      "name_ar": "التطور",
+      "category": "BIOLOGY",
+      "description_en": "Change in the inherited traits of populations over generations.",
+      "description_ar": "تغير الصفات الموروثة في الجماعات الحية عبر الأجيال."
+    },
+    {
+      "topic_id": "BIO_EXPRESSION",
+      "name_en": "Control of gene expression",
+      "name_ar": "تنظيم التعبير الجيني",
+      "category": "BIOLOGY",
+      "description_en": "Mechanisms that decide when and how much a gene is expressed.",
+      "description_ar": "الآليات التي تحدد زمن التعبير عن الجين ومقداره."
+    },
+    {
+      "topic_id": "BIO_HEREDITY",
+      "name_en": "Genetic inheritance",
+      "name_ar": "الوراثة الحيوية",
+      "category": "BIOLOGY",
+      "description_en": "How genetic traits pass from parents to offspring.",
+      "description_ar": "انتقال الصفات الوراثية من الآباء إلى الأبناء."
+    },
+    {
+      "topic_id": "BIO_MOLECULES",
+      "name_en": "Biomolecular structure",
+      "name_ar": "بنية الجزيئات الحيوية",
+      "category": "BIOLOGY",
+      "description_en": "Structure of proteins, nucleic acids, carbohydrates and lipids.",
+      "description_ar": "بنية البروتينات والأحماض النووية والكربوهيدرات والدهون."
+    },
+    {
+      "topic_id": "BIO_STEM_CELLS",
+      "name_en": "Stem cells",
+      "name_ar": "الخلايا الجذعية",
+      "category": "BIOLOGY",
+      "description_en": "Unspecialized cells that can renew themselves and give rise to specialized cells.",
+      "description_ar": "خلايا غير متخصصة تتجدد ذاتياً وتعطي خلايا متخصصة."
+    },
+    {
+      "topic_id": "BIO_SYSTEMS",
+      "name_en": "Systems biology",
+      "name_ar": "بيولوجيا النظم",
+      "category": "BIOLOGY",
+      "description_en": "Study of living systems through the interactions among their components.",
+      "description_ar": "دراسة الأنظمة الحية من خلال تفاعلات مكوناتها."
+    },
+    {
+      "topic_id": "BIO_TRANSCRIPTION",
+      "name_en": "Transcription",
+      "name_ar": "النسخ الجيني",
+      "category": "BIOLOGY",
+      "description_en": "Synthesis of RNA from a DNA template.",
+      "description_ar": "تركيب الرنا انطلاقاً من قالب من الدنا."
+    },
+    {
+      "topic_id": "BIO_TRANSLATION",
+      "name_en": "Translation of genetic information",
+      "name_ar": "الترجمة الجينية",
+      "category": "BIOLOGY",
+      "description_en": "Protein synthesis from messenger RNA at the ribosome.",
+      "description_ar": "تركيب البروتين انطلاقاً من الرنا الرسول في الريبوسوم."
+    },
+    {
+      "topic_id": "CALC_ABS_VALUE",
+      "name_en": "Absolute value function and equations",
+      "name_ar": "تابع القيمة المطلقة ومعادلاته",
+      "category": "CALCULUS",
+      "description_en": "The absolute value function, its graph, and equations that contain it.",
+      "description_ar": "تابع القيمة المطلقة وخطه البياني والمعادلات التي تحويه."
+    },
+    {
+      "topic_id": "CALC_ANTIDERIVATIVES",
+      "name_en": "Antiderivatives",
+      "name_ar": "الدوال الأصلية",
+      "category": "CALCULUS",
+      "description_en": "Functions whose derivative is a given function, and basic rules of indefinite integration.",
+      "description_ar": "التوابع التي مشتقها تابع معلوم، والقواعد الأولية للتكامل غير المحدد."
+    },
+    {
+      "topic_id": "CALC_ARC_LENGTH",
+      "name_en": "Arc length",
+      "name_ar": "طول القوس",
+      "category": "CALCULUS",
+      "description_en": "Length of a plane curve computed by a definite integral.",
+      "description_ar": "حساب طول منحنٍ مستوٍ بتكامل محدد."
+    },
+    {
+      "topic_id": "CALC_AREA",
+      "name_en": "Area between curves",
+      "name_ar": "المساحة بين منحنيين",
+      "category": "CALCULUS",
+      "description_en": "Area of plane regions bounded by curves, computed by integration.",
+      "description_ar": "حساب مساحات المناطق المستوية المحدودة بمنحنيات بواسطة التكامل."
+    },
+    {
+      "topic_id": "CALC_ARITH_GEOM_SEQUENCES",
+      "name_en": "Arithmetic and geometric sequences",
+      "name_ar": "المتتاليات الحسابية والهندسية",
+      "category": "CALCULUS",
+      "description_en": "Sequences with a constant difference or a constant ratio, and their sums.",
+      "description_ar": "متتاليات ذات فرق ثابت أو نسبة ثابتة ومجاميعها."
+    },
+    {
+      "topic_id": "CALC_ASYMPTOTIC_COMPARISON",
+      "name_en": "Asymptotic comparison of functions",
+      "name_ar": "المقارنة التقاربية بين التوابع",
+      "category": "CALCULUS",
+      "description_en": "Comparing functions near a point: equivalent, dominated and negligible functions.",
+      "description_ar": "مقارنة التوابع في جوار نقطة: التكافؤ والهيمنة والإهمال."
+    },
+    {
+      "topic_id": "CALC_CHAIN_RULE",
+      "name_en": "Chain rule",
+      "name_ar": "قاعدة السلسلة",
+      "category": "CALCULUS",
+      "description_en": "Rule for differentiating a composite function of one variable.",
+      "description_ar": "قاعدة اشتقاق التابع المركب لمتغير واحد."
+    },
+    {
+      "topic_id": "CALC_COMPOSITION",
+      "name_en": "Composite functions",
+      "name_ar": "التوابع المركبة",
+      "category": "CALCULUS",
+      "description_en": "Forming a new function by applying one function to the output of another.",
+      "description_ar": "تشكيل تابع جديد بتطبيق تابع على ناتج تابع آخر."
+    },
+    {
+      "topic_id": "CALC_CONCAVITY",
+      "name_en": "Concavity and asymptotes",
+      "name_ar": "التقعر والمقاربات",
+      "category": "CALCULUS",
+      "description_en": "Direction of bending, inflection points, and vertical, horizontal and oblique asymptotes of a graph.",
+      "description_ar": "جهة تقعر المنحني ونقاط الانعطاف والمقاربات الشاقولية والأفقية والمائلة."
+    },
+    {
+      "topic_id": "CALC_CONTINUITY",
+      "name_en": "Continuity",
+      "name_ar": "الاستمرار",
+      "category": "CALCULUS",
+      "description_en": "When a function of one variable has no break at a point or on an interval.",
+      "description_ar": "شرط عدم انقطاع تابع لمتغير واحد عند نقطة أو على مجال."
+    },
+    {
+      "topic_id": "CALC_CONVERGENCE",
+      "name_en": "Series convergence tests",
+      "name_ar": "اختبارات تقارب المتسلسلات",
+      "category": "CALCULUS",
+      "description_en": "Tests that decide whether an infinite series converges, such as comparison, ratio, root and alternating tests.",
+      "description_ar": "معايير تحدد تقارب المتسلسلة كالمقارنة والنسبة والجذر والمتناوبة."
+    },
+    {
+      "topic_id": "CALC_CURVE_SKETCH",
+      "name_en": "Function graph analysis",
+      "name_ar": "دراسة الدالة ورسم منحناها",
+      "category": "CALCULUS",
+      "description_en": "Studying a function through its derivatives and limits in order to draw its graph.",
+      "description_ar": "دراسة التابع عبر مشتقاته ونهاياته لرسم خطه البياني."
+    },
+    {
+      "topic_id": "CALC_DEFINITE_INTEGRALS",
+      "name_en": "Definite integration",
+      "name_ar": "التكامل المحدد",
+      "category": "CALCULUS",
+      "description_en": "Definition, properties and evaluation of integrals over a bounded interval.",
+      "description_ar": "تعريف التكامل على مجال محدود وخواصه وحسابه."
+    },
+    {
+      "topic_id": "CALC_DERIVATIVES",
+      "name_en": "Derivatives and tangents",
+      "name_ar": "المشتقات والمماسات",
+      "category": "CALCULUS",
+      "description_en": "The derivative as a limit and as a tangent slope, with basic differentiation rules.",
+      "description_ar": "المشتق بوصفه نهاية وميل مماس، مع قواعد الاشتقاق الأساسية."
+    },
+    {
+      "topic_id": "CALC_DOMAIN",
+      "name_en": "Domain of a function",
+      "name_ar": "مجموعة تعريف التابع",
+      "category": "CALCULUS",
+      "description_en": "The set of inputs for which a function is defined.",
+      "description_ar": "مجموعة القيم التي يكون التابع معرفاً عندها."
+    },
+    {
+      "topic_id": "CALC_EXTREMA",
+      "name_en": "Extrema in one variable",
+      "name_ar": "القيم القصوى لمتغير واحد",
+      "category": "CALCULUS",
+      "description_en": "Local and absolute maximum and minimum values of a function of one variable.",
+      "description_ar": "القيم العظمى والصغرى المحلية والمطلقة لتابع لمتغير واحد."
+    },
+    {
+      "topic_id": "CALC_FINITE_EXPANSIONS",
+      "name_en": "Finite Taylor expansions",
+      "name_ar": "النشر المحدود",
+      "category": "CALCULUS",
+      "description_en": "Approximating a function near a point by a polynomial with a negligible remainder, and operations on such expansions.",
+      "description_ar": "تقريب التابع في جوار نقطة بكثير حدود مع باقٍ مهمل، والعمليات على هذا النشر."
+    },
+    {
+      "topic_id": "CALC_FTC",
+      "name_en": "Fundamental theorem of calculus",
+      "name_ar": "المبرهنة الأساسية للتفاضل والتكامل",
+      "category": "CALCULUS",
+      "description_en": "Theorem that links differentiation and integration and lets definite integrals be found from antiderivatives.",
+      "description_ar": "المبرهنة التي تربط الاشتقاق بالتكامل وتتيح حساب التكامل المحدد من التابع الأصلي."
+    },
+    {
+      "topic_id": "CALC_FUNCTIONS",
+      "name_en": "Functions of one variable",
+      "name_ar": "دوال متغير واحد",
+      "category": "CALCULUS",
+      "description_en": "Real functions of one variable: definition, elementary types and graphs.",
+      "description_ar": "التوابع الحقيقية لمتغير واحد: تعريفها وأنواعها الأولية وخطوطها البيانية."
+    },
+    {
+      "topic_id": "CALC_FUNCTION_CLASSES",
+      "name_en": "Differentiability classes and smooth functions",
+      "name_ar": "صفوف التوابع والتوابع الصقيلة",
+      "category": "CALCULUS",
+      "description_en": "Grouping functions by how many continuous derivatives they have, up to smooth functions.",
+      "description_ar": "تصنيف التوابع بحسب عدد مشتقاتها المستمرة وصولاً إلى التوابع الصقيلة."
+    },
+    {
+      "topic_id": "CALC_FUNCTION_PROPERTIES",
+      "name_en": "Parity, periodicity, monotonicity and boundedness of functions",
+      "name_ar": "زوجية التوابع ودوريتها واطرادها ومحدوديتها",
+      "category": "CALCULUS",
+      "description_en": "Even and odd, periodic, monotonic and bounded functions.",
+      "description_ar": "التوابع الزوجية والفردية والدورية والمطردة والمحدودة."
+    },
+    {
+      "topic_id": "CALC_HYPERBOLIC",
+      "name_en": "Hyperbolic and inverse hyperbolic functions",
+      "name_ar": "التوابع القطعية (الزائدية) والقطعية العكسية",
+      "category": "CALCULUS",
+      "description_en": "Hyperbolic sine, cosine and tangent, their identities, derivatives and inverses.",
+      "description_ar": "الجيب والتجيب والظل القطعية ومتطابقاتها ومشتقاتها وتوابعها العكسية."
+    },
+    {
+      "topic_id": "CALC_HYPERBOLIC_INTEGRALS",
+      "name_en": "Integrals of hyperbolic and exponential functions",
+      "name_ar": "تكاملات التوابع القطعية والأسية",
+      "category": "CALCULUS",
+      "description_en": "Techniques for integrating expressions with hyperbolic or exponential functions.",
+      "description_ar": "طرائق مكاملة العبارات التي تحوي توابع قطعية أو أسية."
+    },
+    {
+      "topic_id": "CALC_IMPLICIT_DIFF",
+      "name_en": "Implicit differentiation",
+      "name_ar": "الاشتقاق الضمني",
+      "category": "CALCULUS",
+      "description_en": "Differentiating a relation between variables without solving for one of them.",
+      "description_ar": "اشتقاق علاقة بين متغيرين دون حلها بالنسبة لأحدهما."
+    },
+    {
+      "topic_id": "CALC_IMPROPER",
+      "name_en": "Improper integration",
+      "name_ar": "التكامل المعتل",
+      "category": "CALCULUS",
+      "description_en": "Integrals over unbounded intervals or of unbounded functions, and their convergence.",
+      "description_ar": "تكاملات على مجالات غير محدودة أو لتوابع غير محدودة ودراسة تقاربها."
+    },
+    {
+      "topic_id": "CALC_INTEGRAL_MVT",
+      "name_en": "Average value and mean value theorem for integrals",
+      "name_ar": "القيمة الوسطى للتكامل ومبرهنتها",
+      "category": "CALCULUS",
+      "description_en": "The average value of a function on an interval and the point where the function reaches it.",
+      "description_ar": "القيمة المتوسطة لتابع على مجال والنقطة التي يأخذ عندها هذه القيمة."
+    },
+    {
+      "topic_id": "CALC_INVERSE_FUNCTIONS",
+      "name_en": "Inverse functions",
+      "name_ar": "الدوال العكسية",
+      "category": "CALCULUS",
+      "description_en": "When a function has an inverse, how to find it, and the derivative of the inverse.",
+      "description_ar": "شروط وجود التابع العكسي وإيجاده ومشتقه."
+    },
+    {
+      "topic_id": "CALC_INVERSE_SUBSTITUTION",
+      "name_en": "Inverse substitutions in integration",
+      "name_ar": "التعويضات العكسية في التكامل",
+      "category": "CALCULUS",
+      "description_en": "Replacing the variable of an integral by a function of a new variable, often a trigonometric one.",
+      "description_ar": "استبدال متحول التكامل بتابع لمتحول جديد، وغالباً تابع مثلثي."
+    },
+    {
+      "topic_id": "CALC_IRRATIONAL_INTEGRALS",
+      "name_en": "Integration of irrational functions and Euler substitutions",
+      "name_ar": "تكامل التوابع الصماء وتحويلات أولر",
+      "category": "CALCULUS",
+      "description_en": "Integrating expressions with roots, especially of quadratics, by Euler substitutions.",
+      "description_ar": "مكاملة العبارات الجذرية، خصوصاً جذور ثلاثيات الحدود، بتحويلات أولر."
+    },
+    {
+      "topic_id": "CALC_LHOPITAL",
+      "name_en": "Indeterminate limits and L'Hôpital's rule",
+      "name_ar": "حالات عدم التعيين وقاعدة لوبيتال",
+      "category": "CALCULUS",
+      "description_en": "Resolving indeterminate limits by differentiating the numerator and denominator.",
+      "description_ar": "إزالة عدم التعيين في النهايات باشتقاق البسط والمقام."
+    },
+    {
+      "topic_id": "CALC_LIMITS",
+      "name_en": "Limits",
+      "name_ar": "النهايات",
+      "category": "CALCULUS",
+      "description_en": "Behavior of a function of one variable as its input approaches a point or infinity.",
+      "description_ar": "سلوك تابع لمتغير واحد عندما يقترب المتغير من نقطة أو من اللانهاية."
+    },
+    {
+      "topic_id": "CALC_LINEAR_APPROX",
+      "name_en": "Linear approximation",
+      "name_ar": "التقريب الخطي",
+      "category": "CALCULUS",
+      "description_en": "Approximating a function of one variable near a point by its tangent line.",
+      "description_ar": "تقريب تابع لمتغير واحد في جوار نقطة بمعادلة مماسه."
+    },
+    {
+      "topic_id": "CALC_LOG",
+      "name_en": "Natural logarithm",
+      "name_ar": "اللوغاريتم الطبيعي",
+      "category": "CALCULUS",
+      "description_en": "The logarithm to base e, its properties and its derivative.",
+      "description_ar": "اللوغاريتم ذو الأساس e وخواصه ومشتقه."
+    },
+    {
+      "topic_id": "CALC_MACLAURIN",
+      "name_en": "Maclaurin series",
+      "name_ar": "متسلسلات ماكلوران",
+      "category": "CALCULUS",
+      "description_en": "Taylor series of a function about zero.",
+      "description_ar": "متسلسلة تايلور للتابع في جوار الصفر."
+    },
+    {
+      "topic_id": "CALC_MVT",
+      "name_en": "Mean value theorem",
+      "name_ar": "مبرهنة القيمة الوسطى",
+      "category": "CALCULUS",
+      "description_en": "Existence of a point where the derivative equals the average rate of change, with Rolle's theorem as a special case.",
+      "description_ar": "وجود نقطة يساوي فيها المشتق معدل التغير الوسطي، ومبرهنة رول حالة خاصة منها."
+    },
+    {
+      "topic_id": "CALC_PARTS",
+      "name_en": "Integration by parts",
+      "name_ar": "التكامل بالتجزئة",
+      "category": "CALCULUS",
+      "description_en": "Integration method based on the derivative of a product.",
+      "description_ar": "طريقة مكاملة مبنية على مشتق جداء تابعين."
+    },
+    {
+      "topic_id": "CALC_POLAR_LENGTH",
+      "name_en": "Polar arc length",
+      "name_ar": "طول القوس بالإحداثيات القطبية",
+      "category": "CALCULUS",
+      "description_en": "Length of a curve given in polar coordinates.",
+      "description_ar": "طول منحنٍ معطى بالإحداثيات القطبية."
+    },
+    {
+      "topic_id": "CALC_POWER_SERIES",
+      "name_en": "Power series",
+      "name_ar": "المتسلسلات القوّية",
+      "category": "CALCULUS",
+      "description_en": "Series in powers of a variable, with radius and interval of convergence.",
+      "description_ar": "متسلسلات بقوى المتغير مع نصف قطر التقارب ومجاله."
+    },
+    {
+      "topic_id": "CALC_RATIONAL",
+      "name_en": "Integration of rational functions",
+      "name_ar": "تكامل الدوال الكسرية",
+      "category": "CALCULUS",
+      "description_en": "Integrating quotients of polynomials, mainly by partial fractions.",
+      "description_ar": "مكاملة كسور كثيرات الحدود، خصوصاً بتفريق الكسور."
+    },
+    {
+      "topic_id": "CALC_REDUCTION_FORMULAS",
+      "name_en": "Integration by reduction formulas",
+      "name_ar": "التكامل بالتدريج",
+      "category": "CALCULUS",
+      "description_en": "Recurrence relations that lower the power in an integral step by step.",
+      "description_ar": "علاقات تدريجية تخفض القوة في التكامل خطوة بعد خطوة."
+    },
+    {
+      "topic_id": "CALC_RELATED_RATES",
+      "name_en": "Related rates",
+      "name_ar": "معدلات التغير المرتبطة",
+      "category": "CALCULUS",
+      "description_en": "Finding one rate of change from another through an equation that links the quantities.",
+      "description_ar": "إيجاد معدل تغير مقدار من معدل تغير مقدار آخر مرتبط به."
+    },
+    {
+      "topic_id": "CALC_REV_SURFACE",
+      "name_en": "Surface area of revolution",
+      "name_ar": "مساحة السطح الدوراني",
+      "category": "CALCULUS",
+      "description_en": "Area of the surface produced by rotating a curve about an axis.",
+      "description_ar": "مساحة السطح الناتج عن دوران منحنٍ حول محور."
+    },
+    {
+      "topic_id": "CALC_REV_VOLUME",
+      "name_en": "Volume of a solid of revolution",
+      "name_ar": "حجم الجسم الدوراني",
+      "category": "CALCULUS",
+      "description_en": "Volume of the solid produced by rotating a plane region about an axis.",
+      "description_ar": "حجم المجسم الناتج عن دوران منطقة مستوية حول محور."
+    },
+    {
+      "topic_id": "CALC_RIEMANN",
+      "name_en": "Riemann sums",
+      "name_ar": "مجاميع ريمان",
+      "category": "CALCULUS",
+      "description_en": "Approximating an integral by a sum of rectangle areas.",
+      "description_ar": "تقريب التكامل بمجموع مساحات مستطيلات."
+    },
+    {
+      "topic_id": "CALC_SEQUENCES",
+      "name_en": "Sequences",
+      "name_ar": "المتتاليات",
+      "category": "CALCULUS",
+      "description_en": "Ordered infinite lists of numbers and how they are defined.",
+      "description_ar": "قوائم لانهائية مرتبة من الأعداد وطرائق تعريفها."
+    },
+    {
+      "topic_id": "CALC_SEQUENCE_LIMITS",
+      "name_en": "Convergence and limits of sequences",
+      "name_ar": "تقارب المتتاليات ونهاياتها",
+      "category": "CALCULUS",
+      "description_en": "Whether a sequence approaches a finite value, and how to find that value.",
+      "description_ar": "دراسة اقتراب المتتالية من قيمة محدودة وإيجاد هذه القيمة."
+    },
+    {
+      "topic_id": "CALC_SERIES",
+      "name_en": "Infinite series",
+      "name_ar": "المتسلسلات اللانهائية",
+      "category": "CALCULUS",
+      "description_en": "Sums of infinitely many terms, defined as limits of partial sums.",
+      "description_ar": "مجاميع لعدد لانهائي من الحدود معرفة بنهاية المجاميع الجزئية."
+    },
+    {
+      "topic_id": "CALC_SIGMA_NOTATION",
+      "name_en": "Finite sums and sigma notation",
+      "name_ar": "المجاميع المنتهية ورمز سيغما",
+      "category": "CALCULUS",
+      "description_en": "Writing and evaluating finite sums with the summation symbol.",
+      "description_ar": "كتابة المجاميع المنتهية وحسابها باستخدام رمز المجموع."
+    },
+    {
+      "topic_id": "CALC_SUBSTITUTION",
+      "name_en": "Integration by substitution",
+      "name_ar": "التكامل بالتبديل",
+      "category": "CALCULUS",
+      "description_en": "Simplifying an integral of one variable by replacing part of it with a new variable.",
+      "description_ar": "تبسيط تكامل لمتغير واحد بتعويض جزء منه بمتغير جديد."
+    },
+    {
+      "topic_id": "CALC_TAYLOR",
+      "name_en": "Taylor series",
+      "name_ar": "متسلسلات تايلور",
+      "category": "CALCULUS",
+      "description_en": "Representing a smooth function as an infinite power series built from its derivatives.",
+      "description_ar": "تمثيل تابع صقيل بمتسلسلة قوى مبنية من مشتقاته."
+    },
+    {
+      "topic_id": "CALC_TAYLOR_REMAINDER",
+      "name_en": "Taylor remainder and approximation error",
+      "name_ar": "باقي تايلور وخطأ التقريب",
+      "category": "CALCULUS",
+      "description_en": "Size of the error made when a function is replaced by its Taylor polynomial.",
+      "description_ar": "مقدار الخطأ المرتكب عند استبدال التابع بكثير حدود تايلور."
+    },
+    {
+      "topic_id": "CALC_TRANSCENDENTAL",
+      "name_en": "Exponential and inverse trigonometric functions",
+      "name_ar": "الدوال الأسية والمثلثية العكسية",
+      "category": "CALCULUS",
+      "description_en": "Exponential and inverse trigonometric functions, their graphs and derivatives.",
+      "description_ar": "التوابع الأسية والمثلثية العكسية وخطوطها البيانية ومشتقاتها."
+    },
+    {
+      "topic_id": "CALC_TRIG_FUNCTIONS",
+      "name_en": "Trigonometric functions",
+      "name_ar": "التوابع المثلثية",
+      "category": "CALCULUS",
+      "description_en": "Sine, cosine, tangent and related functions, the unit circle and basic identities.",
+      "description_ar": "الجيب والتجيب والظل وما يتصل بها ودائرة الوحدة والمتطابقات الأساسية."
+    },
+    {
+      "topic_id": "CALC_TRIG_INTEGRALS",
+      "name_en": "Trigonometric integrals",
+      "name_ar": "تكاملات التوابع المثلثية",
+      "category": "CALCULUS",
+      "description_en": "Methods for integrating expressions built from trigonometric functions.",
+      "description_ar": "طرائق مكاملة العبارات المؤلفة من توابع مثلثية."
+    },
+    {
+      "topic_id": "CAREER_COMM",
+      "name_en": "Social communication",
+      "name_ar": "التواصل الاجتماعي",
+      "category": "CAREER_SKILLS",
+      "description_en": "Interpersonal communication skills for social and professional settings.",
+      "description_ar": "مهارات التواصل بين الأفراد في المواقف الاجتماعية والمهنية."
+    },
+    {
+      "topic_id": "CAREER_COVER",
+      "name_en": "Cover letters",
+      "name_ar": "خطابات التقديم",
+      "category": "CAREER_SKILLS",
+      "description_en": "Writing a letter that supports a job application.",
+      "description_ar": "كتابة رسالة ترافق طلب التوظيف وتدعمه."
+    },
+    {
+      "topic_id": "CAREER_CV",
+      "name_en": "Résumé writing",
+      "name_ar": "كتابة السيرة الذاتية",
+      "category": "CAREER_SKILLS",
+      "description_en": "Presenting education, skills and experience in a résumé.",
+      "description_ar": "عرض التعليم والمهارات والخبرات في سيرة ذاتية."
+    },
+    {
+      "topic_id": "CAREER_INTERVIEW",
+      "name_en": "Interview preparation",
+      "name_ar": "التحضير للمقابلات",
+      "category": "CAREER_SKILLS",
+      "description_en": "Preparing for and performing well in job interviews.",
+      "description_ar": "الاستعداد لمقابلات التوظيف وحسن الأداء فيها."
+    },
+    {
+      "topic_id": "CAREER_NETWORK",
+      "name_en": "Online professional networking",
+      "name_ar": "بناء شبكة علاقات مهنية إلكترونية",
+      "category": "CAREER_SKILLS",
+      "description_en": "Building professional contacts through online platforms.",
+      "description_ar": "بناء العلاقات المهنية عبر المنصات الإلكترونية."
+    },
+    {
+      "topic_id": "CAREER_PATH",
+      "name_en": "Career planning",
+      "name_ar": "التخطيط للمسار المهني",
+      "category": "CAREER_SKILLS",
+      "description_en": "Setting career goals and the steps to reach them.",
+      "description_ar": "تحديد الأهداف المهنية وخطوات الوصول إليها."
+    },
+    {
+      "topic_id": "CAREER_RESOURCES",
+      "name_en": "Campus career services",
+      "name_ar": "خدمات التوجيه المهني الجامعية",
+      "category": "CAREER_SKILLS",
+      "description_en": "Services on campus that help students with career decisions and job applications.",
+      "description_ar": "خدمات جامعية تساعد الطلاب في القرارات المهنية وطلبات العمل."
+    },
+    {
+      "topic_id": "CAREER_SEARCH",
+      "name_en": "Job search",
+      "name_ar": "البحث عن فرص عمل",
+      "category": "CAREER_SKILLS",
+      "description_en": "Finding and evaluating job openings.",
+      "description_ar": "إيجاد فرص العمل وتقييمها."
+    },
+    {
+      "topic_id": "CAREER_SELF",
+      "name_en": "Self-assessment",
+      "name_ar": "التقييم الذاتي",
+      "category": "CAREER_SKILLS",
+      "description_en": "Identifying personal strengths, interests and values for career choices.",
+      "description_ar": "تحديد نقاط القوة والاهتمامات والقيم الشخصية لاختيار المهنة."
+    },
+    {
+      "topic_id": "CAREER_SPEECH",
+      "name_en": "Speech and body language",
+      "name_ar": "الإلقاء ولغة الجسد",
+      "category": "CAREER_SKILLS",
+      "description_en": "Effective speaking and use of posture, gesture and eye contact.",
+      "description_ar": "التحدث الفعال واستخدام الوقفة والإيماءات والتواصل البصري."
+    },
+    {
+      "topic_id": "CIR_AC",
+      "name_en": "Alternating current",
+      "name_ar": "التيار المتناوب",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Current and voltage that reverse direction periodically, and circuits driven by them.",
+      "description_ar": "تيار وجهد يغيران اتجاههما دورياً والدارات التي تعمل بهما."
+    },
+    {
+      "topic_id": "CIR_BASICS",
+      "name_en": "Circuit fundamentals",
+      "name_ar": "أساسيات الدارات الكهربائية",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Elements of an electric circuit, voltage, nodes and basic direct-current behavior.",
+      "description_ar": "عناصر الدارة الكهربائية والجهد والعقد والسلوك الأساسي للتيار المستمر."
+    },
+    {
+      "topic_id": "CIR_BJT",
+      "name_en": "Bipolar junction transistors",
+      "name_ar": "الترانزستور ثنائي القطبية",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Structure, biasing, operating regions and simple circuits of NPN and PNP transistors.",
+      "description_ar": "بنية ترانزستورات NPN وPNP وانحيازها ومناطق عملها ودارات بسيطة لها."
+    },
+    {
+      "topic_id": "CIR_CURRENT",
+      "name_en": "Electric current",
+      "name_ar": "التيار الكهربائي",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Rate of flow of electric charge through a conductor.",
+      "description_ar": "معدل تدفق الشحنة الكهربائية عبر ناقل."
+    },
+    {
+      "topic_id": "CIR_DIODES",
+      "name_en": "P–N junction and diode circuits",
+      "name_ar": "الوصلة P-N ودارات الديود",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "How a P–N junction conducts in one direction, its biasing, and circuits that use it.",
+      "description_ar": "تمرير الوصلة P-N للتيار باتجاه واحد وانحيازها والدارات التي تستخدمها."
+    },
+    {
+      "topic_id": "CIR_DIVIDERS",
+      "name_en": "Voltage and current dividers",
+      "name_ar": "مقسم الجهد ومقسم التيار",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "How voltage divides across series resistors and current divides among parallel branches.",
+      "description_ar": "توزع الجهد على مقاومات متسلسلة وتوزع التيار على فروع متفرعة."
+    },
+    {
+      "topic_id": "CIR_INDUCTORS",
+      "name_en": "Inductors in circuits",
+      "name_ar": "الوشائع في الدارات",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Voltage-current relation, stored energy and combinations of inductors as circuit elements.",
+      "description_ar": "علاقة الجهد بالتيار والطاقة المختزنة ووصل الوشائع بوصفها عناصر دارة."
+    },
+    {
+      "topic_id": "CIR_KIRCHHOFF",
+      "name_en": "Kirchhoff's current and voltage laws",
+      "name_ar": "قانونا كيرشوف للتيار والجهد",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Current balance at a node and voltage balance around a closed loop.",
+      "description_ar": "توازن التيارات عند العقدة وتوازن الجهود في الحلقة المغلقة."
+    },
+    {
+      "topic_id": "CIR_NORTON",
+      "name_en": "Norton's theorem",
+      "name_ar": "نظرية نورتن",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Replacing a linear network with a current source in parallel with one resistor.",
+      "description_ar": "استبدال شبكة خطية بمنبع تيار على التفرع مع مقاومة واحدة."
+    },
+    {
+      "topic_id": "CIR_OHM",
+      "name_en": "Ohm's law",
+      "name_ar": "قانون أوم",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Proportional relation between voltage, current and resistance.",
+      "description_ar": "علاقة التناسب بين الجهد والتيار والمقاومة."
+    },
+    {
+      "topic_id": "CIR_OPEN_SHORT",
+      "name_en": "Open and short circuits",
+      "name_ar": "الدارة المفتوحة والدارة المقصورة",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Behavior of a circuit with infinite resistance or zero resistance between two points.",
+      "description_ar": "سلوك الدارة عندما تكون المقاومة بين نقطتين لانهائية أو معدومة."
+    },
+    {
+      "topic_id": "CIR_POWER",
+      "name_en": "Power in resistive circuits",
+      "name_ar": "الاستطاعة في الدارات الأومية",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Rate at which electrical energy is used or dissipated in a resistor.",
+      "description_ar": "معدل استهلاك الطاقة الكهربائية أو تبددها في المقاومة."
+    },
+    {
+      "topic_id": "CIR_RC",
+      "name_en": "Source-free RC circuits",
+      "name_ar": "دارات RC بدون منبع",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Exponential discharge of a capacitor through a resistor and its time constant.",
+      "description_ar": "التفريغ الأسي لمكثفة عبر مقاومة والثابت الزمني."
+    },
+    {
+      "topic_id": "CIR_RESISTANCE",
+      "name_en": "Resistance",
+      "name_ar": "المقاومة الكهربائية",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Opposition of a material or component to electric current.",
+      "description_ar": "ممانعة مادة أو عنصر لمرور التيار الكهربائي."
+    },
+    {
+      "topic_id": "CIR_RL",
+      "name_en": "Source-free RL circuits",
+      "name_ar": "دارات RL بدون منبع",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Exponential decay of current in an inductor through a resistor and its time constant.",
+      "description_ar": "التناقص الأسي لتيار الوشيعة عبر مقاومة والثابت الزمني."
+    },
+    {
+      "topic_id": "CIR_SEMICONDUCTORS",
+      "name_en": "Semiconductors and doping",
+      "name_ar": "أنصاف النواقل والإشابة",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Energy bands, charge carriers, and N-type and P-type doping of semiconductors.",
+      "description_ar": "سويات الطاقة وحوامل الشحنة وإشابة أنصاف النواقل من النوعين N وP."
+    },
+    {
+      "topic_id": "CIR_SERIES_PARALLEL",
+      "name_en": "Series and parallel resistor networks",
+      "name_ar": "وصل المقاومات على التسلسل والتفرع",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Equivalent resistance of resistors connected in series, in parallel or both.",
+      "description_ar": "المقاومة المكافئة لمقاومات موصولة على التسلسل أو التفرع أو كليهما."
+    },
+    {
+      "topic_id": "CIR_SOURCES",
+      "name_en": "Connection of voltage and current sources",
+      "name_ar": "وصل منابع الجهد والتيار",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Combining voltage sources and current sources in series or parallel.",
+      "description_ar": "جمع منابع الجهد ومنابع التيار على التسلسل أو التفرع."
+    },
+    {
+      "topic_id": "CIR_SOURCE_TRANSFORMATION",
+      "name_en": "Source transformation",
+      "name_ar": "تحويل المنابع",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Exchanging a voltage source with series resistor for an equivalent current source with parallel resistor.",
+      "description_ar": "استبدال منبع جهد مع مقاومة متسلسلة بمنبع تيار مكافئ مع مقاومة متفرعة."
+    },
+    {
+      "topic_id": "CIR_SUPERPOSITION",
+      "name_en": "Superposition theorem",
+      "name_ar": "نظرية التراكب",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Finding a circuit response by adding the effects of each independent source acting alone.",
+      "description_ar": "إيجاد استجابة الدارة بجمع أثر كل منبع مستقل على حدة."
+    },
+    {
+      "topic_id": "CIR_THEVENIN",
+      "name_en": "Thévenin's theorem",
+      "name_ar": "نظرية ثيفنين",
+      "category": "ELECTRIC_CIRCUITS",
+      "description_en": "Replacing a linear network with a voltage source in series with one resistor.",
+      "description_ar": "استبدال شبكة خطية بمنبع جهد على التسلسل مع مقاومة واحدة."
+    },
+    {
+      "topic_id": "CS_ANALOG",
+      "name_en": "Analog computation",
+      "name_ar": "الحوسبة التماثلية",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Computing with continuously varying physical quantities.",
+      "description_ar": "الحوسبة باستخدام مقادير فيزيائية تتغير باستمرار."
+    },
+    {
+      "topic_id": "CS_BINARY_ARITHMETIC",
+      "name_en": "Binary arithmetic and complements",
+      "name_ar": "العمليات الحسابية الثنائية والمتممات",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Adding and subtracting in binary, including one's and two's complement.",
+      "description_ar": "الجمع والطرح في النظام الثنائي والمتمم الأحادي والمتمم الثنائي."
+    },
+    {
+      "topic_id": "CS_BINARY_REP",
+      "name_en": "Binary encoding of values",
+      "name_ar": "التمثيل الثنائي للقيم",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "How values are encoded as patterns of bits.",
+      "description_ar": "كيفية ترميز القيم بأنماط من البتات."
+    },
+    {
+      "topic_id": "CS_BOOT",
+      "name_en": "BIOS and boot process",
+      "name_ar": "نظام BIOS وعملية الإقلاع",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Firmware start-up steps that test the hardware and load the operating system.",
+      "description_ar": "خطوات البدء التي تفحص العتاد وتحمّل نظام التشغيل."
+    },
+    {
+      "topic_id": "CS_BUSES",
+      "name_en": "System buses",
+      "name_ar": "مسارات نقل المعلومات في الحاسوب",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Data, address and control lines that connect the parts of a computer.",
+      "description_ar": "خطوط المعطيات والعناوين والتحكم التي تصل أجزاء الحاسوب."
+    },
+    {
+      "topic_id": "CS_CHARACTER_IMAGE_ENCODING",
+      "name_en": "Character, BCD and image encoding",
+      "name_ar": "ترميز المحارف وBCD والصور",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Codes for characters, decimal digits and images, such as ASCII, Unicode and BCD.",
+      "description_ar": "ترميزات المحارف والأرقام العشرية والصور مثل ASCII وUnicode وBCD."
+    },
+    {
+      "topic_id": "CS_COMPRESSION",
+      "name_en": "Data compression",
+      "name_ar": "ضغط المعلومات",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Reducing the size of data with or without loss of information.",
+      "description_ar": "تقليل حجم المعطيات مع فقد معلومات أو بدونه."
+    },
+    {
+      "topic_id": "CS_COMPUTER_TYPES",
+      "name_en": "Types of computers",
+      "name_ar": "أنواع الحواسيب",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Classes of computers by size, power and purpose.",
+      "description_ar": "تصنيف الحواسيب بحسب الحجم والقدرة والغرض."
+    },
+    {
+      "topic_id": "CS_DATA_REP",
+      "name_en": "Data representation",
+      "name_ar": "تمثيل البيانات",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "How numbers, text and other data are represented inside a computer.",
+      "description_ar": "كيفية تمثيل الأعداد والنصوص وغيرها داخل الحاسوب."
+    },
+    {
+      "topic_id": "CS_DIGITAL",
+      "name_en": "Digital computation",
+      "name_ar": "الحوسبة الرقمية",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Computing with discrete values, normally bits.",
+      "description_ar": "الحوسبة باستخدام قيم متقطعة هي البتات عادة."
+    },
+    {
+      "topic_id": "CS_DIGITIZATION",
+      "name_en": "Analog-to-digital conversion of data",
+      "name_ar": "تحويل المعطيات من الشكل التماثلي إلى الرقمي",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Converting continuous signals to digital form by sampling and quantization.",
+      "description_ar": "تحويل الإشارات المستمرة إلى شكل رقمي بالتقطيع والتكميم."
+    },
+    {
+      "topic_id": "CS_ERROR_DETECTION",
+      "name_en": "Parity-based error detection",
+      "name_ar": "كشف الأخطاء بخانة التدقيق",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Detecting transmission or storage errors with a parity bit.",
+      "description_ar": "كشف أخطاء النقل أو التخزين باستخدام خانة تدقيق."
+    },
+    {
+      "topic_id": "CS_ETHICS",
+      "name_en": "Ethics in programming",
+      "name_ar": "أخلاقيات البرمجة",
+      "category": "COMPUTING_PROFESSION",
+      "description_en": "Professional and moral responsibilities of people who build software.",
+      "description_ar": "المسؤوليات المهنية والأخلاقية لمن يطورون البرمجيات."
+    },
+    {
+      "topic_id": "CS_FLOATING_POINT",
+      "name_en": "Fixed-point and floating-point representation",
+      "name_ar": "تمثيل الأعداد بالفاصلة الثابتة والعائمة",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Representing real numbers with a fixed or a moving binary point.",
+      "description_ar": "تمثيل الأعداد الحقيقية بفاصلة ثابتة أو عائمة."
+    },
+    {
+      "topic_id": "CS_HARVARD",
+      "name_en": "Harvard architecture",
+      "name_ar": "معمارية هارفارد",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Computer design with separate memories and paths for instructions and data.",
+      "description_ar": "تصميم للحاسوب يفصل بين ذاكرة التعليمات وذاكرة المعطيات ومساراتهما."
+    },
+    {
+      "topic_id": "CS_HISTORY",
+      "name_en": "Computer generations and history",
+      "name_ar": "أجيال الحواسيب وتاريخها",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Development of computers through successive technological generations.",
+      "description_ar": "تطور الحواسيب عبر أجيال تقنية متعاقبة."
+    },
+    {
+      "topic_id": "CS_INSTRUCTION_CYCLE",
+      "name_en": "Instruction execution cycle",
+      "name_ar": "دورة تنفيذ التعليمة",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Repeated steps in which the processor fetches, decodes and executes instructions.",
+      "description_ar": "الخطوات المتكررة لجلب التعليمة وفك ترميزها وتنفيذها في المعالج."
+    },
+    {
+      "topic_id": "CS_INTERRUPTS_DMA",
+      "name_en": "Interrupts and direct memory access",
+      "name_ar": "المقاطعات والدخول المباشر إلى الذاكرة",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Signals that pause the processor, and data transfer to memory without passing through it.",
+      "description_ar": "إشارات توقف المعالج مؤقتاً، ونقل المعطيات إلى الذاكرة دون المرور به."
+    },
+    {
+      "topic_id": "CS_LANG_PROCESSORS",
+      "name_en": "Language processors",
+      "name_ar": "معالجات لغات البرمجة",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Programs that translate or run source code: assemblers, compilers and interpreters.",
+      "description_ar": "برامج تترجم الشيفرة المصدرية أو تنفذها: المجمّعات والمترجمات والمفسرات."
+    },
+    {
+      "topic_id": "CS_LAW",
+      "name_en": "Legal issues in software",
+      "name_ar": "المسائل القانونية للبرمجيات",
+      "category": "COMPUTING_PROFESSION",
+      "description_en": "Legal rules that affect software, such as licensing and liability.",
+      "description_ar": "القواعد القانونية المتعلقة بالبرمجيات كالترخيص والمسؤولية."
+    },
+    {
+      "topic_id": "CS_LINUX",
+      "name_en": "Linux command line",
+      "name_ar": "سطر أوامر لينكس",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Using a shell to manage files and run programs on Linux.",
+      "description_ar": "استخدام الصدفة لإدارة الملفات وتشغيل البرامج على لينكس."
+    },
+    {
+      "topic_id": "CS_MEMORY",
+      "name_en": "Main memory and cache",
+      "name_ar": "الذاكرة الرئيسية والذاكرة المخبئية",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "RAM, ROM and cache, and how the processor uses them.",
+      "description_ar": "الذواكر RAM وROM والمخبئية وكيفية استخدام المعالج لها."
+    },
+    {
+      "topic_id": "CS_NUMBER_SYSTEMS",
+      "name_en": "Number systems and base conversion",
+      "name_ar": "أنظمة العد والتحويل بينها",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Decimal, binary, octal and hexadecimal systems and conversion among them.",
+      "description_ar": "الأنظمة العشري والثنائي والثماني والست عشري والتحويل بينها."
+    },
+    {
+      "topic_id": "CS_ORGANIZATION",
+      "name_en": "Computer organization",
+      "name_ar": "تنظيم الحاسوب",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Main functional units of a computer and how they work together.",
+      "description_ar": "الوحدات الوظيفية الرئيسية في الحاسوب وكيفية عملها معاً."
+    },
+    {
+      "topic_id": "CS_OS",
+      "name_en": "Operating systems",
+      "name_ar": "نظم التشغيل",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Software that manages hardware, programs, files and users.",
+      "description_ar": "برمجيات تدير العتاد والبرامج والملفات والمستخدمين."
+    },
+    {
+      "topic_id": "CS_PERFORMANCE",
+      "name_en": "Computer performance factors",
+      "name_ar": "العوامل المؤثرة في أداء الحاسوب",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Factors that affect computer speed, such as clock rate, cores and memory.",
+      "description_ar": "العوامل المؤثرة في سرعة الحاسوب كتردد الساعة والنوى والذاكرة."
+    },
+    {
+      "topic_id": "CS_REGISTERS",
+      "name_en": "CPU registers",
+      "name_ar": "مسجلات المعالج",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Small, very fast storage locations inside the processor.",
+      "description_ar": "مواقع تخزين صغيرة وسريعة جداً داخل المعالج."
+    },
+    {
+      "topic_id": "CS_STORAGE",
+      "name_en": "Secondary storage",
+      "name_ar": "وحدات التخزين الثانوية",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Long-term storage devices such as hard disks, solid-state drives and optical media.",
+      "description_ar": "وسائط التخزين الدائم كالأقراص الصلبة وأقراص SSD والأقراص الضوئية."
+    },
+    {
+      "topic_id": "CS_TURING",
+      "name_en": "Turing machine",
+      "name_ar": "آلة تورنغ",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Abstract machine with a tape and a head that defines what can be computed.",
+      "description_ar": "آلة مجردة ذات شريط ورأس تحدد ما يمكن حسابه."
+    },
+    {
+      "topic_id": "CS_UI",
+      "name_en": "User interfaces",
+      "name_ar": "واجهات المستخدم",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Graphical, command-line and other means by which users control software.",
+      "description_ar": "الوسائل الرسومية وسطر الأوامر وغيرها التي يتحكم بها المستخدم بالبرمجيات."
+    },
+    {
+      "topic_id": "CS_UNIX",
+      "name_en": "Unix development environment",
+      "name_ar": "بيئة التطوير يونكس",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Editing, compiling and running programs with Unix tools.",
+      "description_ar": "تحرير البرامج وترجمتها وتشغيلها بأدوات يونكس."
+    },
+    {
+      "topic_id": "CS_VON_NEUMANN",
+      "name_en": "Von Neumann architecture",
+      "name_ar": "معمارية فون نيومان",
+      "category": "COMPUTER_SYSTEMS",
+      "description_en": "Computer design in which instructions and data share one memory.",
+      "description_ar": "تصميم للحاسوب تتشارك فيه التعليمات والمعطيات ذاكرة واحدة."
+    },
+    {
+      "topic_id": "DIGITAL_ADDERS",
+      "name_en": "Binary adders",
+      "name_ar": "دارات الجمع الثنائي",
+      "category": "DIGITAL_LOGIC",
+      "description_en": "Logic circuits that add binary numbers, such as half and full adders.",
+      "description_ar": "دارات منطقية تجمع الأعداد الثنائية كالجامع النصفي والجامع الكامل."
+    },
+    {
+      "topic_id": "DIGITAL_BOOLEAN",
+      "name_en": "Boolean logic and truth tables",
+      "name_ar": "المنطق البولياني وجداول الحقيقة",
+      "category": "DIGITAL_LOGIC",
+      "description_en": "Algebra of two-valued variables, Boolean functions and their truth tables.",
+      "description_ar": "جبر المتغيرات ثنائية القيمة والتوابع البوليانية وجداول الحقيقة."
+    },
+    {
+      "topic_id": "DIGITAL_COMBINATIONAL",
+      "name_en": "Combinational circuits",
+      "name_ar": "الدارات التوافقية",
+      "category": "DIGITAL_LOGIC",
+      "description_en": "Digital circuits whose outputs depend only on present inputs.",
+      "description_ar": "دارات رقمية يتعلق خرجها بالمداخل الحالية فقط."
+    },
+    {
+      "topic_id": "DIGITAL_GATES",
+      "name_en": "Logic gates",
+      "name_ar": "البوابات المنطقية",
+      "category": "DIGITAL_LOGIC",
+      "description_en": "Basic circuits that compute AND, OR, NOT and related logical functions.",
+      "description_ar": "دارات أساسية تنفذ العمليات AND وOR وNOT وما يتصل بها."
+    },
+    {
+      "topic_id": "DS_BST",
+      "name_en": "Binary search trees",
+      "name_ar": "أشجار البحث الثنائية",
+      "category": "DATA_STRUCTURES",
+      "description_en": "Binary tree ordered so that search, insertion and deletion follow key comparisons.",
+      "description_ar": "شجرة ثنائية مرتبة تتيح البحث والإضافة والحذف بمقارنة المفاتيح."
+    },
+    {
+      "topic_id": "DS_DYNAMIC",
+      "name_en": "Dynamic data structures",
+      "name_ar": "بنى المعطيات الديناميكية",
+      "category": "DATA_STRUCTURES",
+      "description_en": "Structures that grow and shrink at run time, such as linked lists.",
+      "description_ar": "بنى يتغير حجمها أثناء التنفيذ كالقوائم المترابطة."
+    },
+    {
+      "topic_id": "DS_PRIORITY_QUEUE",
+      "name_en": "Priority queues",
+      "name_ar": "أرتال الأولوية",
+      "category": "DATA_STRUCTURES",
+      "description_en": "Collection that returns the element with the highest priority first.",
+      "description_ar": "بنية تعيد العنصر ذا الأولوية العليا أولاً."
+    },
+    {
+      "topic_id": "DS_QUEUE",
+      "name_en": "Queues",
+      "name_ar": "الأرتال",
+      "category": "DATA_STRUCTURES",
+      "description_en": "First-in, first-out collection.",
+      "description_ar": "بنية معطيات يخرج منها أولاً ما دخل أولاً."
+    },
+    {
+      "topic_id": "DS_STACK",
+      "name_en": "Stacks",
+      "name_ar": "المكدسات",
+      "category": "DATA_STRUCTURES",
+      "description_en": "Last-in, first-out collection.",
+      "description_ar": "بنية معطيات يخرج منها أولاً ما دخل أخيراً."
+    },
+    {
+      "topic_id": "DS_TREES",
+      "name_en": "Trees",
+      "name_ar": "الأشجار",
+      "category": "DATA_STRUCTURES",
+      "description_en": "Hierarchical structures of nodes with a root and branches.",
+      "description_ar": "بنى هرمية من عقد ذات جذر وفروع."
+    },
+    {
+      "topic_id": "EAP_APA",
+      "name_en": "APA citation",
+      "name_ar": "التوثيق وفق APA",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Citing sources and listing references in APA style.",
+      "description_ar": "توثيق المصادر وكتابة قائمة المراجع بأسلوب APA."
+    },
+    {
+      "topic_id": "EAP_ARGUMENT",
+      "name_en": "Argumentation",
+      "name_ar": "الحجاج وتبرير الرأي",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Supporting a position with reasons and evidence in English academic work.",
+      "description_ar": "دعم موقف بالأسباب والأدلة في العمل الأكاديمي بالإنجليزية."
+    },
+    {
+      "topic_id": "EAP_CONTEXT",
+      "name_en": "Vocabulary in context",
+      "name_ar": "فهم المفردات من السياق",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Working out the meaning of unknown words from the surrounding text.",
+      "description_ar": "استنتاج معنى الكلمات المجهولة من النص المحيط بها."
+    },
+    {
+      "topic_id": "EAP_CRITICAL",
+      "name_en": "Critical evaluation",
+      "name_ar": "التقييم النقدي",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Judging the quality, bias and support of a text or argument.",
+      "description_ar": "الحكم على جودة النص أو الحجة وتحيزها ودعمها بالأدلة."
+    },
+    {
+      "topic_id": "EAP_DISCUSS",
+      "name_en": "Academic discussion",
+      "name_ar": "المناقشة الأكاديمية",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Taking part in class and group discussions in academic English.",
+      "description_ar": "المشاركة في النقاشات الصفية والجماعية بالإنجليزية الأكاديمية."
+    },
+    {
+      "topic_id": "EAP_ESSAY",
+      "name_en": "Academic essay writing",
+      "name_ar": "كتابة المقال الأكاديمي",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Planning, drafting and revising structured English essays.",
+      "description_ar": "تخطيط مقالات منظمة بالإنجليزية وكتابتها ومراجعتها."
+    },
+    {
+      "topic_id": "EAP_FACTS",
+      "name_en": "Fact and opinion",
+      "name_ar": "التمييز بين الحقائق والآراء",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Telling verifiable statements from personal views in a text.",
+      "description_ar": "التمييز في النص بين ما يمكن التحقق منه وما هو رأي شخصي."
+    },
+    {
+      "topic_id": "EAP_INFER",
+      "name_en": "Reading inferences",
+      "name_ar": "الاستنتاج من النص",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Drawing conclusions that a text implies but does not state.",
+      "description_ar": "الوصول إلى معانٍ يوحي بها النص دون التصريح بها."
+    },
+    {
+      "topic_id": "EAP_INTERVIEW",
+      "name_en": "Reflective interviews",
+      "name_ar": "المقابلات التأملية",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Conducting an interview and writing or speaking reflectively about it.",
+      "description_ar": "إجراء مقابلة ثم الكتابة أو الحديث عنها بأسلوب تأملي."
+    },
+    {
+      "topic_id": "EAP_LIBRARY",
+      "name_en": "Library and database research",
+      "name_ar": "البحث المكتبي وقواعد البيانات",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Finding academic sources through library catalogs and databases.",
+      "description_ar": "إيجاد المصادر الأكاديمية عبر فهارس المكتبات وقواعد البيانات."
+    },
+    {
+      "topic_id": "EAP_LISTEN",
+      "name_en": "Academic listening",
+      "name_ar": "الاستماع الأكاديمي",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Understanding lectures and talks in English.",
+      "description_ar": "فهم المحاضرات والأحاديث باللغة الإنجليزية."
+    },
+    {
+      "topic_id": "EAP_NOTES",
+      "name_en": "Note-taking",
+      "name_ar": "تدوين الملاحظات",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Recording the main points of lectures or readings.",
+      "description_ar": "تسجيل النقاط الرئيسية في المحاضرات أو القراءات."
+    },
+    {
+      "topic_id": "EAP_PARAGRAPHS",
+      "name_en": "Extended paragraphs",
+      "name_ar": "كتابة الفقرات المطولة",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Writing developed English paragraphs with a topic sentence and support.",
+      "description_ar": "كتابة فقرات متطورة بالإنجليزية ذات جملة رئيسية وأفكار داعمة."
+    },
+    {
+      "topic_id": "EAP_PARAPHRASE",
+      "name_en": "Paraphrasing",
+      "name_ar": "إعادة الصياغة",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Restating an idea from a source in new words with the same meaning.",
+      "description_ar": "التعبير عن فكرة من مصدر بكلمات جديدة مع حفظ المعنى."
+    },
+    {
+      "topic_id": "EAP_PLAN",
+      "name_en": "Brainstorming and outlining",
+      "name_ar": "توليد الأفكار وبناء المخطط",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Generating ideas and arranging them before writing.",
+      "description_ar": "توليد الأفكار وترتيبها قبل الكتابة."
+    },
+    {
+      "topic_id": "EAP_PROMPTS",
+      "name_en": "Writing prompt analysis",
+      "name_ar": "تحليل المطلوب الكتابي",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Identifying what a writing task asks for.",
+      "description_ar": "تحديد المطلوب بدقة في مهمة الكتابة."
+    },
+    {
+      "topic_id": "EAP_QUOTE",
+      "name_en": "Quotation",
+      "name_ar": "الاقتباس",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Using the exact words of a source with proper attribution.",
+      "description_ar": "استخدام كلمات المصدر حرفياً مع نسبتها إليه."
+    },
+    {
+      "topic_id": "EAP_READING",
+      "name_en": "Academic reading",
+      "name_ar": "القراءة الأكاديمية",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Reading academic English texts for main ideas, detail and structure.",
+      "description_ar": "قراءة النصوص الأكاديمية بالإنجليزية لفهم أفكارها وتفاصيلها وبنيتها."
+    },
+    {
+      "topic_id": "EAP_SEMINAR",
+      "name_en": "Seminars and presentations",
+      "name_ar": "الندوات والعروض الشفهية",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Preparing and delivering academic talks and seminars in English.",
+      "description_ar": "إعداد العروض والندوات الأكاديمية وتقديمها بالإنجليزية."
+    },
+    {
+      "topic_id": "EAP_SKIM",
+      "name_en": "Skimming and scanning",
+      "name_ar": "التصفح والبحث عن معلومات محددة",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Fast reading for general meaning or for a specific detail.",
+      "description_ar": "القراءة السريعة لأخذ الفكرة العامة أو إيجاد معلومة محددة."
+    },
+    {
+      "topic_id": "EAP_SUMMARY",
+      "name_en": "Summarizing",
+      "name_ar": "التلخيص",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Condensing a text to its main points in new words.",
+      "description_ar": "اختصار النص إلى نقاطه الرئيسية بكلمات جديدة."
+    },
+    {
+      "topic_id": "EAP_SYNTHESIS",
+      "name_en": "Synthesis of sources",
+      "name_ar": "دمج معلومات المصادر",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "Combining ideas from several sources into one text.",
+      "description_ar": "جمع أفكار من عدة مصادر في نص واحد."
+    },
+    {
+      "topic_id": "EAP_TEXT_STRUCTURE",
+      "name_en": "Text structure and audience",
+      "name_ar": "بنية النص والجمهور",
+      "category": "ACADEMIC_ENGLISH",
+      "description_en": "How a text is organized for its purpose and readers.",
+      "description_ar": "كيفية تنظيم النص بما يناسب غرضه وقرّاءه."
+    },
+    {
+      "topic_id": "EM_AMPERE",
+      "name_en": "Ampère law",
+      "name_ar": "قانون أمبير",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Relation between a steady current and the magnetic field around a closed path.",
+      "description_ar": "علاقة التيار الثابت بالحقل المغناطيسي حول مسار مغلق."
+    },
+    {
+      "topic_id": "EM_BIOT_SAVART",
+      "name_en": "Biot–Savart law",
+      "name_ar": "قانون بيو–سافار",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Magnetic field produced by a small element of electric current.",
+      "description_ar": "الحقل المغناطيسي الناتج عن عنصر صغير من تيار كهربائي."
+    },
+    {
+      "topic_id": "EM_B_FIELD",
+      "name_en": "Magnetic field",
+      "name_ar": "الحقل المغناطيسي",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Field produced by moving charges and magnets, and the force it exerts.",
+      "description_ar": "الحقل الناتج عن الشحنات المتحركة والمغانط والقوة التي يؤثر بها."
+    },
+    {
+      "topic_id": "EM_CAPACITANCE",
+      "name_en": "Capacitance",
+      "name_ar": "السعة الكهربائية",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Ability of a capacitor to store charge, its energy, and combinations of capacitors.",
+      "description_ar": "قدرة المكثفة على تخزين الشحنة وطاقتها ووصل المكثفات."
+    },
+    {
+      "topic_id": "EM_CHARGE",
+      "name_en": "Electric charge",
+      "name_ar": "الشحنة الكهربائية",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Property of matter that causes electric forces, and its conservation.",
+      "description_ar": "خاصية للمادة تنشأ عنها القوى الكهربائية وانحفاظها."
+    },
+    {
+      "topic_id": "EM_COULOMB",
+      "name_en": "Coulomb's law",
+      "name_ar": "قانون كولوم",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Force between two point charges.",
+      "description_ar": "القوة المتبادلة بين شحنتين نقطيتين."
+    },
+    {
+      "topic_id": "EM_DIPOLE",
+      "name_en": "Electric and magnetic dipoles",
+      "name_ar": "ثنائيات القطب الكهربائية والمغناطيسية",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Pairs of opposite charges and current loops described by a dipole moment.",
+      "description_ar": "أزواج الشحنات المتعاكسة وحلقات التيار الموصوفة بعزم ثنائي القطب."
+    },
+    {
+      "topic_id": "EM_E_FIELD",
+      "name_en": "Electric field",
+      "name_ar": "الحقل الكهربائي",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Force per unit charge around electric charges.",
+      "description_ar": "القوة المؤثرة في واحدة الشحنة حول الشحنات الكهربائية."
+    },
+    {
+      "topic_id": "EM_GAUSS",
+      "name_en": "Gauss law",
+      "name_ar": "قانون غاوس",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Relation between electric flux through a closed surface and the enclosed charge.",
+      "description_ar": "علاقة التدفق الكهربائي عبر سطح مغلق بالشحنة داخله."
+    },
+    {
+      "topic_id": "EM_INDUCTION",
+      "name_en": "Faraday induction",
+      "name_ar": "التحريض وفق قانون فاراداي",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Electromotive force produced by a changing magnetic flux.",
+      "description_ar": "القوة المحركة الكهربائية الناتجة عن تغير التدفق المغناطيسي."
+    },
+    {
+      "topic_id": "EM_OSCILLATIONS",
+      "name_en": "Electromagnetic oscillations",
+      "name_ar": "الاهتزازات الكهرطيسية",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Periodic exchange of energy between electric and magnetic fields in a circuit.",
+      "description_ar": "التبادل الدوري للطاقة بين الحقلين الكهربائي والمغناطيسي في دارة."
+    },
+    {
+      "topic_id": "EM_POTENTIAL",
+      "name_en": "Electric potential",
+      "name_ar": "الكمون الكهربائي",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Electric potential energy per unit charge at a point.",
+      "description_ar": "الطاقة الكامنة الكهربائية لواحدة الشحنة عند نقطة."
+    },
+    {
+      "topic_id": "EM_POTENTIAL_ENERGY",
+      "name_en": "Electric potential energy",
+      "name_ar": "الطاقة الكامنة الكهربائية",
+      "category": "ELECTROMAGNETISM",
+      "description_en": "Energy stored in a system of charges because of their positions.",
+      "description_ar": "الطاقة المختزنة في جملة شحنات بسبب مواضعها."
+    },
+    {
+      "topic_id": "ENG_CONDITIONALS",
+      "name_en": "Conditional sentences",
+      "name_ar": "الجمل الشرطية في الإنجليزية",
+      "category": "ENGLISH_LANGUAGE",
+      "description_en": "English if-sentences of the zero, first, second and third types.",
+      "description_ar": "جمل if في الإنجليزية من النوع الصفري والأول والثاني والثالث."
+    },
+    {
+      "topic_id": "ENG_FUTURE_FORMS",
+      "name_en": "Future forms",
+      "name_ar": "صيغ المستقبل",
+      "category": "ENGLISH_LANGUAGE",
+      "description_en": "Expressing the future in English with going to, will, shall and the present continuous.",
+      "description_ar": "التعبير عن المستقبل في الإنجليزية باستخدام going to وwill وshall والحاضر المستمر."
+    },
+    {
+      "topic_id": "ENG_FUTURE_TIME_CLAUSES",
+      "name_en": "Future time clauses",
+      "name_ar": "الجمل الزمنية الدالة على المستقبل",
+      "category": "ENGLISH_LANGUAGE",
+      "description_en": "English clauses about the future introduced by when, until, as soon as, before and after.",
+      "description_ar": "جمل إنجليزية عن المستقبل تبدأ بـ when وuntil وas soon as وbefore وafter."
+    },
+    {
+      "topic_id": "ENG_PERFECT_PAST",
+      "name_en": "Present perfect and past simple",
+      "name_ar": "الحاضر التام والماضي البسيط",
+      "category": "ENGLISH_LANGUAGE",
+      "description_en": "Choosing between the English present perfect and past simple.",
+      "description_ar": "الاختيار بين زمني الحاضر التام والماضي البسيط في الإنجليزية."
+    },
+    {
+      "topic_id": "ENG_PRESENT_TENSES",
+      "name_en": "Present simple and present continuous",
+      "name_ar": "الحاضر البسيط والحاضر المستمر",
+      "category": "ENGLISH_LANGUAGE",
+      "description_en": "Using the English present simple and continuous, including non-action verbs.",
+      "description_ar": "استخدام الحاضر البسيط والمستمر في الإنجليزية مع الأفعال غير القابلة للاستمرار."
+    },
+    {
+      "topic_id": "ENG_PRONUNCIATION",
+      "name_en": "English sounds and phonetic symbols",
+      "name_ar": "أصوات الإنجليزية ورموزها الصوتية",
+      "category": "ENGLISH_LANGUAGE",
+      "description_en": "Sounds of English, word stress and the symbols used to write sounds.",
+      "description_ar": "أصوات الإنجليزية ونبر الكلمات والرموز المستخدمة لكتابتها."
+    },
+    {
+      "topic_id": "ENG_READING",
+      "name_en": "General English reading comprehension",
+      "name_ar": "الفهم القرائي في الإنجليزية العامة",
+      "category": "ENGLISH_LANGUAGE",
+      "description_en": "Understanding short general-interest texts in English.",
+      "description_ar": "فهم نصوص إنجليزية قصيرة ذات موضوعات عامة."
+    },
+    {
+      "topic_id": "ENG_VOCABULARY",
+      "name_en": "General English vocabulary",
+      "name_ar": "مفردات اللغة الإنجليزية العامة",
+      "category": "ENGLISH_LANGUAGE",
+      "description_en": "Everyday English words and expressions by theme.",
+      "description_ar": "كلمات وتعابير إنجليزية يومية مرتبة بحسب الموضوع."
+    },
+    {
+      "topic_id": "GEOM_3D",
+      "name_en": "Three-dimensional analytic geometry",
+      "name_ar": "الهندسة التحليلية الفراغية",
+      "category": "GEOMETRY",
+      "description_en": "Describing points, distances and figures in three-dimensional space with coordinates.",
+      "description_ar": "وصف النقاط والمسافات والأشكال في الفراغ ثلاثي الأبعاد بالإحداثيات."
+    },
+    {
+      "topic_id": "GEOM_COORDINATES",
+      "name_en": "Cartesian, cylindrical and spherical coordinates",
+      "name_ar": "الإحداثيات الديكارتية والأسطوانية والكروية",
+      "category": "GEOMETRY",
+      "description_en": "Three common coordinate systems for space and conversion among them.",
+      "description_ar": "ثلاث جمل إحداثيات شائعة في الفراغ والتحويل بينها."
+    },
+    {
+      "topic_id": "GEOM_LINES_PLANES",
+      "name_en": "Lines and planes",
+      "name_ar": "المستقيمات والمستويات",
+      "category": "GEOMETRY",
+      "description_en": "Equations and relative positions of lines and planes in space.",
+      "description_ar": "معادلات المستقيمات والمستويات في الفراغ وأوضاعها النسبية."
+    },
+    {
+      "topic_id": "GEOM_PARAM_PLANE",
+      "name_en": "Parametric plane curves",
+      "name_ar": "المنحنيات المستوية الوسيطية",
+      "category": "GEOMETRY",
+      "description_en": "Plane curves described by giving both coordinates in terms of a parameter.",
+      "description_ar": "منحنيات مستوية تعطى إحداثياتها بدلالة وسيط."
+    },
+    {
+      "topic_id": "GEOM_POLAR",
+      "name_en": "Polar coordinates",
+      "name_ar": "الإحداثيات القطبية",
+      "category": "GEOMETRY",
+      "description_en": "Locating points in the plane by distance and angle, and graphing polar curves.",
+      "description_ar": "تحديد نقاط المستوي بالمسافة والزاوية ورسم المنحنيات القطبية."
+    },
+    {
+      "topic_id": "GEOM_QUADRICS",
+      "name_en": "Quadric surfaces",
+      "name_ar": "سطوح الدرجة الثانية",
+      "category": "GEOMETRY",
+      "description_en": "Surfaces given by second-degree equations, such as ellipsoids and paraboloids.",
+      "description_ar": "سطوح تعطى بمعادلات من الدرجة الثانية كالمجسم الناقصي والمكافئي."
+    },
+    {
+      "topic_id": "GEOM_SPACE_CURVES",
+      "name_en": "Parametric space curves",
+      "name_ar": "المنحنيات الفراغية الوسيطية",
+      "category": "GEOMETRY",
+      "description_en": "Curves in space given by vector functions of a parameter, with tangents and length.",
+      "description_ar": "منحنيات في الفراغ تعطى بتوابع شعاعية لوسيط مع مماساتها وأطوالها."
+    },
+    {
+      "topic_id": "IT_COLLAB",
+      "name_en": "Online communication and collaboration",
+      "name_ar": "التواصل والتعاون عبر الإنترنت",
+      "category": "IT_SKILLS",
+      "description_en": "Using online tools to communicate and work with others.",
+      "description_ar": "استخدام أدوات الإنترنت للتواصل والعمل مع الآخرين."
+    },
+    {
+      "topic_id": "IT_DECISION",
+      "name_en": "Computer-aided decisions",
+      "name_ar": "دعم القرار بالحاسوب",
+      "category": "IT_SKILLS",
+      "description_en": "Using computer tools to analyze options and support decisions.",
+      "description_ar": "استخدام أدوات الحاسوب لتحليل البدائل ودعم القرار."
+    },
+    {
+      "topic_id": "IT_EVALUATE",
+      "name_en": "Information quality",
+      "name_ar": "جودة المعلومات",
+      "category": "IT_SKILLS",
+      "description_en": "Judging whether information is accurate, current and reliable.",
+      "description_ar": "الحكم على دقة المعلومات وحداثتها وموثوقيتها."
+    },
+    {
+      "topic_id": "IT_FILES",
+      "name_en": "Files and directories",
+      "name_ar": "الملفات والمجلدات",
+      "category": "IT_SKILLS",
+      "description_en": "Organizing files and folders on a computer.",
+      "description_ar": "تنظيم الملفات والمجلدات على الحاسوب."
+    },
+    {
+      "topic_id": "IT_HARDWARE",
+      "name_en": "PC components and specifications",
+      "name_ar": "مكونات الحاسوب ومواصفاته",
+      "category": "IT_SKILLS",
+      "description_en": "Physical parts of a personal computer and how to read their specifications.",
+      "description_ar": "القطع المادية للحاسوب الشخصي وقراءة مواصفاتها."
+    },
+    {
+      "topic_id": "IT_HCI",
+      "name_en": "Human-computer interaction",
+      "name_ar": "التفاعل بين الإنسان والحاسوب",
+      "category": "IT_SKILLS",
+      "description_en": "How people use computers and what makes systems usable.",
+      "description_ar": "كيفية استخدام الناس للحواسيب وما يجعل الأنظمة سهلة الاستعمال."
+    },
+    {
+      "topic_id": "IT_HEALTH",
+      "name_en": "Safe computer use",
+      "name_ar": "الاستخدام الصحي والآمن للحاسوب",
+      "category": "IT_SKILLS",
+      "description_en": "Posture, eye care and habits that prevent harm from computer use.",
+      "description_ar": "وضعية الجلوس والعناية بالعين وعادات تمنع أضرار استخدام الحاسوب."
+    },
+    {
+      "topic_id": "IT_INSTALL",
+      "name_en": "Application installation and removal",
+      "name_ar": "تثبيت التطبيقات وإزالتها",
+      "category": "IT_SKILLS",
+      "description_en": "Installing, updating and removing programs.",
+      "description_ar": "تثبيت البرامج وتحديثها وإزالتها."
+    },
+    {
+      "topic_id": "IT_IP",
+      "name_en": "Intellectual property and attribution",
+      "name_ar": "الملكية الفكرية ونسب المصادر",
+      "category": "IT_SKILLS",
+      "description_en": "Copyright, plagiarism and crediting the work of others in digital use.",
+      "description_ar": "حقوق النشر والانتحال ونسب أعمال الآخرين في الاستخدام الرقمي."
+    },
+    {
+      "topic_id": "IT_LITERACY",
+      "name_en": "Information literacy",
+      "name_ar": "الكفاءة المعلوماتية",
+      "category": "IT_SKILLS",
+      "description_en": "Knowing when information is needed and how to find, evaluate and use it.",
+      "description_ar": "معرفة وقت الحاجة إلى المعلومة وكيفية إيجادها وتقييمها واستخدامها."
+    },
+    {
+      "topic_id": "IT_MAINTENANCE",
+      "name_en": "PC troubleshooting and maintenance",
+      "name_ar": "استكشاف الأعطال والصيانة",
+      "category": "IT_SKILLS",
+      "description_en": "Finding and fixing common computer problems and keeping a PC in good condition.",
+      "description_ar": "كشف مشكلات الحاسوب الشائعة وإصلاحها والمحافظة عليه."
+    },
+    {
+      "topic_id": "IT_MEDIA",
+      "name_en": "Digital media formats",
+      "name_ar": "صيغ الوسائط الرقمية",
+      "category": "IT_SKILLS",
+      "description_en": "File formats for images, audio and video.",
+      "description_ar": "صيغ ملفات الصور والصوت والفيديو."
+    },
+    {
+      "topic_id": "IT_SEARCH",
+      "name_en": "Online research",
+      "name_ar": "البحث الإلكتروني",
+      "category": "IT_SKILLS",
+      "description_en": "Finding information on the web with search engines.",
+      "description_ar": "إيجاد المعلومات على الشبكة بواسطة محركات البحث."
+    },
+    {
+      "topic_id": "IT_SECURITY",
+      "name_en": "Basic computer security",
+      "name_ar": "مبادئ أمن الحاسوب",
+      "category": "IT_SKILLS",
+      "description_en": "Protecting accounts, devices and data from common threats.",
+      "description_ar": "حماية الحسابات والأجهزة والمعطيات من التهديدات الشائعة."
+    },
+    {
+      "topic_id": "IT_SHEET",
+      "name_en": "Spreadsheets and charts",
+      "name_ar": "الجداول الإلكترونية والرسوم",
+      "category": "IT_SKILLS",
+      "description_en": "Organizing data, using formulas and drawing charts in a spreadsheet.",
+      "description_ar": "تنظيم المعطيات واستخدام الصيغ ورسم المخططات في جدول إلكتروني."
+    },
+    {
+      "topic_id": "IT_SLIDES",
+      "name_en": "Multimedia presentations",
+      "name_ar": "العروض التقديمية",
+      "category": "IT_SKILLS",
+      "description_en": "Making slide presentations with text, images and media.",
+      "description_ar": "إعداد شرائح عرض تحوي نصوصاً وصوراً ووسائط."
+    },
+    {
+      "topic_id": "IT_SOFTWARE",
+      "name_en": "Software fundamentals",
+      "name_ar": "أساسيات البرمجيات",
+      "category": "IT_SKILLS",
+      "description_en": "Types of software and the difference between system and application programs.",
+      "description_ar": "أنواع البرمجيات والفرق بين برامج النظام والبرامج التطبيقية."
+    },
+    {
+      "topic_id": "IT_WINDOWS",
+      "name_en": "Windows desktop",
+      "name_ar": "بيئة ويندوز",
+      "category": "IT_SKILLS",
+      "description_en": "Using the Windows desktop, settings and basic tools.",
+      "description_ar": "استخدام سطح مكتب ويندوز وإعداداته وأدواته الأساسية."
+    },
+    {
+      "topic_id": "IT_WORD",
+      "name_en": "Word processing",
+      "name_ar": "معالجة النصوص",
+      "category": "IT_SKILLS",
+      "description_en": "Creating and formatting text documents.",
+      "description_ar": "إنشاء المستندات النصية وتنسيقها."
+    },
+    {
+      "topic_id": "LA_BASIS",
+      "name_en": "Coordinates and bases",
+      "name_ar": "الإحداثيات والأسس",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Independent spanning sets of a vector space and the coordinates of vectors relative to them.",
+      "description_ar": "مجموعات مستقلة خطياً تولد الفضاء، وإحداثيات المتجهات بالنسبة إليها."
+    },
+    {
+      "topic_id": "LA_CHANGE_BASIS",
+      "name_en": "Change of basis",
+      "name_ar": "تغيير الأساس",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Converting coordinates from one basis to another with a transition matrix.",
+      "description_ar": "تحويل الإحداثيات من أساس إلى آخر بمصفوفة انتقال."
+    },
+    {
+      "topic_id": "LA_CHARACTERISTIC_EQUATION",
+      "name_en": "Characteristic equation and Cayley–Hamilton theorem",
+      "name_ar": "المعادلة المميزة ومبرهنة كايلي هاملتون",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Polynomial equation whose roots are the eigenvalues, and the theorem that a matrix satisfies its own equation.",
+      "description_ar": "معادلة كثير الحدود التي جذورها القيم الذاتية، ومبرهنة أن المصفوفة تحقق معادلتها."
+    },
+    {
+      "topic_id": "LA_COFACTOR",
+      "name_en": "Cofactor expansion",
+      "name_ar": "النشر بالمتممات الجبرية",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Computing determinants from minors and cofactors along a row or column.",
+      "description_ar": "حساب المحدد بالصغائر والمتممات الجبرية وفق سطر أو عمود."
+    },
+    {
+      "topic_id": "LA_COMPOSITION",
+      "name_en": "Composition and inversion of maps",
+      "name_ar": "تركيب التحويلات وعكسها",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Applying linear maps in sequence and finding inverse maps.",
+      "description_ar": "تطبيق تحويلات خطية على التتابع وإيجاد التحويل العكسي."
+    },
+    {
+      "topic_id": "LA_CRAMER",
+      "name_en": "Cramer rule",
+      "name_ar": "قاعدة كرامر",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Solving a square linear system with ratios of determinants.",
+      "description_ar": "حل جملة خطية مربعة بنسب محددات."
+    },
+    {
+      "topic_id": "LA_DETERMINANTS",
+      "name_en": "Determinants",
+      "name_ar": "المحددات",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Number attached to a square matrix, its properties and how to compute it.",
+      "description_ar": "عدد يرافق المصفوفة المربعة وخواصه وطرائق حسابه."
+    },
+    {
+      "topic_id": "LA_DIAGONALIZATION",
+      "name_en": "Diagonalization",
+      "name_ar": "التقطير",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Writing a matrix as similar to a diagonal matrix by using its eigenvectors.",
+      "description_ar": "كتابة المصفوفة بشكل مشابه لمصفوفة قطرية باستخدام متجهاتها الذاتية."
+    },
+    {
+      "topic_id": "LA_DIMENSION",
+      "name_en": "Dimension",
+      "name_ar": "البعد",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Number of vectors in any basis of a vector space.",
+      "description_ar": "عدد متجهات أي أساس للفضاء المتجهي."
+    },
+    {
+      "topic_id": "LA_EIGENVALUES",
+      "name_en": "Eigenvalues",
+      "name_ar": "القيم الذاتية",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Scalars by which a matrix stretches some nonzero vectors.",
+      "description_ar": "أعداد تضرب بها المصفوفة بعض المتجهات غير الصفرية."
+    },
+    {
+      "topic_id": "LA_EIGENVECTORS",
+      "name_en": "Eigenvectors",
+      "name_ar": "المتجهات الذاتية",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Nonzero vectors whose direction is kept by a matrix, and the eigenspaces they form.",
+      "description_ar": "متجهات غير صفرية تحفظ المصفوفة اتجاهها، والفضاءات الذاتية التي تشكلها."
+    },
+    {
+      "topic_id": "LA_ELEMENTARY",
+      "name_en": "Elementary matrices",
+      "name_ar": "المصفوفات الأولية",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Matrices obtained from the identity by one row operation.",
+      "description_ar": "مصفوفات تنتج عن المصفوفة الواحدية بتحويل سطري واحد."
+    },
+    {
+      "topic_id": "LA_EUCLIDEAN",
+      "name_en": "Euclidean space",
+      "name_ar": "الفضاء الإقليدي",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "The space R^n with its usual length, distance and angle.",
+      "description_ar": "الفضاء R^n مع الطول والمسافة والزاوية المعتادة."
+    },
+    {
+      "topic_id": "LA_GAUSS",
+      "name_en": "Gaussian elimination",
+      "name_ar": "الحذف الغاوسي",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Reducing a matrix to echelon form by row operations to solve systems or find rank.",
+      "description_ar": "ردّ المصفوفة إلى الشكل المدرج بتحويلات سطرية لحل الجمل أو إيجاد الرتبة."
+    },
+    {
+      "topic_id": "LA_GRAM_SCHMIDT",
+      "name_en": "Gram–Schmidt orthogonalization",
+      "name_ar": "خوارزمية غرام شميدت",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Turning an independent set into an orthogonal or orthonormal one.",
+      "description_ar": "تحويل مجموعة مستقلة خطياً إلى مجموعة متعامدة أو متعامدة منظمة."
+    },
+    {
+      "topic_id": "LA_INDEPENDENCE",
+      "name_en": "Linear independence",
+      "name_ar": "الاستقلال الخطي",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "When no vector in a set is a linear combination of the others.",
+      "description_ar": "حالة لا يكون فيها أي متجه تركيباً خطياً للمتجهات الأخرى."
+    },
+    {
+      "topic_id": "LA_INNER_PRODUCT",
+      "name_en": "Inner products",
+      "name_ar": "الجداء الداخلي",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "General product on a vector space that defines length and angle.",
+      "description_ar": "جداء عام على فضاء متجهي يعرّف الطول والزاوية."
+    },
+    {
+      "topic_id": "LA_INVERSE",
+      "name_en": "Matrix inverses",
+      "name_ar": "معكوس المصفوفة",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Matrix that gives the identity when multiplied by the original, and how to find it.",
+      "description_ar": "المصفوفة التي ينتج عن ضربها بالأصلية المصفوفة الواحدية وطرائق إيجادها."
+    },
+    {
+      "topic_id": "LA_KERNEL_IMAGE",
+      "name_en": "Kernel and image of a linear map",
+      "name_ar": "نواة التحويل الخطي وصورته",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Vectors that a linear map sends to zero, and the set of all its outputs.",
+      "description_ar": "المتجهات التي ينقلها التحويل الخطي إلى الصفر، ومجموعة كل صوره."
+    },
+    {
+      "topic_id": "LA_MAPS",
+      "name_en": "Linear transformations",
+      "name_ar": "التحويلات الخطية",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Functions between vector spaces that preserve addition and scalar multiplication.",
+      "description_ar": "تطبيقات بين فضاءات متجهية تحافظ على الجمع والضرب بعدد."
+    },
+    {
+      "topic_id": "LA_MAP_MATRIX",
+      "name_en": "Matrix representation of a linear map",
+      "name_ar": "التمثيل المصفوفي للتطبيق الخطي",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Finding the matrix of a linear map with respect to chosen bases.",
+      "description_ar": "إيجاد مصفوفة تطبيق خطي بالنسبة لقواعد مختارة."
+    },
+    {
+      "topic_id": "LA_MATRICES",
+      "name_en": "Matrices",
+      "name_ar": "المصفوفات الجبرية",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Rectangular arrays of numbers with addition, scalar multiplication and matrix product.",
+      "description_ar": "جداول مستطيلة من الأعداد مع الجمع والضرب بعدد وجداء المصفوفات."
+    },
+    {
+      "topic_id": "LA_MATRIX_ENCRYPTION",
+      "name_en": "Matrix-based message encryption",
+      "name_ar": "تشفير الرسائل بالمصفوفات",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Encoding text as number vectors and scrambling them with an invertible matrix.",
+      "description_ar": "ترميز النص بمتجهات عددية وتشويشها بمصفوفة قابلة للقلب."
+    },
+    {
+      "topic_id": "LA_MATRIX_POWERS",
+      "name_en": "Powers of a matrix",
+      "name_ar": "قوى المصفوفة",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Repeated multiplication of a square matrix, including negative powers.",
+      "description_ar": "الضرب المتكرر لمصفوفة مربعة بما فيه القوى السالبة."
+    },
+    {
+      "topic_id": "LA_ORTHOGONAL",
+      "name_en": "Orthogonality",
+      "name_ar": "التعامد",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Perpendicular vectors and sets, projections and orthonormal bases.",
+      "description_ar": "المتجهات والمجموعات المتعامدة والإسقاطات والأسس المتعامدة المنظمة."
+    },
+    {
+      "topic_id": "LA_ORTHO_DIAG",
+      "name_en": "Orthogonal diagonalization",
+      "name_ar": "التقطير المتعامد",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Diagonalizing a symmetric matrix with an orthogonal matrix.",
+      "description_ar": "تقطير مصفوفة متناظرة بواسطة مصفوفة متعامدة."
+    },
+    {
+      "topic_id": "LA_ORTHO_MATRIX",
+      "name_en": "Orthogonal matrices",
+      "name_ar": "المصفوفات المتعامدة",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Square matrices whose inverse equals their transpose.",
+      "description_ar": "مصفوفات مربعة مقلوبها يساوي منقولها."
+    },
+    {
+      "topic_id": "LA_RANK",
+      "name_en": "Rank and nullity",
+      "name_ar": "الرتبة وبعد النواة",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Number of independent rows or columns of a matrix, and the dimension of its null space.",
+      "description_ar": "عدد الأسطر أو الأعمدة المستقلة في المصفوفة وبعد فضائها الصفري."
+    },
+    {
+      "topic_id": "LA_SIMILARITY",
+      "name_en": "Similar matrices",
+      "name_ar": "المصفوفات المتشابهة",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Matrices that represent the same linear map in different bases.",
+      "description_ar": "مصفوفات تمثل التحويل الخطي نفسه في أسس مختلفة."
+    },
+    {
+      "topic_id": "LA_SPACES",
+      "name_en": "Column, row and null spaces",
+      "name_ar": "فضاءات الأعمدة والأسطر والنواة",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "The spaces generated by the rows and columns of a matrix, and its solution space for Ax = 0.",
+      "description_ar": "الفضاءات المولدة بأسطر المصفوفة وأعمدتها وفضاء حلول الجملة المتجانسة."
+    },
+    {
+      "topic_id": "LA_SPAN",
+      "name_en": "Spanning sets",
+      "name_ar": "المجموعات المولدة",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "All linear combinations of a set of vectors, and sets that generate a space.",
+      "description_ar": "كل التراكيب الخطية لمجموعة متجهات، والمجموعات التي تولد فضاء."
+    },
+    {
+      "topic_id": "LA_SPECIAL_MATRICES",
+      "name_en": "Special types of matrices",
+      "name_ar": "أنواع المصفوفات الخاصة",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Symmetric, skew-symmetric, triangular, diagonal, identity and Hermitian matrices.",
+      "description_ar": "المصفوفات المتناظرة والمتخالفة والمثلثية والقطرية والواحدية والهرميتية."
+    },
+    {
+      "topic_id": "LA_SUBSPACE",
+      "name_en": "Subspaces",
+      "name_ar": "الفضاءات الجزئية",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Subsets of a vector space that are vector spaces themselves.",
+      "description_ar": "مجموعات جزئية من فضاء متجهي تشكل بدورها فضاءات متجهية."
+    },
+    {
+      "topic_id": "LA_SYSTEMS",
+      "name_en": "Linear systems",
+      "name_ar": "نظم المعادلات الخطية",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Sets of linear equations, their matrix form, consistency and solutions.",
+      "description_ar": "مجموعات معادلات خطية وشكلها المصفوفي وقابليتها للحل وحلولها."
+    },
+    {
+      "topic_id": "LA_VECTOR_SPACES",
+      "name_en": "Vector spaces",
+      "name_ar": "الفضاءات الشعاعية",
+      "category": "LINEAR_ALGEBRA",
+      "description_en": "Sets with addition and scalar multiplication that satisfy the vector space axioms.",
+      "description_ar": "مجموعات مزودة بالجمع والضرب بعدد تحقق مسلمات الفضاء المتجهي."
+    },
+    {
+      "topic_id": "MATH_CARTESIAN_PRODUCT",
+      "name_en": "Cartesian product of sets",
+      "name_ar": "الجداء الديكارتي للمجموعات",
+      "category": "DISCRETE_MATH",
+      "description_en": "Set of all ordered pairs formed from two sets.",
+      "description_ar": "مجموعة كل الأزواج المرتبة المشكلة من مجموعتين."
+    },
+    {
+      "topic_id": "MATH_CONDITIONALS",
+      "name_en": "Conditional and biconditional propositions",
+      "name_ar": "القضايا الشرطية أحادية وثنائية الجانب",
+      "category": "DISCRETE_MATH",
+      "description_en": "Logical implication and equivalence between propositions, with converse and contrapositive.",
+      "description_ar": "الاقتضاء والتكافؤ بين القضايا مع العكس والمكافئ العكسي."
+    },
+    {
+      "topic_id": "MATH_CROSS_PRODUCT",
+      "name_en": "Cross product",
+      "name_ar": "الجداء الشعاعي",
+      "category": "GEOMETRY",
+      "description_en": "Product of two space vectors that gives a vector perpendicular to both.",
+      "description_ar": "جداء متجهين في الفراغ يعطي متجهاً عمودياً عليهما."
+    },
+    {
+      "topic_id": "MATH_DOT_PRODUCT",
+      "name_en": "Dot product",
+      "name_ar": "الجداء السلمي",
+      "category": "GEOMETRY",
+      "description_en": "Product of two vectors in the plane or space that gives a number.",
+      "description_ar": "جداء متجهين في المستوي أو الفراغ يعطي عدداً."
+    },
+    {
+      "topic_id": "MATH_EQUIVALENCE_RELATIONS",
+      "name_en": "Equivalence relations, classes and partitions",
+      "name_ar": "علاقات التكافؤ وصفوف التكافؤ والتجزئة",
+      "category": "DISCRETE_MATH",
+      "description_en": "Reflexive, symmetric and transitive relations and the partitions they create.",
+      "description_ar": "العلاقات الانعكاسية التناظرية المتعدية والتجزئات التي تنتج عنها."
+    },
+    {
+      "topic_id": "MATH_INDUCTION",
+      "name_en": "Mathematical induction",
+      "name_ar": "الاستقراء الرياضي",
+      "category": "DISCRETE_MATH",
+      "description_en": "Proof for all natural numbers from a base case and an inductive step.",
+      "description_ar": "برهان على كل الأعداد الطبيعية من حالة ابتدائية وخطوة استقرائية."
+    },
+    {
+      "topic_id": "MATH_INFERENCE_RULES",
+      "name_en": "Arguments and rules of inference",
+      "name_ar": "المناقشات وقواعد الاستدلال",
+      "category": "DISCRETE_MATH",
+      "description_en": "Valid patterns of reasoning, such as modus ponens and modus tollens.",
+      "description_ar": "أنماط صحيحة للاستدلال مثل القياس الاستثنائي ونفي التالي."
+    },
+    {
+      "topic_id": "MATH_LOGICAL_EQUIVALENCE",
+      "name_en": "Logical equivalence, tautology and contradiction",
+      "name_ar": "التكافؤ المنطقي والقضايا الصحيحة دوماً والتناقض",
+      "category": "DISCRETE_MATH",
+      "description_en": "Propositions with the same truth value in all cases, and those always true or always false.",
+      "description_ar": "القضايا المتساوية في قيمة الحقيقة دائماً، والصحيحة دوماً والخاطئة دوماً."
+    },
+    {
+      "topic_id": "MATH_NUMBER_SETS",
+      "name_en": "Number sets, intervals and neighborhoods",
+      "name_ar": "المجموعات العددية والمجالات والجوار",
+      "category": "DISCRETE_MATH",
+      "description_en": "Natural, integer, rational and real numbers, with intervals and neighborhoods.",
+      "description_ar": "الأعداد الطبيعية والصحيحة والعادية والحقيقية مع المجالات والجوار."
+    },
+    {
+      "topic_id": "MATH_ORDER_RELATIONS",
+      "name_en": "Partial and total orders",
+      "name_ar": "علاقات الترتيب الجزئي والكلي",
+      "category": "DISCRETE_MATH",
+      "description_en": "Reflexive, antisymmetric and transitive relations, and orders where all elements compare.",
+      "description_ar": "العلاقات الانعكاسية التخالفية المتعدية، والترتيب الذي تقارن فيه كل العناصر."
+    },
+    {
+      "topic_id": "MATH_PREDICATES",
+      "name_en": "Predicates (propositional functions)",
+      "name_ar": "القضايا المفتوحة (التابعية)",
+      "category": "DISCRETE_MATH",
+      "description_en": "Statements with variables that become propositions once values are given.",
+      "description_ar": "عبارات تحوي متغيرات وتصبح قضايا عند تعيين قيمها."
+    },
+    {
+      "topic_id": "MATH_PROOF_METHODS",
+      "name_en": "Mathematical proof methods",
+      "name_ar": "طرائق البرهان الرياضي",
+      "category": "DISCRETE_MATH",
+      "description_en": "Direct proof, contrapositive, contradiction, counterexample and other proof strategies.",
+      "description_ar": "البرهان المباشر وبالمكافئ العكسي وبنقض الفرض وبالمثال المعاكس وغيرها."
+    },
+    {
+      "topic_id": "MATH_PROPOSITIONAL_LOGIC",
+      "name_en": "Propositional logic and logical connectives",
+      "name_ar": "منطق القضايا والروابط المنطقية",
+      "category": "DISCRETE_MATH",
+      "description_en": "Statements that are true or false and the connectives that combine them.",
+      "description_ar": "العبارات الصحيحة أو الخاطئة والروابط التي تجمعها."
+    },
+    {
+      "topic_id": "MATH_QUANTIFIERS",
+      "name_en": "Universal and existential quantifiers",
+      "name_ar": "المكممات: الشمول والوجود",
+      "category": "DISCRETE_MATH",
+      "description_en": "The symbols \"for all\" and \"there exists\" and their negation.",
+      "description_ar": "رمزا \"مهما يكن\" و\"يوجد\" ونفيهما."
+    },
+    {
+      "topic_id": "MATH_RELATIONS",
+      "name_en": "Binary relations and their properties",
+      "name_ar": "العلاقات الثنائية وخواصها",
+      "category": "DISCRETE_MATH",
+      "description_en": "Links between elements of sets and properties such as reflexivity and symmetry.",
+      "description_ar": "الصلات بين عناصر المجموعات وخواص مثل الانعكاس والتناظر."
+    },
+    {
+      "topic_id": "MATH_SETS",
+      "name_en": "Sets, subsets and power sets",
+      "name_ar": "المجموعات والمجموعات الجزئية ومجموعة القوى",
+      "category": "DISCRETE_MATH",
+      "description_en": "Sets, membership, subsets and the set of all subsets.",
+      "description_ar": "المجموعات والانتماء والمجموعات الجزئية ومجموعة كل المجموعات الجزئية."
+    },
+    {
+      "topic_id": "MATH_SET_OPERATIONS",
+      "name_en": "Set operations and set algebra",
+      "name_ar": "العمليات على المجموعات وجبر المجموعات",
+      "category": "DISCRETE_MATH",
+      "description_en": "Union, intersection, difference and complement of sets, and their laws.",
+      "description_ar": "اجتماع المجموعات وتقاطعها وفرقها ومتممها وقوانين هذه العمليات."
+    },
+    {
+      "topic_id": "MATH_TRIPLE_PRODUCT",
+      "name_en": "Scalar triple product",
+      "name_ar": "الجداء المختلط",
+      "category": "GEOMETRY",
+      "description_en": "Product of three space vectors that gives the signed volume of a parallelepiped.",
+      "description_ar": "جداء ثلاثة متجهات في الفراغ يعطي حجم متوازي السطوح مع الإشارة."
+    },
+    {
+      "topic_id": "MATH_VECTORS",
+      "name_en": "Vectors",
+      "name_ar": "المتجهات",
+      "category": "GEOMETRY",
+      "description_en": "Quantities with magnitude and direction, their components and basic operations.",
+      "description_ar": "مقادير لها طول واتجاه، ومركباتها وعملياتها الأساسية."
+    },
+    {
+      "topic_id": "MECH_CIRCULAR_MOTION",
+      "name_en": "Uniform circular motion",
+      "name_ar": "الحركة الدائرية المنتظمة",
+      "category": "MECHANICS",
+      "description_en": "Motion on a circle at constant speed, with centripetal acceleration and force.",
+      "description_ar": "الحركة على دائرة بسرعة ثابتة القيمة مع التسارع والقوة الجاذبين نحو المركز."
+    },
+    {
+      "topic_id": "MECH_COLLISIONS",
+      "name_en": "Collisions",
+      "name_ar": "التصادمات",
+      "category": "MECHANICS",
+      "description_en": "Short interactions between bodies in which momentum is conserved, elastic or inelastic.",
+      "description_ar": "تأثيرات قصيرة بين الأجسام تنحفظ فيها كمية الحركة، مرنة أو غير مرنة."
+    },
+    {
+      "topic_id": "MECH_CONSERVATIVE_FORCES",
+      "name_en": "Conservative and non-conservative forces",
+      "name_ar": "القوى المحافظة وغير المحافظة",
+      "category": "MECHANICS",
+      "description_en": "Forces whose work does not depend on the path, and those for which it does.",
+      "description_ar": "القوى التي لا يتعلق عملها بالمسار والقوى التي يتعلق عملها به."
+    },
+    {
+      "topic_id": "MECH_DYNAMICS",
+      "name_en": "Particle dynamics",
+      "name_ar": "ديناميكا الجسيم",
+      "category": "MECHANICS",
+      "description_en": "How forces determine the motion of a particle, by Newton's laws.",
+      "description_ar": "كيف تحدد القوى حركة الجسيم وفق قوانين نيوتن."
+    },
+    {
+      "topic_id": "MECH_ELASTICITY",
+      "name_en": "Elastic force and Hooke's law",
+      "name_ar": "قوة المرونة وقانون هوك",
+      "category": "MECHANICS",
+      "description_en": "Restoring force of a deformed spring, proportional to its extension.",
+      "description_ar": "قوة إرجاع نابض مشوه تتناسب مع استطالته."
+    },
+    {
+      "topic_id": "MECH_ENERGY_CONSERVATION",
+      "name_en": "Conservation of energy",
+      "name_ar": "انحفاظ الطاقة",
+      "category": "MECHANICS",
+      "description_en": "Total energy of an isolated system stays constant while changing form.",
+      "description_ar": "بقاء الطاقة الكلية لجملة معزولة ثابتة مع تغير أشكالها."
+    },
+    {
+      "topic_id": "MECH_FRICTION",
+      "name_en": "Friction",
+      "name_ar": "الاحتكاك",
+      "category": "MECHANICS",
+      "description_en": "Force that opposes relative motion between surfaces in contact.",
+      "description_ar": "قوة تعاكس الحركة النسبية بين سطحين متلامسين."
+    },
+    {
+      "topic_id": "MECH_GRAVITATION",
+      "name_en": "Gravitation and weight",
+      "name_ar": "الجاذبية والوزن",
+      "category": "MECHANICS",
+      "description_en": "Attraction between masses and the resulting weight of a body.",
+      "description_ar": "التجاذب بين الكتل وثقل الجسم الناتج عنه."
+    },
+    {
+      "topic_id": "MECH_KINEMATICS",
+      "name_en": "Kinematics",
+      "name_ar": "وصف الحركة",
+      "category": "MECHANICS",
+      "description_en": "Describing motion by position, velocity and acceleration without its causes.",
+      "description_ar": "وصف الحركة بالموضع والسرعة والتسارع دون أسبابها."
+    },
+    {
+      "topic_id": "MECH_MOMENTUM",
+      "name_en": "Linear momentum and impulse",
+      "name_ar": "كمية الحركة والدفع",
+      "category": "MECHANICS",
+      "description_en": "Product of mass and velocity, and its change under a force acting over time.",
+      "description_ar": "جداء الكتلة بالسرعة وتغيره بتأثير قوة خلال زمن."
+    },
+    {
+      "topic_id": "MECH_OSCILLATIONS",
+      "name_en": "Oscillatory motion",
+      "name_ar": "الحركة الاهتزازية",
+      "category": "MECHANICS",
+      "description_en": "Repeated motion about an equilibrium position, such as simple harmonic motion.",
+      "description_ar": "حركة متكررة حول وضع توازن كالحركة التوافقية البسيطة."
+    },
+    {
+      "topic_id": "MECH_PARTICLE_SYSTEMS",
+      "name_en": "Particle systems",
+      "name_ar": "جمل الجسيمات",
+      "category": "MECHANICS",
+      "description_en": "Motion of several particles together, including the center of mass.",
+      "description_ar": "حركة عدة جسيمات معاً بما فيها مركز الكتلة."
+    },
+    {
+      "topic_id": "MECH_POWER",
+      "name_en": "Power",
+      "name_ar": "الاستطاعة",
+      "category": "MECHANICS",
+      "description_en": "Rate at which mechanical work is done.",
+      "description_ar": "معدل إنجاز العمل الميكانيكي."
+    },
+    {
+      "topic_id": "MECH_PRESSURE",
+      "name_en": "Pressure",
+      "name_ar": "الضغط",
+      "category": "MECHANICS",
+      "description_en": "Force applied perpendicular to a surface per unit area.",
+      "description_ar": "القوة العمودية على سطح لكل واحدة مساحة."
+    },
+    {
+      "topic_id": "MECH_ROTATION",
+      "name_en": "Rotational dynamics",
+      "name_ar": "الحركة الدورانية",
+      "category": "MECHANICS",
+      "description_en": "Rotational motion, torque and angular momentum.",
+      "description_ar": "الحركة الدورانية وعزم القوة والعزم الحركي."
+    },
+    {
+      "topic_id": "MECH_STATIC_EQUILIBRIUM",
+      "name_en": "Static equilibrium of a rigid body",
+      "name_ar": "التوازن السكوني للجسم الصلب",
+      "category": "MECHANICS",
+      "description_en": "Conditions of zero net force and zero net torque on a body at rest.",
+      "description_ar": "شرطا انعدام محصلة القوى ومحصلة العزوم على جسم ساكن."
+    },
+    {
+      "topic_id": "MECH_WORK_ENERGY",
+      "name_en": "Work and energy",
+      "name_ar": "العمل والطاقة",
+      "category": "MECHANICS",
+      "description_en": "Work done by forces, kinetic and potential energy, and the link between them.",
+      "description_ar": "عمل القوى والطاقة الحركية والكامنة والعلاقة بينها."
+    },
+    {
+      "topic_id": "MULTI_CHAIN",
+      "name_en": "Multivariable chain rule",
+      "name_ar": "قاعدة السلسلة لعدة متغيرات",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Differentiating composite functions of several variables.",
+      "description_ar": "اشتقاق التوابع المركبة لعدة متغيرات."
+    },
+    {
+      "topic_id": "MULTI_CHANGE",
+      "name_en": "Change of integration variables",
+      "name_ar": "تبديل المتغيرات في التكامل المتعدد",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Transforming a multiple integral to new variables with the Jacobian.",
+      "description_ar": "تحويل تكامل متعدد إلى متغيرات جديدة باستخدام اليعقوبي."
+    },
+    {
+      "topic_id": "MULTI_CONTINUITY",
+      "name_en": "Multivariable continuity",
+      "name_ar": "استمرار الدوال متعددة المتغيرات",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Continuity of functions of two or more variables.",
+      "description_ar": "استمرار التوابع لمتغيرين أو أكثر."
+    },
+    {
+      "topic_id": "MULTI_DIRECTIONAL",
+      "name_en": "Directional derivatives",
+      "name_ar": "المشتقات الاتجاهية",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Rate of change of a function in a chosen direction.",
+      "description_ar": "معدل تغير التابع باتجاه مختار."
+    },
+    {
+      "topic_id": "MULTI_DOUBLE",
+      "name_en": "Double integrals",
+      "name_ar": "التكاملات الثنائية",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Integrals of functions of two variables over plane regions.",
+      "description_ar": "تكاملات توابع لمتغيرين على مناطق مستوية."
+    },
+    {
+      "topic_id": "MULTI_EXTREMA",
+      "name_en": "Multivariable extrema",
+      "name_ar": "القيم القصوى لعدة متغيرات",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Maximum and minimum values of functions of several variables, found from critical points.",
+      "description_ar": "القيم العظمى والصغرى لتوابع عدة متغيرات انطلاقاً من النقاط الحرجة."
+    },
+    {
+      "topic_id": "MULTI_FUNCTIONS",
+      "name_en": "Functions of two variables and their domains",
+      "name_ar": "التوابع بمتحولين ومنطلقاتها",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Functions that take two inputs, their domains and graphs as surfaces.",
+      "description_ar": "توابع ذات متغيرين ومنطلقاتها وتمثيلها بسطوح."
+    },
+    {
+      "topic_id": "MULTI_HIGHER",
+      "name_en": "Higher partial derivatives",
+      "name_ar": "المشتقات الجزئية العليا",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Second and higher partial derivatives and equality of mixed derivatives.",
+      "description_ar": "المشتقات الجزئية الثانية وما فوقها وتساوي المشتقات المختلطة."
+    },
+    {
+      "topic_id": "MULTI_IMPLICIT",
+      "name_en": "Implicit functions of several variables",
+      "name_ar": "التوابع الضمنية بعدة متغيرات",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Functions defined by an equation in several variables, and their partial derivatives.",
+      "description_ar": "توابع تعرّفها معادلة بعدة متغيرات، ومشتقاتها الجزئية."
+    },
+    {
+      "topic_id": "MULTI_LAGRANGE",
+      "name_en": "Lagrange multipliers",
+      "name_ar": "مضاعفات لاغرانج",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Finding extrema subject to a constraint with an extra multiplier variable.",
+      "description_ar": "إيجاد القيم القصوى مع قيد باستخدام متغير مضاعف."
+    },
+    {
+      "topic_id": "MULTI_LIMITS",
+      "name_en": "Multivariable limits",
+      "name_ar": "نهايات الدوال متعددة المتغيرات",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Limits of functions of two or more variables along all paths to a point.",
+      "description_ar": "نهايات توابع متغيرين أو أكثر وفق كل المسارات نحو نقطة."
+    },
+    {
+      "topic_id": "MULTI_PARTIAL",
+      "name_en": "Partial derivatives",
+      "name_ar": "المشتقات الجزئية",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Derivative with respect to one variable while the others stay fixed.",
+      "description_ar": "المشتق بالنسبة لمتغير واحد مع تثبيت بقية المتغيرات."
+    },
+    {
+      "topic_id": "MULTI_POLAR",
+      "name_en": "Double integration in polar coordinates",
+      "name_ar": "التكامل الثنائي بالإحداثيات القطبية",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Evaluating double integrals after changing to polar coordinates.",
+      "description_ar": "حساب التكاملات الثنائية بعد الانتقال إلى الإحداثيات القطبية."
+    },
+    {
+      "topic_id": "MULTI_SADDLE",
+      "name_en": "Saddle points",
+      "name_ar": "النقاط السرجية",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Critical points that are neither maxima nor minima.",
+      "description_ar": "نقاط حرجة ليست قيماً عظمى ولا صغرى."
+    },
+    {
+      "topic_id": "MULTI_SURFACE",
+      "name_en": "Surface parametrization and area",
+      "name_ar": "التمثيل الوسيطي للسطوح ومساحتها",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Describing a surface with two parameters and computing its area.",
+      "description_ar": "وصف سطح بوسيطين وحساب مساحته."
+    },
+    {
+      "topic_id": "MULTI_TANGENT",
+      "name_en": "Tangent planes and linearization",
+      "name_ar": "المستويات المماسة والتقريب الخطي",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Plane that touches a surface at a point, used as a linear approximation in two variables.",
+      "description_ar": "مستوٍ يمس السطح عند نقطة ويستخدم تقريباً خطياً لمتغيرين."
+    },
+    {
+      "topic_id": "MULTI_TRIPLE",
+      "name_en": "Triple integrals",
+      "name_ar": "التكاملات الثلاثية",
+      "category": "MULTIVARIABLE_CALCULUS",
+      "description_en": "Integrals of functions of three variables over solid regions.",
+      "description_ar": "تكاملات توابع لثلاثة متغيرات على مناطق فراغية."
+    },
+    {
+      "topic_id": "NET_DEVICES",
+      "name_en": "Network devices",
+      "name_ar": "أجهزة الشبكة",
+      "category": "NETWORKING",
+      "description_en": "Hardware that connects computers, such as switches, routers and hubs.",
+      "description_ar": "أجهزة تصل الحواسيب كالمبدلات والموجهات والمجمعات."
+    },
+    {
+      "topic_id": "NET_FUNDAMENTALS",
+      "name_en": "Computer network fundamentals and types",
+      "name_ar": "أساسيات الشبكات الحاسوبية وأنواعها",
+      "category": "NETWORKING",
+      "description_en": "What a computer network is, its benefits, and types such as LAN and WAN.",
+      "description_ar": "مفهوم الشبكة الحاسوبية وفوائدها وأنواعها مثل LAN وWAN."
+    },
+    {
+      "topic_id": "NET_OSI",
+      "name_en": "OSI reference model",
+      "name_ar": "نموذج الاتصال المفتوح OSI",
+      "category": "NETWORKING",
+      "description_en": "Seven-layer model that describes network communication.",
+      "description_ar": "نموذج من سبع طبقات يصف الاتصال عبر الشبكة."
+    },
+    {
+      "topic_id": "NET_PROTOCOLS",
+      "name_en": "Network protocols",
+      "name_ar": "بروتوكولات الشبكات",
+      "category": "NETWORKING",
+      "description_en": "Rules for exchanging data over networks, such as TCP/IP and HTTP.",
+      "description_ar": "قواعد تبادل المعطيات عبر الشبكات مثل TCP/IP وHTTP."
+    },
+    {
+      "topic_id": "NET_TOPOLOGY",
+      "name_en": "Network topologies",
+      "name_ar": "طوبولوجيا الشبكات",
+      "category": "NETWORKING",
+      "description_en": "Physical or logical arrangement of network nodes, such as star, bus and ring.",
+      "description_ar": "ترتيب عقد الشبكة مادياً أو منطقياً كالنجمي والخطي والحلقي."
+    },
+    {
+      "topic_id": "OHS_CAMPUS",
+      "name_en": "Campus safety",
+      "name_ar": "سلامة الحرم الجامعي",
+      "category": "SAFETY",
+      "description_en": "Safety rules and emergency procedures on campus.",
+      "description_ar": "قواعد السلامة وإجراءات الطوارئ في الحرم الجامعي."
+    },
+    {
+      "topic_id": "OHS_HAZARD",
+      "name_en": "Hazard recognition",
+      "name_ar": "تمييز المخاطر",
+      "category": "SAFETY",
+      "description_en": "Recognizing sources of harm in work and study places.",
+      "description_ar": "التعرف على مصادر الأذى في أماكن العمل والدراسة."
+    },
+    {
+      "topic_id": "OHS_LAB",
+      "name_en": "Laboratory safety",
+      "name_ar": "السلامة في المختبر",
+      "category": "SAFETY",
+      "description_en": "Safe behavior, equipment and procedures in laboratories.",
+      "description_ar": "السلوك والمعدات والإجراءات الآمنة في المختبرات."
+    },
+    {
+      "topic_id": "OHS_PREVENTION",
+      "name_en": "Prevention and corrective action",
+      "name_ar": "الوقاية والإجراءات التصحيحية",
+      "category": "SAFETY",
+      "description_en": "Measures that prevent accidents and correct unsafe conditions.",
+      "description_ar": "تدابير تمنع الحوادث وتصحح الظروف غير الآمنة."
+    },
+    {
+      "topic_id": "OOP_ABSTRACTION",
+      "name_en": "Abstraction and abstract classes",
+      "name_ar": "التجريد والأصناف المجردة",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Showing essential behavior and hiding detail, with classes that cannot be instantiated directly.",
+      "description_ar": "إظهار السلوك الأساسي وإخفاء التفاصيل بأصناف لا يمكن إنشاء كائنات منها مباشرة."
+    },
+    {
+      "topic_id": "OOP_CLASSES",
+      "name_en": "Classes and objects",
+      "name_ar": "الأصناف والكائنات",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Classes as templates and objects as their instances, with attributes and methods.",
+      "description_ar": "الأصناف بوصفها قوالب والكائنات نسخاً منها، مع الخصائص والتوابع."
+    },
+    {
+      "topic_id": "OOP_CLASS_RELATIONSHIPS",
+      "name_en": "Association, aggregation and composition",
+      "name_ar": "الارتباط والتجميع والتركيب بين الأصناف",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Ways classes use or contain one another, from loose association to strong ownership.",
+      "description_ar": "طرائق استخدام الأصناف بعضها لبعض أو احتوائها، من الارتباط إلى الملكية القوية."
+    },
+    {
+      "topic_id": "OOP_CONSTRUCTORS",
+      "name_en": "Constructors and object initialization",
+      "name_ar": "البواني وتهيئة الكائنات",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Special class code that sets up a new object when it is created.",
+      "description_ar": "شيفرة خاصة في الصنف تهيئ الكائن عند إنشائه."
+    },
+    {
+      "topic_id": "OOP_ENCAPSULATION",
+      "name_en": "Encapsulation",
+      "name_ar": "التغليف",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Keeping data and methods together and restricting outside access to the data.",
+      "description_ar": "جمع المعطيات والتوابع معاً وتقييد الوصول الخارجي إلى المعطيات."
+    },
+    {
+      "topic_id": "OOP_FINAL",
+      "name_en": "Final variables, methods and classes",
+      "name_ar": "المتغيرات والتوابع والأصناف النهائية",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Preventing reassignment, overriding or inheritance with the final keyword.",
+      "description_ar": "منع إعادة الإسناد أو إعادة التعريف أو الوراثة بالكلمة final."
+    },
+    {
+      "topic_id": "OOP_INHERITANCE",
+      "name_en": "Inheritance",
+      "name_ar": "الوراثة البرمجية",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Deriving a class from another so that it reuses and extends its members.",
+      "description_ar": "اشتقاق صنف من آخر ليستخدم أعضاءه ويوسعها."
+    },
+    {
+      "topic_id": "OOP_INTERFACES",
+      "name_en": "Interfaces",
+      "name_ar": "الواجهات",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Contracts that list methods a class must provide.",
+      "description_ar": "عقود تحدد التوابع التي يجب أن يوفرها الصنف."
+    },
+    {
+      "topic_id": "OOP_NESTED_CLASSES",
+      "name_en": "Nested, inner and anonymous classes",
+      "name_ar": "الأصناف المتداخلة والداخلية والمجهولة",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Classes defined inside other classes or methods, with or without a name.",
+      "description_ar": "أصناف معرفة داخل أصناف أو توابع أخرى، باسم أو بدون اسم."
+    },
+    {
+      "topic_id": "OOP_POLYMORPHISM",
+      "name_en": "Polymorphism",
+      "name_ar": "تعدد الأشكال",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "One interface with different behavior by actual object type, mainly through overriding.",
+      "description_ar": "واجهة واحدة بسلوك يختلف بحسب نوع الكائن الفعلي، خصوصاً عبر إعادة التعريف."
+    },
+    {
+      "topic_id": "OOP_STATIC_MEMBERS",
+      "name_en": "Static members",
+      "name_ar": "الأعضاء الساكنة",
+      "category": "OBJECT_ORIENTED",
+      "description_en": "Fields and methods that belong to the class rather than to one object.",
+      "description_ar": "خصائص وتوابع تعود للصنف لا لكائن بعينه."
+    },
+    {
+      "topic_id": "ORIENT_CENG",
+      "name_en": "Computer engineering studies",
+      "name_ar": "التعريف بدراسة هندسة الحاسوب",
+      "category": "COMPUTING_PROFESSION",
+      "description_en": "What the computer engineering program and field involve.",
+      "description_ar": "ما يتضمنه برنامج هندسة الحاسوب ومجالها."
+    },
+    {
+      "topic_id": "ORIENT_EXCHANGE",
+      "name_en": "Clubs and exchanges",
+      "name_ar": "النوادي والتبادل الطلابي",
+      "category": "COMPUTING_PROFESSION",
+      "description_en": "Student clubs and study exchange programs.",
+      "description_ar": "النوادي الطلابية وبرامج التبادل الدراسي."
+    },
+    {
+      "topic_id": "ORIENT_FACILITIES",
+      "name_en": "Computing facilities",
+      "name_ar": "مرافق الحوسبة",
+      "category": "COMPUTING_PROFESSION",
+      "description_en": "Computer laboratories, accounts and services open to students.",
+      "description_ar": "مخابر الحاسوب والحسابات والخدمات المتاحة للطلاب."
+    },
+    {
+      "topic_id": "ORIENT_INTERNSHIPS",
+      "name_en": "Internship planning",
+      "name_ar": "التخطيط للتدريب الصيفي",
+      "category": "COMPUTING_PROFESSION",
+      "description_en": "Requirements and planning for summer practice.",
+      "description_ar": "متطلبات التدريب الصيفي والتخطيط له."
+    },
+    {
+      "topic_id": "ORIENT_RESEARCH",
+      "name_en": "Departmental research",
+      "name_ar": "أبحاث القسم",
+      "category": "COMPUTING_PROFESSION",
+      "description_en": "Research areas and groups in the department.",
+      "description_ar": "مجالات البحث ومجموعاته في القسم."
+    },
+    {
+      "topic_id": "PHYS_DIMENSIONS",
+      "name_en": "Physical quantities, units and dimensional analysis",
+      "name_ar": "المقادير الفيزيائية والواحدات والتحليل البعدي",
+      "category": "PHYSICS_FOUNDATIONS",
+      "description_en": "Physical quantities, SI units and checking equations by their dimensions.",
+      "description_ar": "المقادير الفيزيائية والواحدات الدولية والتحقق من المعادلات بأبعادها."
+    },
+    {
+      "topic_id": "PHYS_MEASUREMENT_ERROR",
+      "name_en": "Measurement error and uncertainty",
+      "name_ar": "الخطأ والارتياب في القياس",
+      "category": "PHYSICS_FOUNDATIONS",
+      "description_en": "Absolute and relative error and uncertainty in measurements.",
+      "description_ar": "الخطأ المطلق والنسبي والارتياب في القياسات."
+    },
+    {
+      "topic_id": "PHYS_NUMERICAL_METHODS",
+      "name_en": "Scientific notation and rounding",
+      "name_ar": "التدوين العلمي والتقريب",
+      "category": "PHYSICS_FOUNDATIONS",
+      "description_en": "Writing numbers in powers of ten and rounding them.",
+      "description_ar": "كتابة الأعداد بقوى العشرة وتقريبها."
+    },
+    {
+      "topic_id": "PHYS_SCIENTIFIC_METHOD",
+      "name_en": "Scientific method",
+      "name_ar": "المنهج العلمي",
+      "category": "PHYSICS_FOUNDATIONS",
+      "description_en": "Observation, hypothesis, experiment and theory as steps of scientific work.",
+      "description_ar": "الملاحظة والفرضية والتجربة والنظرية بوصفها خطوات العمل العلمي."
+    },
+    {
+      "topic_id": "PROG_ALIASING",
+      "name_en": "Aliasing",
+      "name_ar": "تعدد الأسماء لنفس الكائن",
+      "category": "PROGRAMMING",
+      "description_en": "Two or more names or references that lead to the same object.",
+      "description_ar": "اسمان أو مرجعان أو أكثر يشيران إلى الكائن نفسه."
+    },
+    {
+      "topic_id": "PROG_ARRAYS",
+      "name_en": "Arrays",
+      "name_ar": "المصفوفات البرمجية",
+      "category": "PROGRAMMING",
+      "description_en": "Fixed-size indexed collections of values of one type, in one or more dimensions.",
+      "description_ar": "مجموعات مفهرسة محددة الحجم من قيم من نمط واحد، ببعد أو أكثر."
+    },
+    {
+      "topic_id": "PROG_ASSIGNMENT",
+      "name_en": "Variables and assignment",
+      "name_ar": "المتغيرات والإسناد",
+      "category": "PROGRAMMING",
+      "description_en": "Naming storage for values and changing what it holds.",
+      "description_ar": "تسمية مواقع لحفظ القيم وتغيير محتواها."
+    },
+    {
+      "topic_id": "PROG_C",
+      "name_en": "C programming",
+      "name_ar": "البرمجة بلغة C",
+      "category": "PROGRAMMING",
+      "description_en": "Writing programs in the C language.",
+      "description_ar": "كتابة البرامج بلغة C."
+    },
+    {
+      "topic_id": "PROG_CHANGE",
+      "name_en": "Adapting existing programs",
+      "name_ar": "تعديل البرامج وفق المتطلبات",
+      "category": "PROGRAMMING",
+      "description_en": "Reading existing code and changing it to meet new requirements.",
+      "description_ar": "قراءة شيفرة موجودة وتعديلها لتلبي متطلبات جديدة."
+    },
+    {
+      "topic_id": "PROG_COMPREHENSIONS",
+      "name_en": "List and set comprehensions",
+      "name_ar": "بناء القوائم والمجموعات بالتعبيرات المختصرة",
+      "category": "PROGRAMMING",
+      "description_en": "Compact expressions that build lists or sets from other collections.",
+      "description_ar": "تعابير مختصرة تبني قوائم أو مجموعات من مجموعات أخرى."
+    },
+    {
+      "topic_id": "PROG_CONDITIONS",
+      "name_en": "Conditional execution",
+      "name_ar": "التعليمات الشرطية",
+      "category": "PROGRAMMING",
+      "description_en": "Choosing which statements run, with if, else and switch.",
+      "description_ar": "اختيار التعليمات التي تنفذ باستخدام if وelse وswitch."
+    },
+    {
+      "topic_id": "PROG_CONTAINERS",
+      "name_en": "Strings, lists and tuples",
+      "name_ar": "السلاسل والقوائم والصفوف",
+      "category": "PROGRAMMING",
+      "description_en": "Built-in sequence types that hold characters or values.",
+      "description_ar": "أنماط متتابعة جاهزة تحفظ محارف أو قيماً."
+    },
+    {
+      "topic_id": "PROG_CPP",
+      "name_en": "C++ programming",
+      "name_ar": "البرمجة بلغة C++",
+      "category": "PROGRAMMING",
+      "description_en": "Writing programs in the C++ language.",
+      "description_ar": "كتابة البرامج بلغة C++."
+    },
+    {
+      "topic_id": "PROG_C_LIB",
+      "name_en": "C standard library",
+      "name_ar": "مكتبة C القياسية",
+      "category": "PROGRAMMING",
+      "description_en": "Ready-made functions supplied with the C language.",
+      "description_ar": "توابع جاهزة مرافقة للغة C."
+    },
+    {
+      "topic_id": "PROG_C_STRINGS",
+      "name_en": "C string functions",
+      "name_ar": "دوال السلاسل النصية في C",
+      "category": "PROGRAMMING",
+      "description_en": "Handling null-terminated character arrays with C library functions.",
+      "description_ar": "التعامل مع سلاسل المحارف المنتهية بمحرف الصفر بتوابع مكتبة C."
+    },
+    {
+      "topic_id": "PROG_DYNAMIC_MEMORY",
+      "name_en": "Dynamic memory allocation",
+      "name_ar": "الحجز الديناميكي للذاكرة",
+      "category": "PROGRAMMING",
+      "description_en": "Requesting and releasing memory while the program runs.",
+      "description_ar": "طلب الذاكرة وتحريرها أثناء تنفيذ البرنامج."
+    },
+    {
+      "topic_id": "PROG_ERRORS",
+      "name_en": "Compilation and runtime checks",
+      "name_ar": "التحقق أثناء الترجمة والتشغيل",
+      "category": "PROGRAMMING",
+      "description_en": "Errors found by the compiler and errors that appear when the program runs.",
+      "description_ar": "أخطاء يكشفها المترجم وأخطاء تظهر عند تشغيل البرنامج."
+    },
+    {
+      "topic_id": "PROG_EXECUTION_MODE",
+      "name_en": "Compilation and interpretation",
+      "name_ar": "الترجمة والتفسير",
+      "category": "PROGRAMMING",
+      "description_en": "Whether a program is translated before running or executed by an interpreter.",
+      "description_ar": "هل يترجم البرنامج قبل تشغيله أم ينفذه مفسر."
+    },
+    {
+      "topic_id": "PROG_EXPRESSIONS",
+      "name_en": "Expression evaluation",
+      "name_ar": "تقييم التعابير",
+      "category": "PROGRAMMING",
+      "description_en": "How operators and operands combine to produce a value.",
+      "description_ar": "كيفية ارتباط المعاملات والقيم لإنتاج ناتج."
+    },
+    {
+      "topic_id": "PROG_FILE_IO",
+      "name_en": "File input and output",
+      "name_ar": "القراءة من الملفات والكتابة فيها",
+      "category": "PROGRAMMING",
+      "description_en": "Reading data from files and writing data to them from a program.",
+      "description_ar": "قراءة المعطيات من الملفات وكتابتها فيها من داخل برنامج."
+    },
+    {
+      "topic_id": "PROG_FUNCTIONS",
+      "name_en": "Functions",
+      "name_ar": "الدوال البرمجية",
+      "category": "PROGRAMMING",
+      "description_en": "Named blocks of code that take inputs, do a task and may return a value.",
+      "description_ar": "كتل شيفرة مسماة تأخذ مدخلات وتنفذ مهمة وقد تعيد قيمة."
+    },
+    {
+      "topic_id": "PROG_IO",
+      "name_en": "Input and output",
+      "name_ar": "الإدخال والإخراج",
+      "category": "PROGRAMMING",
+      "description_en": "Reading values from the user and showing results.",
+      "description_ar": "قراءة القيم من المستخدم وإظهار النتائج."
+    },
+    {
+      "topic_id": "PROG_JAVA",
+      "name_en": "Java programming",
+      "name_ar": "البرمجة بلغة Java",
+      "category": "PROGRAMMING",
+      "description_en": "Writing programs in the Java language.",
+      "description_ar": "كتابة البرامج بلغة Java."
+    },
+    {
+      "topic_id": "PROG_LOOPS",
+      "name_en": "Loops",
+      "name_ar": "الحلقات التكرارية",
+      "category": "PROGRAMMING",
+      "description_en": "Repeating statements with for, while and do-while.",
+      "description_ar": "تكرار التعليمات باستخدام for وwhile وdo-while."
+    },
+    {
+      "topic_id": "PROG_MODULAR",
+      "name_en": "Modular decomposition",
+      "name_ar": "التقسيم إلى وحدات",
+      "category": "PROGRAMMING",
+      "description_en": "Dividing a program into separate parts with clear roles.",
+      "description_ar": "تقسيم البرنامج إلى أجزاء منفصلة واضحة الأدوار."
+    },
+    {
+      "topic_id": "PROG_NUMERIC_EFFECTS",
+      "name_en": "Overflow and truncation",
+      "name_ar": "الطفح والاقتطاع العددي",
+      "category": "PROGRAMMING",
+      "description_en": "Errors caused by limited number sizes and loss of fractional parts.",
+      "description_ar": "أخطاء ناتجة عن محدودية حجم الأعداد وفقدان الجزء الكسري."
+    },
+    {
+      "topic_id": "PROG_OVERLOADING",
+      "name_en": "Function overloading",
+      "name_ar": "التحميل الزائد للتوابع",
+      "category": "PROGRAMMING",
+      "description_en": "Several functions with the same name but different parameter lists.",
+      "description_ar": "عدة توابع بالاسم نفسه مع قوائم معاملات مختلفة."
+    },
+    {
+      "topic_id": "PROG_PARADIGMS",
+      "name_en": "Programming paradigms",
+      "name_ar": "أنماط البرمجة",
+      "category": "PROGRAMMING",
+      "description_en": "Styles of programming, such as imperative, procedural, object-oriented and functional.",
+      "description_ar": "أساليب البرمجة كالأمرية والإجرائية وكائنية التوجه والتابعية."
+    },
+    {
+      "topic_id": "PROG_PARAMS",
+      "name_en": "Parameter passing",
+      "name_ar": "تمرير المعاملات",
+      "category": "PROGRAMMING",
+      "description_en": "How arguments reach a function, by value or by reference.",
+      "description_ar": "كيفية وصول الوسطاء إلى التابع، بالقيمة أو بالمرجع."
+    },
+    {
+      "topic_id": "PROG_POINTERS",
+      "name_en": "Pointers",
+      "name_ar": "المؤشرات",
+      "category": "PROGRAMMING",
+      "description_en": "Variables that hold memory addresses, and arithmetic on them.",
+      "description_ar": "متغيرات تحوي عناوين في الذاكرة والعمليات عليها."
+    },
+    {
+      "topic_id": "PROG_PRECEDENCE",
+      "name_en": "Operator precedence",
+      "name_ar": "أولويات العمليات",
+      "category": "PROGRAMMING",
+      "description_en": "Order in which operators in an expression are applied.",
+      "description_ar": "ترتيب تطبيق المعاملات في التعبير."
+    },
+    {
+      "topic_id": "PROG_PYTHON",
+      "name_en": "Python programming",
+      "name_ar": "البرمجة بلغة بايثون",
+      "category": "PROGRAMMING",
+      "description_en": "Writing programs in the Python language.",
+      "description_ar": "كتابة البرامج بلغة بايثون."
+    },
+    {
+      "topic_id": "PROG_READABILITY",
+      "name_en": "Naming, indentation and readability",
+      "name_ar": "التسمية والإزاحة ومقروئية الشيفرة",
+      "category": "PROGRAMMING",
+      "description_en": "Naming, layout and comments that make code easy to read.",
+      "description_ar": "التسمية والتنسيق والتعليقات التي تجعل الشيفرة سهلة القراءة."
+    },
+    {
+      "topic_id": "PROG_RECURSION",
+      "name_en": "Recursion",
+      "name_ar": "الاستدعاء الذاتي",
+      "category": "PROGRAMMING",
+      "description_en": "Solving a problem with a function that calls itself on smaller cases until a base case.",
+      "description_ar": "حل المسألة بتابع يستدعي نفسه على حالات أصغر حتى حالة التوقف."
+    },
+    {
+      "topic_id": "PROG_RUNTIME",
+      "name_en": "Runtime and memory behavior",
+      "name_ar": "سلوك وقت التشغيل والذاكرة",
+      "category": "PROGRAMMING",
+      "description_en": "What happens in the call stack and memory while a program runs.",
+      "description_ar": "ما يحدث في مكدس الاستدعاء والذاكرة أثناء تنفيذ البرنامج."
+    },
+    {
+      "topic_id": "PROG_SCOPE",
+      "name_en": "Variable scope and lifetime",
+      "name_ar": "نطاق المتحولات ومدة حياتها",
+      "category": "PROGRAMMING",
+      "description_en": "Where a variable can be used and how long it exists.",
+      "description_ar": "أين يمكن استخدام المتغير وكم يدوم وجوده."
+    },
+    {
+      "topic_id": "PROG_SEQUENCE",
+      "name_en": "Sequential execution",
+      "name_ar": "التنفيذ التسلسلي",
+      "category": "PROGRAMMING",
+      "description_en": "Statements that run one after another in order.",
+      "description_ar": "تعليمات تنفذ واحدة بعد أخرى بالترتيب."
+    },
+    {
+      "topic_id": "PROG_SIDE_EFFECTS",
+      "name_en": "Side effects",
+      "name_ar": "الآثار الجانبية",
+      "category": "PROGRAMMING",
+      "description_en": "Changes a function or expression makes beyond returning a value.",
+      "description_ar": "تغييرات يحدثها التابع أو التعبير غير إعادة القيمة."
+    },
+    {
+      "topic_id": "PROG_STORAGE",
+      "name_en": "Program storage",
+      "name_ar": "تخزين البيانات في البرنامج",
+      "category": "PROGRAMMING",
+      "description_en": "Where and for how long program data are kept, such as automatic and static storage.",
+      "description_ar": "أين تحفظ معطيات البرنامج وكم تدوم، كالتخزين الآلي والساكن."
+    },
+    {
+      "topic_id": "PROG_STRUCT",
+      "name_en": "C structures",
+      "name_ar": "البنى في C",
+      "category": "PROGRAMMING",
+      "description_en": "User-defined types that group fields of different types under one name.",
+      "description_ar": "أنماط يعرفها المستخدم تجمع حقولاً مختلفة تحت اسم واحد."
+    },
+    {
+      "topic_id": "PROG_TYPES",
+      "name_en": "Primitive data types",
+      "name_ar": "أنماط البيانات الأساسية",
+      "category": "PROGRAMMING",
+      "description_en": "Basic kinds of values, such as integers, real numbers, characters and Booleans.",
+      "description_ar": "أنواع القيم الأساسية كالأعداد الصحيحة والحقيقية والمحارف والمنطقية."
+    },
+    {
+      "topic_id": "PROG_TYPE_CONVERSION",
+      "name_en": "Type conversion",
+      "name_ar": "تحويل الأنماط",
+      "category": "PROGRAMMING",
+      "description_en": "Changing a value from one type to another, implicitly or by a cast.",
+      "description_ar": "تحويل القيمة من نمط إلى آخر ضمنياً أو صراحة."
+    },
+    {
+      "topic_id": "PROG_UNION",
+      "name_en": "C unions",
+      "name_ar": "الاتحادات في C",
+      "category": "PROGRAMMING",
+      "description_en": "Types whose fields share the same memory.",
+      "description_ar": "أنماط تتشارك حقولها الذاكرة نفسها."
+    },
+    {
+      "topic_id": "VECTOR_CONSERVATIVE",
+      "name_en": "Conservative fields",
+      "name_ar": "الحقول المحافظة",
+      "category": "VECTOR_CALCULUS",
+      "description_en": "Vector fields that are the gradient of a potential function.",
+      "description_ar": "حقول شعاعية تساوي تدرج تابع كمون."
+    },
+    {
+      "topic_id": "VECTOR_CURL",
+      "name_en": "Curl",
+      "name_ar": "الدوران",
+      "category": "VECTOR_CALCULUS",
+      "description_en": "Vector that measures local rotation of a vector field.",
+      "description_ar": "شعاع يقيس الدوران الموضعي لحقل شعاعي."
+    },
+    {
+      "topic_id": "VECTOR_DIVERGENCE",
+      "name_en": "Divergence",
+      "name_ar": "التباعد",
+      "category": "VECTOR_CALCULUS",
+      "description_en": "Number that measures local outflow of a vector field.",
+      "description_ar": "عدد يقيس التدفق الموضعي الخارج من حقل شعاعي."
+    },
+    {
+      "topic_id": "VECTOR_FIELDS",
+      "name_en": "Vector fields",
+      "name_ar": "الحقول الشعاعية",
+      "category": "VECTOR_CALCULUS",
+      "description_en": "Functions that assign a vector to each point of a region.",
+      "description_ar": "توابع تقرن بكل نقطة من منطقة شعاعاً."
+    },
+    {
+      "topic_id": "VECTOR_FLUX",
+      "name_en": "Flux integrals",
+      "name_ar": "تكاملات التدفق",
+      "category": "VECTOR_CALCULUS",
+      "description_en": "Integrals that measure flow of a vector field through a curve or surface.",
+      "description_ar": "تكاملات تقيس تدفق حقل شعاعي عبر منحنٍ أو سطح."
+    },
+    {
+      "topic_id": "VECTOR_GRADIENT",
+      "name_en": "Gradient",
+      "name_ar": "التدرج",
+      "category": "VECTOR_CALCULUS",
+      "description_en": "Vector of partial derivatives that points toward steepest increase.",
+      "description_ar": "شعاع المشتقات الجزئية الذي يشير إلى جهة التزايد الأعظم."
+    },
+    {
+      "topic_id": "VECTOR_GREEN",
+      "name_en": "Green theorem in the plane",
+      "name_ar": "مبرهنة غرين في المستوي",
+      "category": "VECTOR_CALCULUS",
+      "description_en": "Relation between a line integral around a plane region and a double integral over it.",
+      "description_ar": "علاقة التكامل المنحني حول منطقة مستوية بالتكامل الثنائي عليها."
+    },
+    {
+      "topic_id": "VECTOR_LINE_INTEGRAL",
+      "name_en": "Line integrals",
+      "name_ar": "التكاملات المنحنية",
+      "category": "VECTOR_CALCULUS",
+      "description_en": "Integrals of functions or vector fields along a curve.",
+      "description_ar": "تكاملات توابع أو حقول شعاعية على طول منحنٍ."
+    },
+    {
+      "topic_id": "VECTOR_PATH_INDEPENDENCE",
+      "name_en": "Path independence",
+      "name_ar": "الاستقلال عن المسار",
+      "category": "VECTOR_CALCULUS",
+      "description_en": "Line integrals whose value depends only on the end points.",
+      "description_ar": "تكاملات منحنية تتعلق قيمتها بنقطتي البداية والنهاية فقط."
+    },
+    {
+      "topic_id": "WAVE_DOPPLER",
+      "name_en": "Doppler effect",
+      "name_ar": "أثر دوبلر",
+      "category": "WAVES",
+      "description_en": "Change in observed frequency caused by relative motion of source and observer.",
+      "description_ar": "تغير التواتر المرصود بسبب الحركة النسبية بين المنبع والمراقب."
+    },
+    {
+      "topic_id": "WAVE_PROPERTIES",
+      "name_en": "Wave properties and types",
+      "name_ar": "خواص الأمواج وأنواعها",
+      "category": "WAVES",
+      "description_en": "Wavelength, frequency, speed and amplitude, and transverse and longitudinal waves.",
+      "description_ar": "طول الموجة والتواتر والسرعة والسعة، والأمواج العرضية والطولية."
+    },
+    {
+      "topic_id": "WAVE_SOUND",
+      "name_en": "Sound waves and intensity level",
+      "name_ar": "الأمواج الصوتية وسوية الشدة",
+      "category": "WAVES",
+      "description_en": "Sound as a mechanical wave, its intensity and its level in decibels.",
+      "description_ar": "الصوت بوصفه موجة ميكانيكية وشدته وسويته بالديسيبل."
+    }
+  ],
+  "semantic_review": [
+    {
+      "topic_ids": [
+        "CIR_BASICS",
+        "CIR_KIRCHHOFF",
+        "CIR_SERIES_PARALLEL"
+      ],
+      "kind": "GRANULARITY",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Resolved. The METU guidelines assign the DC circuits chapter, and the lecture schedule and notes name Kirchhoff's rules and series and parallel resistors. Each has its own METU record."
+    },
+    {
+      "topic_ids": [
+        "CIR_RESISTANCE",
+        "CIR_OHM"
+      ],
+      "kind": "GRANULARITY",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Resolved. METU sources name Ohm's law separately from resistance, so it has its own METU record."
+    },
+    {
+      "topic_ids": [
+        "EM_CHARGE",
+        "EM_COULOMB"
+      ],
+      "kind": "GRANULARITY",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Resolved. METU sources name Coulomb's law, so it has its own METU record."
+    },
+    {
+      "topic_ids": [
+        "MECH_DYNAMICS",
+        "MECH_FRICTION"
+      ],
+      "kind": "GRANULARITY",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Resolved. The METU guidelines name friction in the title of an assigned chapter, so it has its own METU record."
+    },
+    {
+      "topic_ids": [
+        "MECH_PARTICLE_SYSTEMS",
+        "MECH_MOMENTUM",
+        "MECH_COLLISIONS"
+      ],
+      "kind": "GRANULARITY",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Resolved. The METU guidelines assign a linear momentum chapter, so momentum has its own METU record."
+    },
+    {
+      "topic_ids": [
+        "CS_DATA_REP",
+        "CS_BINARY_REP",
+        "CS_NUMBER_SYSTEMS"
+      ],
+      "kind": "OVERLAP",
+      "decision": "NEEDS_REVIEW",
+      "detail_en": "Partly resolved. METU documents binary representation of values. No METU source names conversion between number bases, so CS_NUMBER_SYSTEMS is review only at METU."
+    },
+    {
+      "topic_ids": [
+        "CS_LINUX",
+        "CS_UNIX"
+      ],
+      "kind": "OVERLAP",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Resolved. CENG111 documents Linux command labs. CENG140 documents homework in a Unix environment. They stay separate records."
+    },
+    {
+      "topic_ids": [
+        "CALC_SEQUENCES",
+        "CALC_SEQUENCE_LIMITS"
+      ],
+      "kind": "GRANULARITY",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Resolved. The METU MATH120 syllabi for two terms name a section on sequences and convergence, so sequence limits have their own METU record."
+    },
+    {
+      "topic_ids": [
+        "LA_EIGENVALUES",
+        "LA_CHARACTERISTIC_EQUATION"
+      ],
+      "kind": "GRANULARITY",
+      "decision": "NEEDS_REVIEW",
+      "detail_en": "Not resolved. The METU syllabi name eigenvalues and eigenvectors but not the characteristic equation or Cayley–Hamilton. The METU record is review only."
+    },
+    {
+      "topic_ids": [
+        "CALC_TRANSCENDENTAL",
+        "CALC_LOG"
+      ],
+      "kind": "IDENTIFIER_SCOPE",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Resolved. The METU syllabi name sections on exponential and logarithmic functions, the natural logarithm and inverse trigonometric functions, so both records are supported."
+    },
+    {
+      "topic_ids": [
+        "PROG_STRUCT"
+      ],
+      "kind": "IDENTIFIER_SCOPE",
+      "decision": "NEEDS_REVIEW",
+      "detail_en": "The METU evidence is C struct in CENG140 and the Damascus evidence is C++ struct. The shared concept is the record type. The name still says C structures and needs approval to change."
+    },
+    {
+      "topic_ids": [
+        "PHYS_NUMERICAL_METHODS"
+      ],
+      "kind": "IDENTIFIER_SCOPE",
+      "decision": "NEEDS_REVIEW",
+      "detail_en": "The identifier suggests numerical methods, but the topic is scientific notation and rounding. The identifier was kept because the Damascus dataset references it."
+    },
+    {
+      "topic_ids": [
+        "CALC_TAYLOR",
+        "CALC_FINITE_EXPANSIONS",
+        "CALC_TAYLOR_REMAINDER"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "An infinite series, a finite expansion with remainder, and the estimate of that remainder are different concepts."
+    },
+    {
+      "topic_ids": [
+        "CALC_TAYLOR",
+        "CALC_MACLAURIN"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Maclaurin series are Taylor series at zero. METU lists both."
+    },
+    {
+      "topic_ids": [
+        "LA_SPACES",
+        "LA_KERNEL_IMAGE"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "One concerns matrices and the other linear maps, although they correspond once bases are chosen."
+    },
+    {
+      "topic_ids": [
+        "LA_INNER_PRODUCT",
+        "MATH_DOT_PRODUCT"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "The dot product is one example of a general inner product."
+    },
+    {
+      "topic_ids": [
+        "EM_INDUCTION",
+        "CIR_INDUCTORS"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Faraday's law is a field law. The Damascus lectures treat the inductor as a circuit element."
+    },
+    {
+      "topic_ids": [
+        "EAP_READING",
+        "ENG_READING"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Academic reading and general English reading differ in level and purpose."
+    },
+    {
+      "topic_ids": [
+        "PROG_ARRAYS",
+        "LA_MATRICES"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Program arrays and algebraic matrices are different concepts that share an Arabic word."
+    },
+    {
+      "topic_ids": [
+        "CALC_DERIVATIVES",
+        "MULTI_PARTIAL"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Single-variable and partial derivatives are different concepts."
+    },
+    {
+      "topic_ids": [
+        "DIGITAL_BOOLEAN",
+        "MATH_PROPOSITIONAL_LOGIC"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Boolean algebra of circuits and propositional logic are related but taught for different purposes."
+    },
+    {
+      "topic_ids": [
+        "DS_DYNAMIC",
+        "PROG_DYNAMIC_MEMORY"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Data structures that grow at run time and the memory requests that support them."
+    },
+    {
+      "topic_ids": [
+        "CS_LANG_PROCESSORS",
+        "PROG_EXECUTION_MODE"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Translation tools as system software, and the difference between compiled and interpreted execution."
+    },
+    {
+      "topic_ids": [
+        "CS_UI",
+        "IT_HCI"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Interface types and the study of how people use computers."
+    },
+    {
+      "topic_ids": [
+        "CS_ORGANIZATION",
+        "IT_HARDWARE"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Functional organization and the physical parts of a PC."
+    },
+    {
+      "topic_ids": [
+        "CS_LAW",
+        "IT_IP"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Law affecting software in general, and copyright and attribution."
+    },
+    {
+      "topic_ids": [
+        "PROG_STORAGE",
+        "PROG_RUNTIME",
+        "PROG_SCOPE"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Where data are kept, what happens during execution, and where names are visible."
+    },
+    {
+      "topic_ids": [
+        "CALC_INVERSE_SUBSTITUTION",
+        "CALC_IRRATIONAL_INTEGRALS"
+      ],
+      "kind": "OVERLAP",
+      "decision": "NEEDS_REVIEW",
+      "detail_en": "METU names inverse substitutions. Damascus names irrational functions and Euler substitutions. Both treat integrals with roots, but the documented methods differ."
+    },
+    {
+      "topic_ids": [
+        "MECH_CIRCULAR_MOTION",
+        "MECH_ROTATION"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "One concerns a particle moving on a circle, the other torque and rotation of a body."
+    },
+    {
+      "topic_ids": [
+        "EM_BIOT_SAVART",
+        "EM_B_FIELD",
+        "EM_AMPERE"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "A law for the field of a current element, the field itself, and a law for closed paths."
+    },
+    {
+      "topic_ids": [
+        "LA_MAP_MATRIX",
+        "LA_MAPS",
+        "LA_CHANGE_BASIS"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "The matrix of a map in given bases, the map itself, and the conversion between bases."
+    },
+    {
+      "topic_ids": [
+        "CALC_SIGMA_NOTATION",
+        "CALC_SERIES"
+      ],
+      "kind": "RELATED",
+      "decision": "KEPT_SEPARATE",
+      "detail_en": "Finite sums and infinite series are different concepts."
+    },
+    {
+      "topic_ids": [
+        "MECH_OSCILLATIONS",
+        "EM_OSCILLATIONS"
+      ],
+      "kind": "SOURCE_CONFLICT",
+      "decision": "NEEDS_REVIEW",
+      "detail_en": "The METU catalog lists both, but the course guidelines for all sections do not assign the matching material. Both METU records are review only."
+    }
+  ]
+}
