@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تأكيد المقررات | عادل</title>
+  <meta name="description" content="عادل: مقارنة أكاديمية واضحة لمعادلة المقررات الجامعية.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="confirm-courses" data-nav="assessment">
+  <a href="#main" class="btn btn-primary sr-only focus:not-sr-only focus:fixed focus:right-4 focus:top-4 focus:z-50">انتقل إلى المحتوى</a>
+  <div data-shell="topbar" class="topbar lg:hidden"></div>
+  <div class="shell">
+    <aside data-shell="sidebar" class="sidebar"></aside>
+    <main id="main" class="page">
+      <h1 class="mb-6 text-[26px] leading-[1.5] sm:text-[30px]">تأكيد المقررات</h1>
+      <div id="stepper" class="mb-8"></div>
+      <p id="confirm-intro" class="mb-6 max-w-2xl text-ink-mid">راجع المقررات المستخرجة وصحّح أي خطأ قبل المطابقة. تدخل المقررات الناجحة فقط في المقارنة.</p>
+      <dl class="card mb-6 grid grid-cols-3 divide-x divide-x-reverse divide-line">
+        <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">مستخرجة</dt><dd class="num text-right text-3xl font-bold text-navy" id="count-extracted">0</dd></div>
+        <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">مؤكدة</dt><dd class="num text-right text-3xl font-bold text-emerald-dark" id="count-confirmed">0</dd></div>
+        <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">تحتاج إلى تصحيح</dt><dd class="num text-right text-3xl font-bold text-warning-ink" id="count-fix">0</dd></div>
+      </dl>
+      <div class="card overflow-hidden"><div id="courses"></div><div class="border-t border-line p-3"><button type="button" id="add-course" class="btn btn-quiet"><i data-icon="plus"></i>إضافة مقرر</button></div></div>
+      <div class="mt-6 flex flex-col-reverse items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between"><a class="btn btn-secondary" href="new-assessment.html#upload"><i data-icon="arrow-right"></i>رجوع</a><p id="blocked" class="text-sm text-warning-ink sm:mr-auto" role="status"></p><button type="button" id="start-matching" class="btn btn-primary">تأكيد المقررات وبدء المطابقة</button></div>
+    </main>
+  </div>
+  <dialog id="course-dialog" class="modal" aria-labelledby="course-dialog-title"><form id="course-form" class="space-y-5"><h2 id="course-dialog-title" class="text-xl">تعديل المقرر</h2>
+    <div>
+            <label class="field-label" for="code">رمز المقرر</label>
+            <input class="input  en text-right" id="code" name="code" type="text" autocomplete="off" placeholder="" aria-describedby="code-error">
+            <p class="field-error" id="code-error" hidden></p>
+          </div>
+    <div>
+            <label class="field-label" for="title">اسم المقرر بالإنكليزية</label>
+            <input class="input  en text-right" id="title" name="title" type="text" autocomplete="off" placeholder="" aria-describedby="title-error">
+            <p class="field-error" id="title-error" hidden></p>
+          </div>
+    <div class="grid gap-5 sm:grid-cols-2"><div><label class="field-label" for="grade">العلامة</label><select class="input" id="grade" name="grade"><option value="">اختر</option><option value="AA">AA</option><option value="BA">BA</option><option value="BB">BB</option><option value="CB">CB</option><option value="CC">CC</option><option value="DC">DC</option><option value="DD">DD</option><option value="FD">FD</option><option value="FF">FF</option><option value="S">S</option><option value="U">U</option></select></div><div><label class="field-label" for="passStatus">النتيجة</label><select class="input" id="passStatus" name="passStatus"><option value="PASSED">ناجح</option><option value="FAILED">راسب</option><option value="UNKNOWN">غير محدد</option></select></div></div>
+    <div class="flex justify-end gap-3 pt-2"><button type="button" class="btn btn-secondary" id="course-cancel">إلغاء</button><button type="submit" class="btn btn-primary">حفظ المقرر</button></div></form></dialog>
+  <dialog id="matching" class="modal" aria-labelledby="matching-title"><h2 id="matching-title" class="mb-6 text-xl">نقارن مقرراتك الآن</h2><div class="eq mb-8"><span></span><span class="fill-success"><progress id="matching-bar" max="100" value="0" aria-label="تقدم المطابقة"></progress></span></div><ol id="matching-steps" class="space-y-4" aria-live="polite"></ol></dialog>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/assessment.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

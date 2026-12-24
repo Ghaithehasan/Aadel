@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تحقق جديد | عادل</title>
+  <meta name="description" content="عادل: مقارنة أكاديمية واضحة لمعادلة المقررات الجامعية.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="new-assessment" data-nav="assessment">
+  <a href="#main" class="btn btn-primary sr-only focus:not-sr-only focus:fixed focus:right-4 focus:top-4 focus:z-50">انتقل إلى المحتوى</a>
+  <div data-shell="topbar" class="topbar lg:hidden"></div>
+  <div class="shell">
+    <aside data-shell="sidebar" class="sidebar"></aside>
+    <main id="main" class="page">
+      <h1 class="mb-6 text-[26px] leading-[1.5] sm:text-[30px]">تحقق أكاديمي جديد</h1>
+      <div id="stepper" class="mb-8"></div>
+      <section id="step-info">
+        <h2 class="mb-5 text-xl outline-none" tabindex="-1">من أين وإلى أين تنتقل؟</h2>
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div role="group" aria-labelledby="src-title" class="card min-w-0 space-y-5 p-6"><h3 id="src-title" class="flex items-center gap-2 text-lg"><i data-icon="globe" class="text-emerald-dark"></i>دراستك الحالية</h3><div id="source-university"></div><div id="source-program"></div></div>
+          <div role="group" aria-labelledby="dst-title" class="card min-w-0 space-y-5 p-6"><h3 id="dst-title" class="flex items-center gap-2 text-lg"><i data-icon="building-2" class="text-emerald-dark"></i>وجهتك</h3><div id="target-university"></div><div id="target-faculty"></div><div id="academic-year"></div></div>
+        </div>
+        <div class="mt-6 flex justify-end"><button type="button" id="to-upload" class="btn btn-primary w-full sm:w-auto">متابعة إلى رفع الكشف<i data-icon="arrow-left"></i></button></div>
+      </section>
+      <section id="step-upload" hidden>
+        <h2 class="mb-5 text-xl outline-none" tabindex="-1">كشف العلامات</h2>
+        <div class="card p-4 sm:p-6">
+          <div id="dropzone" class="dropzone"><input id="transcript-file" class="peer sr-only" type="file" accept="application/pdf,.pdf" aria-label="اختيار ملف كشف العلامات"><div id="dropzone-body" class="flex w-full flex-col items-center rounded-card peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-8 peer-focus-visible:outline-emerald" aria-live="polite"></div></div>
+          <p class="mt-4 flex items-start gap-2 text-sm text-ink-mid"><i data-icon="info" class="mt-1 !h-4 !w-4"></i><span>نقرأ المقررات من الملف ولا نحفظ الملف نفسه. يمكنك <a class="font-medium text-emerald-dark underline underline-offset-4" href="assets/demo/student-transcript.pdf" download>تنزيل كشف تجريبي</a>، أو <a class="font-medium text-emerald-dark underline underline-offset-4" href="confirm-courses.html">إدخال المقررات يدوياً</a>.</span></p>
+        </div>
+        <div class="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-between"><button type="button" id="to-info" class="btn btn-secondary"><i data-icon="arrow-right"></i>رجوع</button><button type="button" id="extract" class="btn btn-primary" disabled>استخراج المقررات</button></div>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/assessment.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

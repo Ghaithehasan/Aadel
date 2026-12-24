@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الملف الشخصي | عادل</title>
+  <meta name="description" content="عادل: مقارنة أكاديمية واضحة لمعادلة المقررات الجامعية.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="profile" data-nav="profile">
+  <a href="#main" class="btn btn-primary sr-only focus:not-sr-only focus:fixed focus:right-4 focus:top-4 focus:z-50">انتقل إلى المحتوى</a>
+  <div data-shell="topbar" class="topbar lg:hidden"></div>
+  <div class="shell">
+    <aside data-shell="sidebar" class="sidebar"></aside>
+    <main id="main" class="page">
+      <h1 class="mb-6 text-[26px] leading-[1.5] sm:text-[30px]">الملف الشخصي</h1>
+      <section class="card max-w-2xl p-6 sm:p-8" aria-label="بيانات الحساب">
+        <div class="mb-8 flex items-center gap-4"><span class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-navy text-xl font-semibold text-white" data-profile-initials aria-hidden="true"></span><h2 class="flex-1 text-xl" data-profile-name></h2><button type="button" id="profile-edit" class="btn btn-secondary"><i data-icon="pencil"></i>تعديل</button></div>
+        <form id="profile-form" class="space-y-5">
+          <div>
+            <label class="field-label" for="fullName">الاسم الكامل</label>
+            <input class="input  " id="fullName" name="fullName" type="text" autocomplete="name" placeholder="" aria-describedby="fullName-error">
+            <p class="field-error" id="fullName-error" hidden></p>
+          </div>
+          <div>
+            <label class="field-label" for="email">البريد الإلكتروني</label>
+            <input class="input  en text-right" id="email" name="email" type="email" autocomplete="email" placeholder="" aria-describedby="email-error">
+            <p class="field-error" id="email-error" hidden></p>
+          </div>
+          <div id="password-box" hidden>
+            <label class="field-label" for="currentPassword">كلمة المرور الحالية (لتغيير البريد)</label>
+            <input class="input  en text-right" id="currentPassword" name="currentPassword" type="password" autocomplete="current-password" placeholder="" aria-describedby="currentPassword-error">
+            <p class="field-error" id="currentPassword-error" hidden></p>
+          </div>
+          <div id="profile-actions" class="flex justify-end gap-3 pt-2" hidden><button type="button" id="profile-cancel" class="btn btn-secondary">إلغاء</button><button type="submit" class="btn btn-primary">حفظ التعديلات</button></div>
+        </form>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

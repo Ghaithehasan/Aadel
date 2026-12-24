@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import express, { type RequestHandler } from "express";
 import type pg from "pg";
 import { createNvidiaClient } from "./ai/nvidia-client.js";
@@ -55,6 +56,7 @@ export function createApp(pool: pg.Pool, config: Config, ai = createNvidiaClient
   );
   app.use("/api/assessments", noStore, requireSameOrigin, session.middleware, assessmentRoutes(assessments, limits));
   app.use("/api", catalogRoutes(createCatalogController(catalog)));
+  app.use(express.static(fileURLToPath(new URL("../frontend", import.meta.url)), { index: "dashboard.html" }));
   app.use(notFound);
   app.use(errorHandler);
 
