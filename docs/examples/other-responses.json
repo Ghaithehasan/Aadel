@@ -1,0 +1,328 @@
+{
+  "GET /api/health": {
+    "status": "ok",
+    "database": "connected"
+  },
+  "POST /api/auth/register": {
+    "student": {
+      "id": "e0ce4f9c-9263-4069-aa60-e7e2e2853e98",
+      "fullName": "Example Student",
+      "email": "student@example.com",
+      "createdAt": "2026-12-24T12:27:36.897Z"
+    }
+  },
+  "POST /api/auth/login": {
+    "student": {
+      "id": "e0ce4f9c-9263-4069-aa60-e7e2e2853e98",
+      "fullName": "Example Student",
+      "email": "student@example.com",
+      "createdAt": "2026-12-24T12:27:36.897Z"
+    }
+  },
+  "GET /api/auth/me": {
+    "student": {
+      "id": "e0ce4f9c-9263-4069-aa60-e7e2e2853e98",
+      "fullName": "Example Student",
+      "email": "student@example.com",
+      "createdAt": "2026-12-24T12:27:36.897Z"
+    }
+  },
+  "PATCH /api/auth/profile": {
+    "student": {
+      "id": "e0ce4f9c-9263-4069-aa60-e7e2e2853e98",
+      "fullName": "Example Student",
+      "email": "student@example.com",
+      "createdAt": "2026-12-24T12:27:36.897Z"
+    }
+  },
+  "GET /api/universities": {
+    "universities": [
+      {
+        "id": "DU",
+        "nameEn": "Damascus University",
+        "nameAr": "جامعة دمشق",
+        "countryCode": "SY",
+        "campus": "Damascus"
+      },
+      {
+        "id": "METU",
+        "nameEn": "Middle East Technical University",
+        "nameAr": "جامعة الشرق الأوسط التقنية",
+        "countryCode": "TR",
+        "campus": "Ankara"
+      }
+    ]
+  },
+  "GET /api/programs": {
+    "programs": [
+      {
+        "id": "DU-IE",
+        "universityId": "DU",
+        "nameEn": "Informatics Engineering",
+        "nameAr": "الهندسة المعلوماتية",
+        "facultyEn": "Faculty of Informatics Engineering",
+        "facultyAr": "كلية الهندسة المعلوماتية",
+        "degree": null,
+        "datasetId": "DU-IE-Y1-20261224"
+      },
+      {
+        "id": "571",
+        "universityId": "METU",
+        "nameEn": "Computer Engineering",
+        "nameAr": "هندسة الحاسوب",
+        "facultyEn": "Faculty of Engineering",
+        "facultyAr": "كلية الهندسة",
+        "degree": "BSc",
+        "datasetId": "METU-571-Y1-20261224-R2"
+      }
+    ]
+  },
+  "GET /api/courses?university=DU (first 2 of 12)": {
+    "courses": [
+      {
+        "courseId": "DU-Y1-S1-01",
+        "code": null,
+        "catalogCode": null,
+        "nameEn": "Mathematical Analysis I",
+        "nameAr": "تحليل 1",
+        "year": 1,
+        "semester": 1,
+        "localCredits": null,
+        "ects": null,
+        "universityId": "DU",
+        "programId": "DU-IE",
+        "datasetId": "DU-IE-Y1-20261224",
+        "topicCount": 25
+      },
+      {
+        "courseId": "DU-Y1-S1-02",
+        "code": null,
+        "catalogCode": null,
+        "nameEn": "General Algebra",
+        "nameAr": "جبر عام",
+        "year": 1,
+        "semester": 1,
+        "localCredits": null,
+        "ects": null,
+        "universityId": "DU",
+        "programId": "DU-IE",
+        "datasetId": "DU-IE-Y1-20261224",
+        "topicCount": 14
+      }
+    ]
+  },
+  "GET /api/assessments": {
+    "assessments": [
+      {
+        "id": "aabbb0c0-8000-4788-bcf8-8f30cfb5ac19",
+        "status": "DRAFT",
+        "source": "UPLOAD",
+        "filename": "student-transcript.pdf",
+        "createdAt": "2026-12-24T12:27:38.516Z",
+        "completedAt": null,
+        "rulesVersion": null,
+        "rowCount": 14,
+        "confirmedCourseCount": null,
+        "assignedCount": null,
+        "statusCounts": null
+      },
+      {
+        "id": "ce9c5f13-1804-400a-b795-288f0cfba2a8",
+        "status": "COMPLETED",
+        "source": "UPLOAD",
+        "filename": "student-transcript.pdf",
+        "createdAt": "2026-12-24T12:27:38.341Z",
+        "completedAt": "2026-12-24T12:27:38.365Z",
+        "rulesVersion": "aadel-rules-v1",
+        "rowCount": 14,
+        "confirmedCourseCount": 1,
+        "assignedCount": 1,
+        "statusCounts": {
+          "WEAK": 0,
+          "NO_MATCH": 11,
+          "CANDIDATE": 0,
+          "MISSING_INFO": 0,
+          "NEEDS_REVIEW": 1
+        }
+      },
+      {
+        "id": "eb99119d-6503-45f7-a1fa-6e3b6c7d66be",
+        "status": "COMPLETED",
+        "source": "UPLOAD",
+        "filename": "student-transcript.pdf",
+        "createdAt": "2026-12-24T12:27:38.146Z",
+        "completedAt": "2026-12-24T12:27:38.167Z",
+        "rulesVersion": "aadel-rules-v1",
+        "rowCount": 14,
+        "confirmedCourseCount": 12,
+        "assignedCount": 4,
+        "statusCounts": {
+          "WEAK": 2,
+          "NO_MATCH": 6,
+          "CANDIDATE": 0,
+          "MISSING_INFO": 0,
+          "NEEDS_REVIEW": 4
+        }
+      },
+      {
+        "id": "7c275656-35eb-4e86-b7e6-4c3e095cd1e1",
+        "status": "COMPLETED",
+        "source": "UPLOAD",
+        "filename": "student-transcript.pdf",
+        "createdAt": "2026-12-24T12:27:37.934Z",
+        "completedAt": "2026-12-24T12:27:37.955Z",
+        "rulesVersion": "aadel-rules-v1",
+        "rowCount": 14,
+        "confirmedCourseCount": 13,
+        "assignedCount": 5,
+        "statusCounts": {
+          "WEAK": 2,
+          "NO_MATCH": 5,
+          "CANDIDATE": 0,
+          "MISSING_INFO": 0,
+          "NEEDS_REVIEW": 5
+        }
+      },
+      {
+        "id": "1b6e9a28-81fa-47b1-8ef5-4193beb57333",
+        "status": "COMPLETED",
+        "source": "MANUAL",
+        "filename": null,
+        "createdAt": "2026-12-24T12:27:37.725Z",
+        "completedAt": "2026-12-24T12:27:37.747Z",
+        "rulesVersion": "aadel-rules-v1",
+        "rowCount": 14,
+        "confirmedCourseCount": 14,
+        "assignedCount": 5,
+        "statusCounts": {
+          "WEAK": 3,
+          "NO_MATCH": 4,
+          "CANDIDATE": 0,
+          "MISSING_INFO": 0,
+          "NEEDS_REVIEW": 5
+        }
+      },
+      {
+        "id": "5a4ecda2-e2ff-4b30-a186-ddc332972981",
+        "status": "COMPLETED",
+        "source": "UPLOAD",
+        "filename": "student-transcript.pdf",
+        "createdAt": "2026-12-24T12:27:37.404Z",
+        "completedAt": "2026-12-24T12:27:37.466Z",
+        "rulesVersion": "aadel-rules-v1",
+        "rowCount": 14,
+        "confirmedCourseCount": 14,
+        "assignedCount": 5,
+        "statusCounts": {
+          "WEAK": 3,
+          "NO_MATCH": 4,
+          "CANDIDATE": 0,
+          "MISSING_INFO": 0,
+          "NEEDS_REVIEW": 5
+        }
+      }
+    ]
+  },
+  "POST /api/assessments/manual (first row only)": {
+    "assessment": {
+      "id": "1b6e9a28-81fa-47b1-8ef5-4193beb57333",
+      "filename": null,
+      "extractedRows": [
+        {
+          "raw": null,
+          "code": "ENG102",
+          "grade": "BA",
+          "rowId": "r1",
+          "title": "English for Academic Purposes II",
+          "courseId": "METU-571-ENG102",
+          "labHours": 99,
+          "semester": 2,
+          "warnings": [],
+          "passBasis": "METU_GRADE_RULE",
+          "passStatus": "PASSED",
+          "lectureHours": 99,
+          "catalogTitleAr": "الإنجليزية للأغراض الأكاديمية 2",
+          "catalogTitleEn": "ENGLISH FOR ACADEMIC PURPOSES II"
+        }
+      ],
+      "confirmedRows": null,
+      "report": null,
+      "rulesVersion": null,
+      "createdAt": "2026-12-24T12:27:37.725Z",
+      "completedAt": null,
+      "status": "DRAFT",
+      "source": "MANUAL",
+      "datasets": {
+        "source": "METU-571-Y1-20261224-R2",
+        "target": "DU-IE-Y1-20261224",
+        "topics": "AADEL-TOPICS-Y1-20261224-R2",
+        "aliases": "AADEL-ALIASES-Y1-20261224-R2"
+      }
+    }
+  },
+  "POST /api/assessments/:id/analyze, 422 (first row only)": {
+    "error": {
+      "code": "NO_ELIGIBLE_COURSES",
+      "message": "No confirmed course is eligible for matching",
+      "details": {
+        "excludedRows": [
+          {
+            "rowId": "r1",
+            "code": "PHYS105",
+            "title": "General Physics I",
+            "grade": "BA",
+            "original": {
+              "code": "PHYS105",
+              "title": "General Physics I",
+              "grade": "BA"
+            },
+            "courseId": "METU-571-PHYS105",
+            "catalogTitleEn": "GENERAL PHYSICS I",
+            "catalogTitleAr": "الفيزياء العامة 1",
+            "semester": 1,
+            "rowSource": "TRANSCRIPT",
+            "confirmed": false,
+            "latestAttempt": false,
+            "passStatus": "PASSED",
+            "passBasis": "DEMO_FIXTURE",
+            "eligible": false,
+            "exclusionReasons": [
+              {
+                "code": "NOT_CONFIRMED",
+                "messageEn": "The student did not confirm this row",
+                "messageAr": "لم يؤكد الطالب هذا السطر"
+              }
+            ],
+            "warnings": []
+          }
+        ]
+      }
+    }
+  },
+  "POST /api/auth/login, 401": {
+    "error": {
+      "code": "INVALID_CREDENTIALS",
+      "message": "Invalid email or password"
+    }
+  },
+  "POST /api/auth/register, 400": {
+    "error": {
+      "code": "VALIDATION_ERROR",
+      "message": "Invalid request body",
+      "details": [
+        {
+          "field": "fullName",
+          "message": "Too small: expected string to have >=1 characters"
+        },
+        {
+          "field": "email",
+          "message": "Invalid email address"
+        },
+        {
+          "field": "password",
+          "message": "Too small: expected string to have >=8 characters"
+        }
+      ]
+    }
+  }
+}

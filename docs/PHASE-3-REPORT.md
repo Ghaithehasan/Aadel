@@ -1,5 +1,7 @@
 # AADEL Backend: Phase 3 Report
 
+> Later results: [FINAL-BACKEND-VERIFICATION.md](FINAL-BACKEND-VERIFICATION.md) adds rate limits, stricter PDF limits and tests for the PDF cases listed here as untested.
+
 The student backend workflow is complete on the development database: upload or manual entry, confirmation, matching, a saved report and history. No frontend was added and the app was not published.
 
 ## Endpoints added

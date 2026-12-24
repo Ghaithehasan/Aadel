@@ -124,7 +124,8 @@ function resolveAttempts(rows: ReviewedRow[], extracted: ExtractedRow[], source:
     }
 
     // METU Art. 28(4): only the most recent grade is valid, and transcript rows carry no dates.
-    if (transcriptNotPassed || attempts.some((row) => isNotPassed(row.grade))) {
+    // An unrecognized grade may be the most recent one too, so it also needs the order.
+    if (transcriptNotPassed || attempts.some((row) => row.passStatus !== "PASSED")) {
       const marked = attempts.filter((row) => row.latestAttempt);
       for (const row of eligible()) if (marked.length !== 1 || marked[0] !== row) exclude(row, "ATTEMPT_ORDER_UNKNOWN");
     }

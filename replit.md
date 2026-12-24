@@ -5,7 +5,8 @@ Academic course equivalency platform (university Buildthon). Express + TypeScrip
 ## Run
 - Workflow "Start application" runs `npm run dev` on port 8000.
 - `npm run db:migrate`, `npm run db:seed`, `npm test`, `npm run build && npm start`.
-- Details: `docs/PHASE-1-REPORT.md`, `docs/PHASE-2-REPORT.md`, `docs/PHASE-3-REPORT.md`. Frontend contract: `docs/API-Contract.md`.
+- Details: `docs/PHASE-1-REPORT.md`, `docs/PHASE-2-REPORT.md`, `docs/PHASE-3-REPORT.md`. Final audit: `docs/FINAL-BACKEND-VERIFICATION.md`. Frontend contract: `docs/API-Contract.md` (a test keeps it in step with the code).
+- `npm run verify:journey` runs the full student journey against the production build.
 
 ## Constraints from the user
 - Backend only: no frontend, HTML, CSS or UI. The frontend is developed separately.

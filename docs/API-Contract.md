@@ -1,12 +1,21 @@
 # AADEL API Contract
 
-JSON API for the student frontend. Example values below come from real responses; long ones are shortened with `…`.
+JSON API for the student frontend. Examples come from real responses with synthetic data; long ones are shortened.
+
+Complete responses generated from the running backend:
+
+- [examples/other-responses.json](examples/other-responses.json): authentication, catalog, manual entry, history and errors
+- [examples/upload-response.json](examples/upload-response.json)
+- [examples/analyze-response.json](examples/analyze-response.json) (also the shape of a completed `GET /api/assessments/:id`)
+
+A test checks that every error code and every field in these files appears in this document.
 
 ## Basics
 
 - Use relative URLs (`/api/...`) from the same origin as the API.
 - Sign-in uses the cookie `aadel.sid` (HttpOnly, Secure over HTTPS, 7 days). Browsers send it automatically on same-origin requests; JavaScript cannot read it.
 - JSON requests need `Content-Type: application/json`. Limits: 16 KB for `/api/auth`, 256 KB for `/api/assessments`.
+- Response fields are always present unless marked optional; a missing value is `null` or an empty list.
 - Dates are ISO 8601 UTC. IDs are UUIDs. Object key order is not guaranteed.
 
 ### Cross-site protection
@@ -15,6 +24,16 @@ JSON API for the student frontend. Example values below come from real responses
 
 - CORS is not enabled. Serve the frontend from the API's origin, or proxy `/api` through the frontend's server.
 - A development proxy should keep the original `Host` header (in Vite, leave `changeOrigin` off).
+
+### Rate limits
+
+| Request | Limit |
+|---|---|
+| `POST /api/auth/login` | 10 failed attempts per visitor and email, and 100 per visitor, in 15 minutes. Successful sign-ins do not count |
+| `POST /api/auth/register` | 100 per visitor per hour |
+| `POST /api/assessments/upload` | 60 per student in 15 minutes |
+
+Over the limit: `429 RATE_LIMITED` with a `Retry-After` header and `details.retryAfterSeconds`. A visitor is one IPv4 address or one IPv6 network.
 
 ### Errors
 
@@ -26,7 +45,7 @@ JSON API for the student frontend. Example values below come from real responses
 
 | Status | Codes |
 |---|---|
-| 400 | `VALIDATION_ERROR`, `INVALID_JSON`, `INVALID_ROW_IDS`, `FILE_REQUIRED`, `EMPTY_FILE`, `INVALID_UPLOAD` |
+| 400 | `VALIDATION_ERROR`, `INVALID_JSON`, `INVALID_ROW_IDS`, `FILE_REQUIRED`, `EMPTY_FILE`, `INVALID_UPLOAD`, `BAD_REQUEST` (malformed URL or request) |
 | 401 | `UNAUTHORIZED`, `INVALID_CREDENTIALS` |
 | 403 | `CROSS_SITE_REQUEST`, `PASSWORD_CONFIRMATION_REQUIRED` |
 | 404 | `NOT_FOUND`, `ASSESSMENT_NOT_FOUND` (also for another student's assessment) |
@@ -34,26 +53,31 @@ JSON API for the student frontend. Example values below come from real responses
 | 413 | `PAYLOAD_TOO_LARGE`, `FILE_TOO_LARGE` |
 | 415 | `UNSUPPORTED_FILE_TYPE` |
 | 422 | `NO_ELIGIBLE_COURSES`, `PDF_UNREADABLE`, `PDF_ENCRYPTED`, `PDF_NO_TEXT`, `PDF_TOO_MANY_PAGES`, `TRANSCRIPT_FORMAT_UNSUPPORTED`, `NO_COURSE_ROWS`, `TOO_MANY_ROWS` |
+| 429 | `RATE_LIMITED` |
 | 500 / 503 | `INTERNAL_ERROR` / `DATABASE_UNAVAILABLE`, `CATALOG_UNAVAILABLE` |
 
 ## Endpoints
 
-| Method and path | Sign-in | Success |
-|---|---|---|
-| `GET /api/health` | No | 200 `{ status, database }` |
-| `POST /api/auth/register` | No | 201 `{ student }`, signs in |
-| `POST /api/auth/login` | No | 200 `{ student }` |
-| `POST /api/auth/logout` | Yes | 204, no body |
-| `GET /api/auth/me` | Yes | 200 `{ student }` |
-| `PATCH /api/auth/profile` | Yes | 200 `{ student }` |
-| `GET /api/universities` | No | 200 `{ universities }` |
-| `GET /api/programs?university=` | No | 200 `{ programs }` |
-| `GET /api/courses?university=&program=` | No | 200 `{ courses }` |
-| `POST /api/assessments/upload` | Yes | 201 `{ assessment }` |
-| `POST /api/assessments/manual` | Yes | 201 `{ assessment }` |
-| `POST /api/assessments/:id/analyze` | Yes | 200 `{ assessment }` |
-| `GET /api/assessments` | Yes | 200 `{ assessments }`, newest first |
-| `GET /api/assessments/:id` | Yes | 200 `{ assessment }` |
+Any endpoint can also return `500 INTERNAL_ERROR`. Endpoints that need sign-in return `401 UNAUTHORIZED` without a valid session. `POST` and `PATCH` can return `403 CROSS_SITE_REQUEST`. JSON bodies can return `400 VALIDATION_ERROR`, `400 INVALID_JSON` and `413 PAYLOAD_TOO_LARGE`.
+
+| Method and path | Sign-in | Success | Other errors |
+|---|---|---|---|
+| `GET /api/health` | No | 200 `{ status, database }` | 503 `DATABASE_UNAVAILABLE` |
+| `POST /api/auth/register` | No | 201 `{ student }`, signs in | 409 `EMAIL_TAKEN`, 429 |
+| `POST /api/auth/login` | No | 200 `{ student }` | 401 `INVALID_CREDENTIALS`, 429 |
+| `POST /api/auth/logout` | Yes | 204, no body | |
+| `GET /api/auth/me` | Yes | 200 `{ student }` | |
+| `PATCH /api/auth/profile` | Yes | 200 `{ student }` | 403 `PASSWORD_CONFIRMATION_REQUIRED`, 409 `EMAIL_TAKEN` |
+| `GET /api/universities` | No | 200 `{ universities }` | 400 `VALIDATION_ERROR` for any parameter |
+| `GET /api/programs?university=` | No | 200 `{ programs }` | 400 `VALIDATION_ERROR` for unknown or repeated parameters |
+| `GET /api/courses?university=&program=` | No | 200 `{ courses }` | Same |
+| `POST /api/assessments/upload` | Yes | 201 `{ assessment }` | 400, 413, 415 and 422 file errors, 429, 503 `CATALOG_UNAVAILABLE` |
+| `POST /api/assessments/manual` | Yes | 201 `{ assessment }` | 503 `CATALOG_UNAVAILABLE` |
+| `POST /api/assessments/:id/analyze` | Yes | 200 `{ assessment }` | 400 `INVALID_ROW_IDS`, 404 `ASSESSMENT_NOT_FOUND`, 409 `ASSESSMENT_COMPLETED` or `DATASET_CHANGED`, 422 `NO_ELIGIBLE_COURSES`, 503 `CATALOG_UNAVAILABLE` |
+| `GET /api/assessments` | Yes | 200 `{ assessments }`, newest first | |
+| `GET /api/assessments/:id` | Yes | 200 `{ assessment }` | 404 `ASSESSMENT_NOT_FOUND` |
+
+Filters are optional. An unknown university or program returns an empty list.
 
 ### Authentication
 
@@ -75,7 +99,7 @@ JSON API for the student frontend. Example values below come from real responses
 { "courses": [{ "courseId": "DU-Y1-S1-01", "code": null, "catalogCode": null, "nameEn": "Mathematical Analysis I", "nameAr": "تحليل 1", "year": 1, "semester": 1, "localCredits": null, "ects": null, "universityId": "DU", "programId": "DU-IE", "datasetId": "DU-IE-Y1-20261224", "topicCount": 25 }] }
 ```
 
-Damascus courses have no `code`; use `courseId`.
+Damascus courses have no `code`; use `courseId`. In courses, `code`, `catalogCode`, `localCredits` and `ects` may be `null`; in programs, `degree` may be `null`.
 
 ## Assessment lifecycle
 
@@ -145,7 +169,7 @@ Response (one of 14 rows; full file: [examples/upload-response.json](examples/up
 | `declaredPassed` | boolean, optional | The student states they passed. Used only when the grade is unrecognized or empty |
 | `latestAttempt` | boolean, optional | Marks the most recent attempt of a repeated course |
 
-Draft rows left out are treated as not confirmed. The frontend should show `latestAttempt` when a course has both passed and not-passed rows, and `declaredPassed` when `passStatus` is `UNKNOWN` (it has no effect on `I` or `P`).
+Draft rows left out are treated as not confirmed. Show `latestAttempt` when rows with the `REPEATED_COURSE` warning share a `courseId` and at least one is not `PASSED`; without it none of them counts. Show `declaredPassed` when `passStatus` is `UNKNOWN` (it has no effect on the grades `I` and `P`). Sending either in other cases is harmless: the backend decides eligibility.
 
 If no row is eligible: `422 NO_ELIGIBLE_COURSES`, with every row and its reasons in `details.excludedRows`.
 
@@ -188,6 +212,10 @@ The response is the completed assessment. Full example: [examples/analyze-respon
 | `warnings[]` | `{ code: "MISSING_IMPORTANCE", topicIds }` when a topic was weighted by default |
 
 A comparison (`assigned`, `bestComparison`, `alternatives[]`) has `sourceCourseId`, `sourceCode`, `coveragePct`, `matchedWeight`, `totalWeight`, `status`, `matchedTopics[]` and `missingTopics[]`. A topic has `topicId`, `nameEn`, `nameAr`, `importance`, `targetEvidence[]` and, when matched, `sourceEvidence[]`. Evidence has `source_id`, optional `locator`, `pages`, `lecture`, and `source` (`label`, `url`, `term`, …; `url` may be `null`).
+
+Excluded evidence (`excludedTargetEvidence[]`, and `excludedEvidence[]` on a confirmed course) has `topicId`, `nameEn`, `nameAr`, `importance`, `matchingPolicy` (`review_only` or `planned_overview_only`: why it did not count) and `evidence[]`. `importance` is `CORE`, `SUPPORTING`, `INTRODUCTORY` or `null`; it is always `null` on METU topics.
+
+Conflict note `kind`: `MATERIAL_CONFLICT`, `MATERIAL_ERROR`, `CONTENT_CONFLICT` or `OUTCOME_CONFLICT`.
 
 | Reason code | Meaning |
 |---|---|

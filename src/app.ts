@@ -5,7 +5,9 @@ import { createAssessmentController } from "./controllers/assessment.controller.
 import { createAuthController } from "./controllers/auth.controller.js";
 import { createCatalogController } from "./controllers/catalog.controller.js";
 import { createHealthController } from "./controllers/health.controller.js";
+import { trustProxy } from "./middleware/client-address.js";
 import { errorHandler, notFound } from "./middleware/error-handler.js";
+import { createRateLimits } from "./middleware/rate-limits.js";
 import { requireSameOrigin } from "./middleware/same-origin.js";
 import { createSession } from "./middleware/session.js";
 import { createAssessmentRepository } from "./repositories/assessment.repository.js";
@@ -27,6 +29,7 @@ const noStore: RequestHandler = (_req, res, next) => {
 export function createApp(pool: pg.Pool, config: Config) {
   const app = express();
   const session = createSession(pool, config);
+  const limits = createRateLimits();
   const catalog = createCatalogRepository(pool);
   const auth = createAuthController(createAuthService(createStudentRepository(pool)), config);
   const assessments = createAssessmentController(
@@ -34,7 +37,7 @@ export function createApp(pool: pg.Pool, config: Config) {
   );
 
   app.disable("x-powered-by");
-  app.set("trust proxy", 1); // Replit terminates HTTPS at its proxy.
+  app.set("trust proxy", trustProxy);
 
   app.get("/api/health", createHealthController(pool));
   app.use(
@@ -43,9 +46,9 @@ export function createApp(pool: pg.Pool, config: Config) {
     requireSameOrigin,
     express.json({ limit: "16kb" }),
     session.middleware,
-    authRoutes(auth),
+    authRoutes(auth, limits),
   );
-  app.use("/api/assessments", noStore, requireSameOrigin, session.middleware, assessmentRoutes(assessments));
+  app.use("/api/assessments", noStore, requireSameOrigin, session.middleware, assessmentRoutes(assessments, limits));
   app.use("/api", catalogRoutes(createCatalogController(catalog)));
   app.use(notFound);
   app.use(errorHandler);
