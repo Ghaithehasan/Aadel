@@ -32,6 +32,7 @@ A test checks that every error code and every field in these files appears in th
 | `POST /api/auth/login` | 10 failed attempts per visitor and email, and 100 per visitor, in 15 minutes. Successful sign-ins do not count |
 | `POST /api/auth/register` | 100 per visitor per hour |
 | `POST /api/assessments/upload` | 60 per student in 15 minutes |
+| `GET /api/assessments/:id/ai-insights` | 60 per student in 15 minutes |
 
 Over the limit: `429 RATE_LIMITED` with a `Retry-After` header and `details.retryAfterSeconds`. A visitor is one IPv4 address or one IPv6 network.
 
@@ -49,7 +50,7 @@ Over the limit: `429 RATE_LIMITED` with a `Retry-After` header and `details.retr
 | 401 | `UNAUTHORIZED`, `INVALID_CREDENTIALS` |
 | 403 | `CROSS_SITE_REQUEST`, `PASSWORD_CONFIRMATION_REQUIRED` |
 | 404 | `NOT_FOUND`, `ASSESSMENT_NOT_FOUND` (also for another student's assessment) |
-| 409 | `EMAIL_TAKEN`, `ASSESSMENT_COMPLETED`, `DATASET_CHANGED` |
+| 409 | `EMAIL_TAKEN`, `ASSESSMENT_COMPLETED`, `ASSESSMENT_NOT_COMPLETED`, `DATASET_CHANGED` |
 | 413 | `PAYLOAD_TOO_LARGE`, `FILE_TOO_LARGE` |
 | 415 | `UNSUPPORTED_FILE_TYPE` |
 | 422 | `NO_ELIGIBLE_COURSES`, `PDF_UNREADABLE`, `PDF_ENCRYPTED`, `PDF_NO_TEXT`, `PDF_TOO_MANY_PAGES`, `TRANSCRIPT_FORMAT_UNSUPPORTED`, `NO_COURSE_ROWS`, `TOO_MANY_ROWS` |
@@ -76,6 +77,7 @@ Any endpoint can also return `500 INTERNAL_ERROR`. Endpoints that need sign-in r
 | `POST /api/assessments/:id/analyze` | Yes | 200 `{ assessment }` | 400 `INVALID_ROW_IDS`, 404 `ASSESSMENT_NOT_FOUND`, 409 `ASSESSMENT_COMPLETED` or `DATASET_CHANGED`, 422 `NO_ELIGIBLE_COURSES`, 503 `CATALOG_UNAVAILABLE` |
 | `GET /api/assessments` | Yes | 200 `{ assessments }`, newest first | |
 | `GET /api/assessments/:id` | Yes | 200 `{ assessment }` | 404 `ASSESSMENT_NOT_FOUND` |
+| `GET /api/assessments/:id/ai-insights` | Yes | 200 `{ insights }` | 404 `ASSESSMENT_NOT_FOUND`, 409 `ASSESSMENT_NOT_COMPLETED`, 429 |
 
 Filters are optional. An unknown university or program returns an empty list.
 
@@ -175,7 +177,7 @@ If no row is eligible: `422 NO_ELIGIBLE_COURSES`, with every row and its reasons
 
 Exclusion codes: `NOT_CONFIRMED`, `UNRESOLVED_COURSE`, `CODE_TITLE_CONFLICT`, `FAILED_GRADE`, `UNFINISHED_GRADE`, `PASS_NOT_ESTABLISHED`, `TRANSCRIPT_SHOWS_NOT_PASSED`, `ATTEMPT_ORDER_UNKNOWN`, `DUPLICATE_ATTEMPT`.
 
-The response is the completed assessment. Full example: [examples/analyze-response.json](examples/analyze-response.json) (about 570 KB, because every topic carries its evidence).
+The response is the completed assessment. Full example: [examples/analyze-response.json](examples/analyze-response.json) (about 590 KB, because every topic carries its evidence).
 
 #### `confirmedRows[]` and `report.excludedRows[]`
 
@@ -239,3 +241,35 @@ For drafts, `completedAt`, `rulesVersion`, `confirmedCourseCount`, `assignedCoun
 ### GET /api/assessments/:id
 
 Returns the stored draft or completed assessment in the shapes above. Reports are never recalculated.
+
+### GET /api/assessments/:id/ai-insights
+
+Optional Arabic explanations and advice for a completed assessment. It can take up to about 8 seconds the first time, so request it separately, after the report is on screen. It never changes the report.
+
+Problems at the AI provider are not errors here: the answer is still `200`, with texts written by the backend itself. Real response: [examples/other-responses.json](examples/other-responses.json).
+
+| Field | Meaning |
+|---|---|
+| `source` | `NVIDIA_AI`, or `LOCAL_FALLBACK` when the AI was unavailable or its answer was refused |
+| `model`, `promptVersion`, `generatedAt` | How and when the AI texts were made; `null` for `LOCAL_FALLBACK` |
+| `assessmentId`, `disclaimerAr` | Same as in the report. Show the disclaimer |
+| `summaryAr` | Summary of the overall result |
+| `nextStepsAr[]` | 1 to 6 recommended next steps |
+| `courses[]` | One entry per card with status `NEEDS_REVIEW` or `CANDIDATE`, in card order. May be empty |
+
+Each entry of `courses[]` has `targetId`, `targetNameAr`, `status`, `sourceCode`, `coveragePct` and `missingCoreTopics[]`, all copied from the report card, plus `explanationAr` (why it was proposed and needs review) and `topicAdviceAr` (what to do about the missing topics).
+
+AI texts are stored after the first success, so later requests are quick and identical. Local texts are not stored: the next request tries the AI again.
+
+#### Report section: التحليل الذكي والتوصيات الأكاديمية
+
+1. Render the whole report first. Then request the insights, with a loading state inside this section only.
+2. Show `summaryAr`, then `nextStepsAr` as a list, then each course with its `missingCoreTopics`, `explanationAr` and `topicAdviceAr`.
+3. Show the source. Suggested labels: `NVIDIA_AI` "أُنشئ هذا التحليل بالذكاء الاصطناعي", `LOCAL_FALLBACK` "تحليل محلي من نتائج المطابقة".
+4. If the request itself fails (network, `429`, `500`), hide the section or offer a retry. The cards still have `explanationAr` and `missingCoreTopics`.
+5. Render every text as plain text, never as HTML. Request it once per opened report; do not poll.
+
+```js
+const response = await fetch(`/api/assessments/${id}/ai-insights`);
+const insights = response.ok ? (await response.json()).insights : null;
+```

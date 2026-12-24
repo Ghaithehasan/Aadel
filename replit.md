@@ -6,10 +6,11 @@ Academic course equivalency platform (university Buildthon). Express + TypeScrip
 - Workflow "Start application" runs `npm run dev` on port 8000.
 - `npm run db:migrate`, `npm run db:seed`, `npm test`, `npm run build && npm start`.
 - Details: `docs/PHASE-1-REPORT.md`, `docs/PHASE-2-REPORT.md`, `docs/PHASE-3-REPORT.md`. Final audit: `docs/FINAL-BACKEND-VERIFICATION.md`. Frontend contract: `docs/API-Contract.md` (a test keeps it in step with the code).
+- AI insights (optional, NVIDIA): `docs/AI-INTEGRATION-REPORT.md`. Needs the secret `NVIDIA_API_KEY`; without it the backend answers with local Arabic texts. Bump `PROMPT_VERSION` when the prompt, context or validation changes.
 - `npm run verify:journey` runs the full student journey against the production build.
 
 ## Constraints from the user
 - Backend only: no frontend, HTML, CSS or UI. The frontend is developed separately.
-- `001-aadel.sql` (root, read by `seed.mjs`) is the schema authority; do not redesign the database.
+- `001-aadel.sql` (root, read by `seed.mjs`) is the schema authority; do not redesign the database. `002-ai-insights.sql` only adds the AI cache table.
 - Do not generate or modify academic data in `knowledge-base/`; only METU and Damascus are operational.
 - Reuse `seed.mjs` and `engine/match.mjs` without rewriting them; `docs/Matching-Engine.md` is the matching contract.

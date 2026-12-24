@@ -3,6 +3,7 @@ import { AppError } from "../errors.js";
 import { safeFilename } from "../middleware/upload.js";
 import { analyzeSchema, assessmentId, manualSchema } from "../schemas/assessment.schemas.js";
 import type { AssessmentService } from "../services/assessment.service.js";
+import type { InsightsService } from "../services/insights.service.js";
 
 function idFrom(req: Request): string {
   const result = assessmentId.safeParse(req.params.id);
@@ -10,7 +11,7 @@ function idFrom(req: Request): string {
   return result.data;
 }
 
-export function createAssessmentController(assessments: AssessmentService) {
+export function createAssessmentController(assessments: AssessmentService, insights: InsightsService) {
   const upload: RequestHandler = async (req, res) => {
     const { originalname, buffer } = req.file!;
     const assessment = await assessments.createFromPdf(req.session.studentId!, safeFilename(originalname), new Uint8Array(buffer));
@@ -35,7 +36,11 @@ export function createAssessmentController(assessments: AssessmentService) {
     res.json({ assessment: await assessments.get(req.session.studentId!, idFrom(req)) });
   };
 
-  return { upload, manual, analyze, list, get };
+  const aiInsights: RequestHandler = async (req, res) => {
+    res.json({ insights: await insights.get(req.session.studentId!, idFrom(req)) });
+  };
+
+  return { upload, manual, analyze, list, get, aiInsights };
 }
 
 export type AssessmentController = ReturnType<typeof createAssessmentController>;

@@ -129,6 +129,22 @@ try {
   assert.ok(!JSON.stringify(row).includes("%PDF"));
   passed("PostgreSQL holds the original rows, confirmed rows, report, versions and owner, and no PDF");
 
+  // AI insights: optional, so either source is fine, but the report must not change
+  const askInsights = async () => {
+    const start = performance.now();
+    const result = ok(await call(`/api/assessments/${draft.id}/ai-insights`, { cookie: a }));
+    return { result, ms: Math.round(performance.now() - start) };
+  };
+  const insights = await askInsights();
+  const { source: insightsSource, courses: insightCourses } = insights.result.insights;
+  assert.ok(["NVIDIA_AI", "LOCAL_FALLBACK"].includes(insightsSource));
+  assert.deepEqual(Object.fromEntries(insightCourses.map((c) => [c.targetId.slice(6), `${c.sourceCode} ${c.coveragePct}`])), EXPECTED);
+  const again = await askInsights();
+  if (insightsSource === "NVIDIA_AI") assert.deepEqual(again.result, insights.result);
+  ok(await call(`/api/assessments/${draft.id}/ai-insights`, { cookie: b }), 404);
+  assert.deepEqual(ok(await call(`/api/assessments/${draft.id}`, { cookie: a })), analyzed.json);
+  passed(`AI insights: ${insightsSource} in ${insights.ms} ms, again in ${again.ms} ms, report unchanged`);
+
   // Manual entry, with different hours and row order
   const typed = [...draft.extractedRows].reverse().map((r) => ({ code: r.code, title: r.title, grade: r.grade, lectureHours: 99, labHours: 99 }));
   const manual = ok(await call("/api/assessments/manual", { cookie: a, body: { rows: typed } }), 201);
@@ -234,6 +250,7 @@ try {
       "GET /api/programs": ok(await call("/api/programs")),
       "GET /api/courses?university=DU (first 2 of 12)": { courses: targetCourses.slice(0, 2) },
       "GET /api/assessments": history.json,
+      "GET /api/assessments/:id/ai-insights": insights.result,
       "POST /api/assessments/manual (first row only)": { assessment: { ...manual.assessment, extractedRows: manual.assessment.extractedRows.slice(0, 1) } },
       "POST /api/assessments/:id/analyze, 422 (first row only)": { error: { ...rejected.json.error, details: { excludedRows: rejected.json.error.details.excludedRows.slice(0, 1) } } },
       "POST /api/auth/login, 401": (await call("/api/auth/login", { body: { ...studentA, password: "wrong-password" } })).json,

@@ -12,5 +12,6 @@ export function assessmentRoutes(controller: AssessmentController, limits: RateL
   router.post("/:id/analyze", json({ limit: "256kb" }), controller.analyze);
   router.get("/", controller.list);
   router.get("/:id", controller.get);
+  router.get("/:id/ai-insights", limits.insights, controller.aiInsights);
   return router;
 }

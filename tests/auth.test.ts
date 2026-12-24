@@ -76,7 +76,7 @@ describe("AADEL Phase 1", () => {
     );
     assert.deepEqual(
       rows.map((row) => `${row.table_name}:${row.table_type}`),
-      ["assessments:BASE TABLE", "course_topics:VIEW", "courses:VIEW", "datasets:BASE TABLE",
+      ["ai_insights:BASE TABLE", "assessments:BASE TABLE", "course_topics:VIEW", "courses:VIEW", "datasets:BASE TABLE",
         "sessions:BASE TABLE", "sources:VIEW", "students:BASE TABLE"],
     );
   });

@@ -1,5 +1,6 @@
 import express, { type RequestHandler } from "express";
 import type pg from "pg";
+import { createNvidiaClient } from "./ai/nvidia-client.js";
 import type { Config } from "./config.js";
 import { createAssessmentController } from "./controllers/assessment.controller.js";
 import { createAuthController } from "./controllers/auth.controller.js";
@@ -12,12 +13,14 @@ import { requireSameOrigin } from "./middleware/same-origin.js";
 import { createSession } from "./middleware/session.js";
 import { createAssessmentRepository } from "./repositories/assessment.repository.js";
 import { createCatalogRepository } from "./repositories/catalog.repository.js";
+import { createInsightsRepository } from "./repositories/insights.repository.js";
 import { createStudentRepository } from "./repositories/student.repository.js";
 import { assessmentRoutes } from "./routes/assessment.routes.js";
 import { authRoutes } from "./routes/auth.routes.js";
 import { catalogRoutes } from "./routes/catalog.routes.js";
 import { createAssessmentService } from "./services/assessment.service.js";
 import { createAuthService } from "./services/auth.service.js";
+import { createInsightsService } from "./services/insights.service.js";
 import { createMatchingService } from "./services/matching.service.js";
 import { createReportService } from "./services/report.service.js";
 
@@ -26,14 +29,16 @@ const noStore: RequestHandler = (_req, res, next) => {
   next();
 };
 
-export function createApp(pool: pg.Pool, config: Config) {
+export function createApp(pool: pg.Pool, config: Config, ai = createNvidiaClient(config.NVIDIA_API_KEY)) {
   const app = express();
   const session = createSession(pool, config);
   const limits = createRateLimits();
   const catalog = createCatalogRepository(pool);
   const auth = createAuthController(createAuthService(createStudentRepository(pool)), config);
+  const assessmentRepository = createAssessmentRepository(pool);
   const assessments = createAssessmentController(
-    createAssessmentService(createAssessmentRepository(pool), catalog, createReportService(catalog, createMatchingService(catalog))),
+    createAssessmentService(assessmentRepository, catalog, createReportService(catalog, createMatchingService(catalog))),
+    createInsightsService(assessmentRepository, createInsightsRepository(pool), ai),
   );
 
   app.disable("x-powered-by");

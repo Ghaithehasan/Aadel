@@ -35,6 +35,7 @@ export function createRateLimits() {
     ],
     register: limiter({ windowMs: 60 * MINUTE, limit: 100, key: visitor }),
     upload: limiter({ windowMs: 15 * MINUTE, limit: 60, key: (req) => req.session.studentId! }),
+    insights: limiter({ windowMs: 15 * MINUTE, limit: 60, key: (req) => req.session.studentId! }),
   };
 }
 
