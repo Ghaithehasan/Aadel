@@ -16,14 +16,33 @@
     <main id="main" class="page">
       <h1 class="mb-6 text-[26px] leading-[1.5] sm:text-[30px]">تأكيد المقررات</h1>
       <div id="stepper" class="mb-8"></div>
-      <p id="confirm-intro" class="mb-6 max-w-2xl text-ink-mid">راجع المقررات المستخرجة وصحّح أي خطأ قبل المطابقة. تدخل المقررات الناجحة فقط في المقارنة.</p>
-      <dl class="card mb-6 grid grid-cols-3 divide-x divide-x-reverse divide-line">
-        <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">مستخرجة</dt><dd class="num text-right text-3xl font-bold text-navy" id="count-extracted">0</dd></div>
-        <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">مؤكدة</dt><dd class="num text-right text-3xl font-bold text-emerald-dark" id="count-confirmed">0</dd></div>
-        <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">تحتاج إلى تصحيح</dt><dd class="num text-right text-3xl font-bold text-warning-ink" id="count-fix">0</dd></div>
-      </dl>
-      <div class="card overflow-hidden"><div id="courses"></div><div class="border-t border-line p-3"><button type="button" id="add-course" class="btn btn-quiet"><i data-icon="plus"></i>إضافة مقرر</button></div></div>
-      <div class="mt-6 flex flex-col-reverse items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between"><a class="btn btn-secondary" href="new-assessment.html#upload"><i data-icon="arrow-right"></i>رجوع</a><p id="blocked" class="text-sm text-warning-ink sm:mr-auto" role="status"></p><button type="button" id="start-matching" class="btn btn-primary">تأكيد المقررات وبدء المطابقة</button></div>
+      <div id="transcript" hidden>
+        <div class="mb-6 flex gap-4 rounded-card border border-line bg-surface p-5">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-field bg-navy-mist text-navy"><i data-icon="lock-keyhole"></i></span>
+          <div><p class="font-semibold text-navy">تم استخراج المقررات من كشف العلامات المرفق.</p><p class="mt-1 leading-7 text-ink-mid">حرصاً على سلامة التقييم، لا يمكن تعديل بيانات الكشف. في حال وجود خطأ، يرجى إعادة رفع الكشف الصحيح.</p><p class="mt-2 flex items-center gap-2 text-sm text-ink-mid"><i data-icon="file-text" class="!h-4 !w-4"></i><span class="en min-w-0 truncate" id="transcript-file-name"></span></p></div>
+        </div>
+        <dl class="card mb-6 grid grid-cols-3 divide-x divide-x-reverse divide-line">
+          <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">مستخرجة</dt><dd class="num text-right text-3xl font-bold text-navy" id="t-extracted">0</dd></div>
+          <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">مؤهلة للمقارنة</dt><dd class="num text-right text-3xl font-bold text-emerald-dark" id="t-eligible">0</dd></div>
+          <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">لا تدخل في المقارنة</dt><dd class="num text-right text-3xl font-bold text-warning-ink" id="t-excluded">0</dd></div>
+        </dl>
+        <div class="card overflow-hidden" id="transcript-rows"></div>
+        <label class="card mt-6 flex cursor-pointer items-center gap-3 p-5 font-medium"><input type="checkbox" id="transcript-agree" class="h-5 w-5 shrink-0 accent-emerald-dark" autocomplete="off"><span>أؤكد أن البيانات المستخرجة مطابقة لكشف العلامات المرفق.</span></label>
+        <div class="mt-6 flex flex-col-reverse items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between"><a class="btn btn-secondary" href="new-assessment.html#upload"><i data-icon="refresh-cw"></i>إعادة رفع كشف العلامات</a><p id="transcript-blocked" class="text-sm text-warning-ink sm:mr-auto" role="status"></p><button type="button" id="confirm-transcript" class="btn btn-primary" disabled>تأكيد صحة البيانات والمتابعة</button></div>
+      </div>
+      <div id="manual" hidden>
+              <div class="mb-6 flex gap-4 rounded-card border border-line bg-warning-mist p-5 text-warning-ink">
+            <i data-icon="triangle-alert"></i>
+            <div><p class="font-semibold">إدخال يدوي غير موثق</p><p class="mt-1 leading-7">أضف مقررات السنة الأولى التي نجحت فيها في METU. تظهر في التقرير على أنها بيانات أدخلها الطالب ولم توثَّق بكشف علامات.</p></div>
+          </div>
+        <dl class="card mb-6 grid grid-cols-3 divide-x divide-x-reverse divide-line">
+          <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">مدخلة</dt><dd class="num text-right text-3xl font-bold text-navy" id="count-extracted">0</dd></div>
+          <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">مكتملة</dt><dd class="num text-right text-3xl font-bold text-emerald-dark" id="count-confirmed">0</dd></div>
+          <div class="p-4 sm:px-6"><dt class="text-sm text-ink-mid">تحتاج إلى تصحيح</dt><dd class="num text-right text-3xl font-bold text-warning-ink" id="count-fix">0</dd></div>
+        </dl>
+        <div class="card overflow-hidden"><div id="courses"></div><div class="border-t border-line p-3"><button type="button" id="add-course" class="btn btn-quiet"><i data-icon="plus"></i>إضافة مقرر</button></div></div>
+        <div class="mt-6 flex flex-col-reverse items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between"><a class="btn btn-secondary" href="new-assessment.html#upload"><i data-icon="arrow-right"></i>رجوع</a><p id="blocked" class="text-sm text-warning-ink sm:mr-auto" role="status"></p><button type="button" id="start-matching" class="btn btn-primary">تأكيد المقررات وبدء المطابقة</button></div>
+      </div>
     </main>
   </div>
   <dialog id="course-dialog" class="modal" aria-labelledby="course-dialog-title"><form id="course-form" class="space-y-5"><h2 id="course-dialog-title" class="text-xl">تعديل المقرر</h2>

@@ -9,6 +9,7 @@ import { loadConfig } from "../src/config.js";
 import { createPool } from "../src/db/pool.js";
 import { createCatalogRepository } from "../src/repositories/catalog.repository.js";
 import { createMatchingService } from "../src/services/matching.service.js";
+import { recommendPlacement } from "../src/services/placement.service.js";
 import { HEADER, makePdf, makeTranscript } from "./helpers/pdf.js";
 
 if (process.env.NODE_ENV === "production") throw new Error("Do not run tests against production");
@@ -64,6 +65,14 @@ const draftFrom = async (rows: string[]) => {
   assert.equal(status, 201);
   return json.assessment;
 };
+// Manual entry: the student may choose, correct and add rows here, unlike in an uploaded transcript.
+const manualFrom = async (rows: { code: string; title: string; grade: string | null }[]) => {
+  const { status, json } = await call("/api/assessments/manual", { body: { rows: rows.map(({ code, title, grade }) => ({ code, title, grade })) }, cookie: a });
+  assert.equal(status, 201);
+  return json.assessment;
+};
+const manualLines = (lines: string[]) => manualFrom(lines.map((line) => line.split("|")).map(([code, title, grade]) => ({ code: code!, title: title!, grade: grade! })));
+const manualDemo = async () => manualFrom((await upload(demoPdf)).json.assessment.extractedRows);
 const analyze = (id: string, rows: unknown[], cookie = a) => call(`/api/assessments/${id}/analyze`, { body: { rows }, cookie });
 const confirmAll = (assessment: any) => assessment.extractedRows.map((row: any) => ({ rowId: row.rowId, confirmed: true }));
 const countRows = async () =>
@@ -169,7 +178,7 @@ describe("AADEL Phase 3", () => {
   });
 
   it("moves Programming I to CENG140 at 58.3% when CENG111 is unconfirmed", async () => {
-    const draft = (await upload(demoPdf)).json.assessment;
+    const draft = await manualDemo();
     const rows = draft.extractedRows.map((r: any) => ({ rowId: r.rowId, confirmed: r.code !== "CENG111" }));
     const { assessment } = (await analyze(draft.id, rows)).json;
     assert.deepEqual([card(assessment, "DU-Y1-S1-04").sourceCode, card(assessment, "DU-Y1-S1-04").coveragePct], ["CENG140", 58.3]);
@@ -178,7 +187,7 @@ describe("AADEL Phase 3", () => {
     assert.equal(assessment.extractedRows.length, 14);
   });
 
-  it("excludes failed, unknown, unfinished, unresolved, conflicting and unconfirmed rows", async () => {
+  it("confirms an uploaded transcript as a whole, without approving failed, unknown, unfinished, unresolved or conflicting rows", async () => {
     const draft = await draftFrom([
       "MATH260|Basic Linear Algebra|AA|3|0",
       "PHYS105|General Physics I|FF|3|2",
@@ -190,17 +199,18 @@ describe("AADEL Phase 3", () => {
       "IS100|broken line",
       "OHS101|Occupational Health and Safety I||0|0",
     ]);
-    const confirmed = confirmAll(draft).filter((r: any) => r.rowId !== "r7");
-    const { status, json } = await analyze(draft.id, confirmed);
+    const { status, json } = await analyze(draft.id, confirmAll(draft));
     assert.equal(status, 200);
-    assert.deepEqual(eligibleCodes(json.assessment), ["MATH260"]);
+    assert.deepEqual(eligibleCodes(json.assessment), ["MATH260", "CENG111"]);
+    // The preview shown before confirming says the same.
+    assert.deepEqual(draft.eligibilityPreview.filter((r: any) => r.eligible).map((r: any) => r.rowId), ["r1", "r7"]);
+    assert.deepEqual(draft.eligibilityPreview.filter((r: any) => !r.eligible).map((r: any) => [r.rowId, codes(r)]), json.assessment.report.excludedRows.map((r: any) => [r.rowId, codes(r)]));
     assert.deepEqual(Object.fromEntries(json.assessment.report.excludedRows.map((r: any) => [r.rowId, codes(r)])), {
       r2: ["FAILED_GRADE"],
       r3: ["PASS_NOT_ESTABLISHED"],
       r4: ["UNFINISHED_GRADE"],
       r5: ["UNRESOLVED_COURSE"],
       r6: ["CODE_TITLE_CONFLICT"],
-      r7: ["NOT_CONFIRMED"],
       r8: ["UNRESOLVED_COURSE", "PASS_NOT_ESTABLISHED"],
       r9: ["PASS_NOT_ESTABLISHED"],
     });
@@ -208,24 +218,51 @@ describe("AADEL Phase 3", () => {
   });
 
   it("accepts a declared pass only where the grade is unknown, and labels it", async () => {
-    const draft = await draftFrom(["PHYS106|General Physics II|??|3|2", "PHYS105|General Physics I|FF|3|2", "MATH119|Calculus With Analytic Geometry|I|4|2"]);
+    const draft = await manualLines(["PHYS106|General Physics II|??", "PHYS105|General Physics I|FF", "MATH119|Calculus With Analytic Geometry|I"]);
     const { json } = await analyze(draft.id, confirmAll(draft).map((r: any) => ({ ...r, declaredPassed: true })));
     assert.deepEqual(json.assessment.report.confirmedCourses.map((c: any) => [c.code, c.passBasis, c.grade]), [["PHYS106", "STUDENT_DECLARED", "??"]]);
   });
 
-  it("does not let edits or added rows override a failed or unfinished transcript grade", async () => {
+  it("refuses every change to an uploaded transcript and keeps its failed and unfinished grades", async () => {
     const draft = await draftFrom(["PHYS105|General Physics I|FF|3|2", "MATH119|Calculus With Analytic Geometry|I|4|2", "MATH260|Basic Linear Algebra|AA|3|0"]);
-    const { json } = await analyze(draft.id, [
-      { rowId: "r1", grade: "AA", confirmed: true, latestAttempt: true },
-      { rowId: "r2", grade: "AA", confirmed: true },
-      { rowId: "r3", confirmed: true },
-      { code: "PHYS105", title: "General Physics I", grade: "AA", confirmed: true, latestAttempt: true },
-      { code: "MATH119", title: "Calculus With Analytic Geometry", grade: "AA", confirmed: true, latestAttempt: true },
-    ]);
+    const all = confirmAll(draft);
+    const edit = (change: object) => [{ ...all[0], ...change }, ...all.slice(1)];
+    const manipulated: Record<string, unknown[]> = {
+      grade: edit({ grade: "AA" }),
+      code: edit({ code: "PHYS106" }),
+      title: edit({ title: "General Physics II" }),
+      "the same grade sent again": edit({ grade: "FF" }),
+      "declared pass": edit({ declaredPassed: true }),
+      "chosen attempt": edit({ latestAttempt: true }),
+      "excluded row": edit({ confirmed: false }),
+      "left-out row": all.slice(1),
+      "added row": [...all, { code: "PHYS105", title: "General Physics I", grade: "AA", confirmed: true }],
+      "replaced row": [{ code: "PHYS105", title: "General Physics I", grade: "AA", confirmed: true }, ...all.slice(1)],
+      "unknown row": edit({ rowId: "r9" }),
+    };
+    for (const [name, rows] of Object.entries(manipulated)) {
+      const result = await analyze(draft.id, rows);
+      assert.deepEqual([result.status, result.json.error.code], [403, "TRANSCRIPT_READ_ONLY"], name);
+    }
+    for (const change of [{ semester: 2 }, { passStatus: "PASSED" }, { eligible: true }]) assert.equal((await analyze(draft.id, edit(change))).status, 400);
+    assert.deepEqual((await call(`/api/assessments/${draft.id}`, { cookie: a })).json.assessment, draft);
+
+    const { json } = await analyze(draft.id, all);
     assert.deepEqual(eligibleCodes(json.assessment), ["MATH260"]);
-    assert.deepEqual(json.assessment.report.excludedRows.map(codes), [["FAILED_GRADE"], ["UNFINISHED_GRADE"], ["TRANSCRIPT_SHOWS_NOT_PASSED"], ["TRANSCRIPT_SHOWS_NOT_PASSED"]]);
-    assert.deepEqual(json.assessment.confirmedRows[0].original, { code: "PHYS105", title: "General Physics I", grade: "FF" });
-    assert.equal(json.assessment.extractedRows[0].grade, "FF");
+    assert.deepEqual(json.assessment.report.excludedRows.map(codes), [["FAILED_GRADE"], ["UNFINISHED_GRADE"]]);
+    assert.deepEqual(json.assessment.extractedRows, draft.extractedRows);
+  });
+
+  it("recommends the first year without changing stored reports", async () => {
+    const draft = (await upload(demoPdf)).json.assessment;
+    assert.equal(draft.placement, null);
+    const { assessment } = (await analyze(draft.id, confirmAll(draft))).json;
+    assert.deepEqual([assessment.placement.year, assessment.placement.nameAr, assessment.placement.basis, assessment.placement.preliminary], [1, "السنة الأولى", "ONLY_YEAR_AVAILABLE", true]);
+    assert.ok(assessment.placement.noteAr.includes("لقرار الجامعة المختصة"));
+    assert.ok(!("placement" in assessment.report));
+    const { rows } = await pool.query("SELECT DISTINCT (detail->>'year')::int AS year FROM aadel.courses WHERE dataset_id = $1", [assessment.datasets.target]);
+    assert.ok(rows.every((row) => row.year === null || row.year === 1));
+    assert.equal(recommendPlacement("DU-IE-Y2-FUTURE"), null);
   });
 
   it("counts repeated attempts once", async () => {
@@ -239,26 +276,26 @@ describe("AADEL Phase 3", () => {
 
   it("needs the latest attempt when a course was both failed and passed", async () => {
     const lines = ["MATH260|Basic Linear Algebra|FF|3|0", "MATH260|Basic Linear Algebra|BB|3|0", "PHYS105|General Physics I|AA|3|2"];
+    // An uploaded transcript has no dates, so the order stays unknown.
     const unclear = await draftFrom(lines);
-    // Leaving the failed row out does not hide it.
-    const first = await analyze(unclear.id, [{ rowId: "r2", confirmed: true }, { rowId: "r3", confirmed: true }]);
+    const first = await analyze(unclear.id, confirmAll(unclear));
     assert.deepEqual(eligibleCodes(first.json.assessment), ["PHYS105"]);
     assert.deepEqual(codes(first.json.assessment.report.excludedRows.find((r: any) => r.rowId === "r2")), ["ATTEMPT_ORDER_UNKNOWN"]);
 
-    const clear = await draftFrom(lines);
+    const clear = await manualLines(lines);
     const second = await analyze(clear.id, confirmAll(clear).map((r: any) => ({ ...r, latestAttempt: r.rowId === "r2" })));
     assert.deepEqual(eligibleCodes(second.json.assessment), ["MATH260", "PHYS105"]);
 
-    const failedLast = await draftFrom(lines);
+    const failedLast = await manualLines(lines);
     const third = await analyze(failedLast.id, confirmAll(failedLast).map((r: any) => ({ ...r, latestAttempt: r.rowId === "r1" })));
     assert.deepEqual(eligibleCodes(third.json.assessment), ["PHYS105"]);
   });
 
   it("revalidates corrected codes and titles and keeps the originals", async () => {
-    const draft = await draftFrom(["MATH26O|Basic Linear Algebra|AA|3|0", "PHYS105|General Physics II|AA|3|2"]);
+    const draft = await manualLines(["MATH26O|Basic Linear Algebra|AA", "PHYS105|General Physics II|AA"]);
     assert.deepEqual(draft.extractedRows.map((r: any) => r.warnings[0].code), ["UNRESOLVED_COURSE", "CODE_TITLE_CONFLICT"]);
     const { json } = await analyze(draft.id, [{ rowId: "r1", code: "MATH260", confirmed: true }, { rowId: "r2", title: "General Physics I", confirmed: true }]);
-    assert.deepEqual(json.assessment.report.confirmedCourses.map((c: any) => [c.code, c.rowSource]), [["MATH260", "STUDENT_ENTERED"], ["PHYS105", "TRANSCRIPT"]]);
+    assert.deepEqual(json.assessment.report.confirmedCourses.map((c: any) => [c.code, c.rowSource]), [["MATH260", "STUDENT_ENTERED"], ["PHYS105", "STUDENT_ENTERED"]]);
     assert.equal(json.assessment.confirmedRows[0].original.code, "MATH26O");
     assert.equal(json.assessment.extractedRows[0].code, "MATH26O");
   });
@@ -304,7 +341,10 @@ describe("AADEL Phase 3", () => {
   });
 
   it("rejects analysis with no eligible course and leaves the draft open", async () => {
-    const draft = await draftFrom(["PHYS105|General Physics I|FF|3|2", "MATH260|Basic Linear Algebra|AA|3|0"]);
+    const failed = await draftFrom(["PHYS105|General Physics I|FF|3|2"]);
+    assert.equal((await analyze(failed.id, confirmAll(failed))).json.error.code, "NO_ELIGIBLE_COURSES");
+    assert.equal((await call(`/api/assessments/${failed.id}`, { cookie: a })).json.assessment.status, "DRAFT");
+    const draft = await manualLines(["PHYS105|General Physics I|FF", "MATH260|Basic Linear Algebra|AA"]);
     const rejected = await analyze(draft.id, [{ rowId: "r1", confirmed: true }]);
     assert.deepEqual([rejected.status, rejected.json.error.code], [422, "NO_ELIGIBLE_COURSES"]);
     assert.deepEqual(rejected.json.error.details.excludedRows.map(codes), [["FAILED_GRADE"], ["NOT_CONFIRMED"]]);
@@ -313,7 +353,7 @@ describe("AADEL Phase 3", () => {
   });
 
   it("rejects malformed analysis requests", async () => {
-    const draft = await draftFrom(["MATH260|Basic Linear Algebra|AA|3|0"]);
+    const draft = await manualLines(["MATH260|Basic Linear Algebra|AA"]);
     for (const rows of [[], [{ rowId: "r1" }], [{ confirmed: true }], [{ rowId: "r1", confirmed: true }, { rowId: "r1", confirmed: true }], [{ rowId: "r1", confirmed: true, passBasis: "DEMO_FIXTURE" }]]) {
       assert.equal((await analyze(draft.id, rows)).json.error.code, "VALIDATION_ERROR");
     }
@@ -322,7 +362,7 @@ describe("AADEL Phase 3", () => {
   });
 
   it("completes only once under simultaneous requests", async () => {
-    const draft = (await upload(demoPdf)).json.assessment;
+    const draft = await manualDemo();
     // Each request confirms a different single course, so an overwrite would be visible.
     const results = await Promise.all(draft.extractedRows.slice(0, 8).map((r: any) => analyze(draft.id, [{ rowId: r.rowId, confirmed: true }])));
     const winners = results.filter((r) => r.status === 200);

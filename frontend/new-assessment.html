@@ -20,7 +20,7 @@
         <h2 class="mb-5 text-xl outline-none" tabindex="-1">من أين وإلى أين تنتقل؟</h2>
         <div class="grid gap-6 lg:grid-cols-2">
           <div role="group" aria-labelledby="src-title" class="card min-w-0 space-y-5 p-6"><h3 id="src-title" class="flex items-center gap-2 text-lg"><i data-icon="globe" class="text-emerald-dark"></i>دراستك الحالية</h3><div id="source-university"></div><div id="source-program"></div></div>
-          <div role="group" aria-labelledby="dst-title" class="card min-w-0 space-y-5 p-6"><h3 id="dst-title" class="flex items-center gap-2 text-lg"><i data-icon="building-2" class="text-emerald-dark"></i>وجهتك</h3><div id="target-university"></div><div id="target-faculty"></div><div id="academic-year"></div></div>
+          <div role="group" aria-labelledby="dst-title" class="card min-w-0 space-y-5 p-6"><h3 id="dst-title" class="flex items-center gap-2 text-lg"><i data-icon="building-2" class="text-emerald-dark"></i>وجهتك</h3><div id="target-university"></div><div id="target-program"></div></div>
         </div>
         <div class="mt-6 flex justify-end"><button type="button" id="to-upload" class="btn btn-primary w-full sm:w-auto">متابعة إلى رفع الكشف<i data-icon="arrow-left"></i></button></div>
       </section>
@@ -28,7 +28,7 @@
         <h2 class="mb-5 text-xl outline-none" tabindex="-1">كشف العلامات</h2>
         <div class="card p-4 sm:p-6">
           <div id="dropzone" class="dropzone"><input id="transcript-file" class="peer sr-only" type="file" accept="application/pdf,.pdf" aria-label="اختيار ملف كشف العلامات"><div id="dropzone-body" class="flex w-full flex-col items-center rounded-card peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-8 peer-focus-visible:outline-emerald" aria-live="polite"></div></div>
-          <p class="mt-4 flex items-start gap-2 text-sm text-ink-mid"><i data-icon="info" class="mt-1 !h-4 !w-4"></i><span>نقرأ المقررات من الملف ولا نحفظ الملف نفسه. يمكنك <a class="font-medium text-emerald-dark underline underline-offset-4" href="assets/demo/student-transcript.pdf" download>تنزيل كشف تجريبي</a>، أو <a class="font-medium text-emerald-dark underline underline-offset-4" href="confirm-courses.html">إدخال المقررات يدوياً</a>.</span></p>
+          <p class="mt-4 flex items-start gap-2 text-sm text-ink-mid"><i data-icon="info" class="mt-1 !h-4 !w-4"></i><span>نقرأ المقررات من الملف ولا نحفظ الملف نفسه. يمكنك <a class="font-medium text-emerald-dark underline underline-offset-4" href="assets/demo/student-transcript.pdf" download>تنزيل كشف تجريبي</a>، أو <a class="font-medium text-emerald-dark underline underline-offset-4" href="confirm-courses.html">إدخال المقررات يدوياً</a> كبيانات غير موثقة بكشف.</span></p>
         </div>
         <div class="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-between"><button type="button" id="to-info" class="btn btn-secondary"><i data-icon="arrow-right"></i>رجوع</button><button type="button" id="extract" class="btn btn-primary" disabled>استخراج المقررات</button></div>
       </section>

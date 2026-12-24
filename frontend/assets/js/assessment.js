@@ -9,7 +9,7 @@ window.AADEL = window.AADEL || {};
   A.pages['new-assessment'] = async function () {
     const { $, icon, esc } = A, o = await A.api.getAssessmentOptions();
     const first = (list) => (list.find((x) => x.available) || {}).id;
-    [['source-university', 'الجامعة المصدر', o.sourceUniversities], ['source-program', 'البرنامج الدراسي', o.sourcePrograms], ['target-university', 'الجامعة المستهدفة', o.targetUniversities], ['target-faculty', 'الكلية', o.targetFaculties], ['academic-year', 'السنة الدراسية', o.academicYears]]
+    [['source-university', 'الجامعة المصدر', o.sourceUniversities], ['source-program', 'البرنامج الدراسي', o.sourcePrograms], ['target-university', 'الجامعة المستهدفة', o.targetUniversities], ['target-program', 'البرنامج الدراسي', o.targetPrograms]]
       .forEach(([id, label, options]) => A.combobox(document.getElementById(id), { label, options, value: first(options) }));
 
     const info = $('#step-info'), upload = $('#step-upload'), zone = $('#dropzone'), input = $('#transcript-file'), extract = $('#extract');
@@ -57,18 +57,19 @@ window.AADEL = window.AADEL || {};
 
   A.pages['confirm-courses'] = async function () {
     const { $, icon, esc, badge } = A, id = new URLSearchParams(location.search).get('id');
-    let rows, editing = null;
-    try { rows = await A.api.getCourses(id); } catch (e) {
+    let rows, uploaded, filename, editing = null;
+    try { ({ rows, uploaded, filename } = await A.api.getCourses(id)); } catch (e) {
       if (e.status !== 404) throw e;
       $('#main').innerHTML = `<div class="card">${A.emptyState('لم نجد هذا التحقق', 'قد يكون الرابط غير صحيح.', '<a class="btn btn-primary" href="new-assessment.html">تحقق جديد</a>')}</div>`; return;
     }
-    if (!id) $('#confirm-intro').textContent = 'أضف مقررات السنة الأولى التي نجحت فيها في METU، ثم ابدأ المطابقة. تظهر في التقرير كبيانات أدخلها الطالب.';
     A.stepper($('#stepper'), 2);
+    if (uploaded) { $('#manual').remove(); $('#course-dialog').remove(); return reviewTranscript(id, rows, filename); }
+    $('#manual').hidden = false;
     const dialog = $('#course-dialog'), form = $('#course-form'), start = $('#start-matching');
     const gap = '<span class="font-medium text-warning-ink">غير مكتمل</span>';
     const row = (r) => `<tr data-row-id="${esc(r.id)}" class="${needsFix(r) ? 'bg-warning-mist' : ''}">
       <td data-label="رمز المقرر">${r.code ? `<span class="en font-semibold text-navy">${esc(r.code)}</span>` : gap}</td>
-      <td class="wide" data-label="اسم المقرر">${r.title ? `<span class="en">${esc(r.title)}</span>` : gap}${(r.notes || []).map((n) => `<span class="block text-sm text-warning-ink">${esc(n)}</span>`).join('')}${r.repeated ? `<label class="mt-1 flex items-center gap-2 text-sm"><input type="checkbox" data-latest ${r.latest ? 'checked' : ''}>هذه أحدث محاولة</label>` : ''}</td>
+      <td class="wide" data-label="اسم المقرر">${r.title ? `<span class="en">${esc(r.title)}</span>` : gap}${(r.notes || []).map((n) => `<span class="block text-sm text-warning-ink">${esc(n)}</span>`).join('')}</td>
       <td data-label="العلامة">${r.grade ? `<span class="en font-semibold">${esc(r.grade)}</span>` : gap}</td>
       <td data-label="الفصل">${r.semester === 1 ? 'الأول' : r.semester === 2 ? 'الثاني' : '—'}</td>
       <td data-label="النتيجة">${badge(PASS[r.passStatus])}</td>
@@ -77,7 +78,7 @@ window.AADEL = window.AADEL || {};
       const bad = rows.filter(needsFix).length;
       $('#count-extracted').textContent = rows.length; $('#count-confirmed').textContent = rows.length - bad; $('#count-fix').textContent = bad;
       $('#courses').innerHTML = rows.length ? `<table class="records"><thead><tr><th scope="col">رمز المقرر</th><th scope="col">اسم المقرر</th><th scope="col">العلامة</th><th scope="col">الفصل</th><th scope="col">النتيجة</th><th scope="col"><span class="sr-only">الإجراءات</span></th></tr></thead><tbody>${rows.map(row).join('')}</tbody></table>`
-        : A.emptyState('لا توجد مقررات', 'أضف مقرراً يدوياً أو ارجع وارفع كشف العلامات من جديد.', '<a class="btn btn-secondary" href="new-assessment.html#upload">رفع كشف آخر</a>');
+        : A.emptyState('لا توجد مقررات', 'أضف المقررات التي نجحت فيها، أو ارفع كشف العلامات لنقرأها منه.', '<a class="btn btn-secondary" href="new-assessment.html#upload">رفع كشف العلامات</a>');
       start.disabled = !rows.length || bad > 0;
       $('#blocked').textContent = bad ? 'صحّح المقررات غير المكتملة لتتمكن من المتابعة.' : '';
     };
@@ -97,11 +98,6 @@ window.AADEL = window.AADEL || {};
       if (e.target.closest('[data-edit]')) open(r);
       if (e.target.closest('[data-remove]')) { rows.splice(i, 1); save(); A.toast(`تم حذف ${r.code || 'المقرر'}`, { label: 'تراجع', run() { rows.splice(i, 0, r); save(); } }); }
     };
-    $('#courses').onchange = (e) => {
-      if (!e.target.matches('[data-latest]')) return;
-      const r = rows.find((x) => x.id === e.target.closest('[data-row-id]').dataset.rowId), on = e.target.checked;
-      rows.forEach((x) => { if (x.code === r.code) x.latest = false; }); r.latest = on; save();
-    };
     $('#add-course').onclick = () => open(null); $('#course-cancel').onclick = () => dialog.close();
     form.noValidate = true;
     form.onsubmit = (e) => {
@@ -112,21 +108,42 @@ window.AADEL = window.AADEL || {};
       if (editing) Object.assign(editing, v, editing.code !== code ? { semester: null, notes: [] } : editing.title !== v.title ? { notes: [] } : {}); else rows.push(Object.assign({ id: 'row-new-' + Date.now(), semester: null }, v));
       dialog.close(); save(); A.toast(editing ? 'تم حفظ المقرر' : 'تمت إضافة المقرر');
     };
-    start.onclick = async () => {
-      const steps = ['التحقق من المقررات', 'مقارنة المحتوى العلمي', 'تحليل المفاهيم المشتركة', 'إعداد التقرير الأكاديمي'], box = $('#matching'), list = $('#matching-steps');
+    start.onclick = () => runMatching(id, () => A.api.startAssessment(id, rows), $('#blocked'));
+    render();
+  };
+
+  /** An uploaded transcript is shown as it was read. The student confirms all of it or uploads another file. */
+  function reviewTranscript(id, rows, filename) {
+    const { $, icon, esc, badge } = A, start = $('#confirm-transcript'), agree = $('#transcript-agree'), eligible = rows.filter((r) => r.eligible).length;
+    $('#transcript').hidden = false; $('#transcript-file-name').textContent = filename;
+    $('#t-extracted').textContent = rows.length; $('#t-eligible').textContent = eligible; $('#t-excluded').textContent = rows.length - eligible;
+    const dash = '<span class="text-ink-soft">—</span>';
+    $('#transcript-rows').innerHTML = `<table class="records"><thead><tr><th scope="col">رمز المقرر</th><th scope="col">اسم المقرر</th><th scope="col">الفصل</th><th scope="col">العلامة</th><th scope="col">الأهلية للمقارنة</th><th scope="col">ملاحظات</th></tr></thead><tbody>${rows.map((r) => `<tr data-row-id="${esc(r.id)}">
+      <td data-label="رمز المقرر">${r.code ? `<span class="en font-semibold text-navy">${esc(r.code)}</span>` : dash}</td>
+      <td class="wide" data-label="اسم المقرر"><span class="en">${esc(r.title || '—')}</span></td>
+      <td data-label="الفصل">${r.semester === 1 ? 'الأول' : r.semester === 2 ? 'الثاني' : dash}</td>
+      <td data-label="العلامة">${r.grade ? `<span class="en font-semibold">${esc(r.grade)}</span>` : dash}</td>
+      <td data-label="الأهلية للمقارنة">${badge(r.eligible ? { label: 'مؤهل', tone: 'success', icon: 'circle-check' } : { label: 'لا يدخل في المقارنة', tone: 'warning', icon: 'circle-minus' })}</td>
+      <td class="wide" data-label="ملاحظات">${r.notes.length ? r.notes.map((n) => `<span class="block text-sm text-warning-ink">${esc(n)}</span>`).join('') : dash}</td></tr>`).join('')}</tbody></table>`;
+    const paint = () => { start.disabled = !agree.checked || !eligible; };
+    if (!eligible) $('#transcript-blocked').textContent = 'لا يوجد في هذا الكشف مقرر يمكن إدخاله في المقارنة. ارفع الكشف الصحيح.';
+    agree.checked = false; agree.disabled = !eligible; agree.onchange = paint; paint();
+    start.onclick = () => runMatching(id, () => A.api.confirmTranscript(id, rows), $('#transcript-blocked'));
+  }
+
+  async function runMatching(id, send, message) {
+      const { $, icon } = A, steps = ['التحقق من المقررات', 'مقارنة المحتوى العلمي', 'تحليل المفاهيم المشتركة', 'إعداد التقرير الأكاديمي'], box = $('#matching'), list = $('#matching-steps');
       let n = 0; box.showModal(); box.oncancel = (e) => e.preventDefault();
       const paint = () => { $('#matching-bar').value = n * 25; list.innerHTML = steps.map((s, i) => `<li class="flex items-center gap-3 ${i > n ? 'text-ink-soft' : i === n ? 'font-semibold text-navy' : 'text-emerald-dark'}">${i < n ? icon('circle-check') : i === n ? icon('loader-circle', 'animate-spin') : '<span class="mx-1.5 h-2 w-2 rounded-full bg-line"></span>'}${s}</li>`).join(''); };
       // The backend is usually faster than the eye, so each step stays visible briefly. The last one waits for the real report.
       paint(); const shown = new Promise((done) => { const t = setInterval(() => { n++; paint(); if (n >= 3) { clearInterval(t); done(); } }, 400); });
       try {
-        const [{ reportId }] = await Promise.all([A.api.startAssessment(id, rows), shown]);
+        const [{ reportId }] = await Promise.all([send(), shown]);
         n = 4; paint(); location.href = 'assessment-report.html?id=' + encodeURIComponent(reportId);
       } catch (e) {
         await shown; box.close();
         if (e.code === 'ASSESSMENT_COMPLETED') { location.href = 'assessment-report.html?id=' + encodeURIComponent(id); return; }
-        $('#blocked').textContent = e.message; A.toast(e.message);
+        message.textContent = e.message; A.toast(e.message);
       }
-    };
-    render();
-  };
+  }
 })(window.AADEL);

@@ -10,7 +10,7 @@ import type pg from "pg";
 import { createApp } from "../src/app.js";
 import { loadConfig } from "../src/config.js";
 import { createPool } from "../src/db/pool.js";
-import { makePdf, makeTranscript } from "./helpers/pdf.js";
+import { makePdf } from "./helpers/pdf.js";
 
 if (process.env.NODE_ENV === "production") throw new Error("Do not run tests against production");
 
@@ -259,7 +259,11 @@ describe("Final verification: input handling and eligibility", () => {
     app = await serve();
     cookie = await app.register("input");
   });
-  const draft = async (rows: string[]) => (await app.upload(makeTranscript(rows), cookie)).json.assessment.id as string;
+  // Only manual entry lets the student choose the latest attempt.
+  const draft = async (lines: string[]) => {
+    const rows = lines.map((line) => line.split("|")).map(([code, title, grade]) => ({ code, title, grade }));
+    return (await app.call("/api/assessments/manual", { body: { rows }, cookie })).json.assessment.id as string;
+  };
   const analyze = (id: string, rows: unknown[]) => app.call(`/api/assessments/${id}/analyze`, { body: { rows }, cookie });
   const eligible = (result: any) => result.json.assessment.report.confirmedCourses.map((c: any) => c.code);
   const excluded = (result: any) => result.json.assessment.report.excludedRows.map((r: any) => [r.rowId, r.exclusionReasons.map((x: any) => x.code)]);

@@ -48,7 +48,7 @@ Over the limit: `429 RATE_LIMITED` with a `Retry-After` header and `details.retr
 |---|---|
 | 400 | `VALIDATION_ERROR`, `INVALID_JSON`, `INVALID_ROW_IDS`, `FILE_REQUIRED`, `EMPTY_FILE`, `INVALID_UPLOAD`, `BAD_REQUEST` (malformed URL or request) |
 | 401 | `UNAUTHORIZED`, `INVALID_CREDENTIALS` |
-| 403 | `CROSS_SITE_REQUEST`, `PASSWORD_CONFIRMATION_REQUIRED` |
+| 403 | `CROSS_SITE_REQUEST`, `PASSWORD_CONFIRMATION_REQUIRED`, `TRANSCRIPT_READ_ONLY` |
 | 404 | `NOT_FOUND`, `ASSESSMENT_NOT_FOUND` (also for another student's assessment) |
 | 409 | `EMAIL_TAKEN`, `ASSESSMENT_COMPLETED`, `ASSESSMENT_NOT_COMPLETED`, `DATASET_CHANGED` |
 | 413 | `PAYLOAD_TOO_LARGE`, `FILE_TOO_LARGE` |
@@ -74,7 +74,7 @@ Any endpoint can also return `500 INTERNAL_ERROR`. Endpoints that need sign-in r
 | `GET /api/courses?university=&program=` | No | 200 `{ courses }` | Same |
 | `POST /api/assessments/upload` | Yes | 201 `{ assessment }` | 400, 413, 415 and 422 file errors, 429, 503 `CATALOG_UNAVAILABLE` |
 | `POST /api/assessments/manual` | Yes | 201 `{ assessment }` | 503 `CATALOG_UNAVAILABLE` |
-| `POST /api/assessments/:id/analyze` | Yes | 200 `{ assessment }` | 400 `INVALID_ROW_IDS`, 404 `ASSESSMENT_NOT_FOUND`, 409 `ASSESSMENT_COMPLETED` or `DATASET_CHANGED`, 422 `NO_ELIGIBLE_COURSES`, 503 `CATALOG_UNAVAILABLE` |
+| `POST /api/assessments/:id/analyze` | Yes | 200 `{ assessment }` | 400 `INVALID_ROW_IDS`, 403 `TRANSCRIPT_READ_ONLY`, 404 `ASSESSMENT_NOT_FOUND`, 409 `ASSESSMENT_COMPLETED` or `DATASET_CHANGED`, 422 `NO_ELIGIBLE_COURSES`, 503 `CATALOG_UNAVAILABLE` |
 | `GET /api/assessments` | Yes | 200 `{ assessments }`, newest first | |
 | `GET /api/assessments/:id` | Yes | 200 `{ assessment }` | 404 `ASSESSMENT_NOT_FOUND` |
 | `GET /api/assessments/:id/ai-insights` | Yes | 200 `{ insights }` | 404 `ASSESSMENT_NOT_FOUND`, 409 `ASSESSMENT_NOT_COMPLETED`, 429 |
@@ -107,6 +107,11 @@ Damascus courses have no `code`; use `courseId`. In courses, `code`, `catalogCod
 
 1. **`DRAFT`**: created by upload or manual entry. `report`, `confirmedRows`, `rulesVersion` and `completedAt` are `null`.
 2. **`COMPLETED`**: set once by a successful analysis, then fixed. Another analysis gets `409 ASSESSMENT_COMPLETED`. To try different courses, create a new assessment.
+
+Every assessment has two fields added on reading:
+
+- `placement`: suggested study year of a completed assessment, `null` for drafts or when no rule applies. Fields: `year`, `nameAr`, `basis` (`ONLY_YEAR_AVAILABLE`: only this year's curriculum is loaded), `preliminary`, `noteAr`. Show the note; it is not an official placement.
+- `eligibilityPreview`: for an uploaded draft, `rowId`, `eligible` and `exclusionReasons[]` of each row, as the analysis will decide them. `null` otherwise.
 
 A failed upload stores nothing. A rejected analysis leaves the draft open for another try.
 
@@ -154,6 +159,10 @@ Response (one of 14 rows; full file: [examples/upload-response.json](examples/up
 
 ### POST /api/assessments/:id/analyze
 
+**Uploaded transcripts are read-only.** Send every extracted row as exactly `{ rowId, confirmed: true }`. Any edit, added, excluded or left-out row, `declaredPassed` or `latestAttempt` gets `403 TRANSCRIPT_READ_ONLY`. Confirming does not make failed, unknown, unresolved or ambiguous rows count.
+
+**Manual entry** accepts all fields:
+
 ```json
 { "rows": [
   { "rowId": "r1", "confirmed": true },
@@ -171,7 +180,7 @@ Response (one of 14 rows; full file: [examples/upload-response.json](examples/up
 | `declaredPassed` | boolean, optional | The student states they passed. Used only when the grade is unrecognized or empty |
 | `latestAttempt` | boolean, optional | Marks the most recent attempt of a repeated course |
 
-Draft rows left out are treated as not confirmed. Show `latestAttempt` when rows with the `REPEATED_COURSE` warning share a `courseId` and at least one is not `PASSED`; without it none of them counts. Show `declaredPassed` when `passStatus` is `UNKNOWN` (it has no effect on the grades `I` and `P`). Sending either in other cases is harmless: the backend decides eligibility.
+In manual entry, draft rows left out are treated as not confirmed. Show `latestAttempt` when rows with the `REPEATED_COURSE` warning share a `courseId` and at least one is not `PASSED`; without it none of them counts. Show `declaredPassed` when `passStatus` is `UNKNOWN` (it has no effect on the grades `I` and `P`). Sending either in other cases is harmless: the backend decides eligibility.
 
 If no row is eligible: `422 NO_ELIGIBLE_COURSES`, with every row and its reasons in `details.excludedRows`.
 

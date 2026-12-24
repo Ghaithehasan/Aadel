@@ -90,9 +90,9 @@ async function draft() {
   assert.equal(status, 201);
   return json.assessment;
 }
-async function completed(keep: (code: string) => boolean = () => true) {
-  const { id, extractedRows } = await draft();
-  const rows = extractedRows.map((row: any) => ({ rowId: row.rowId, confirmed: keep(row.code) }));
+async function completed(from = draft) {
+  const { id, extractedRows } = await from();
+  const rows = extractedRows.map((row: any) => ({ rowId: row.rowId, confirmed: true }));
   const { status, json } = await app.call(`/api/assessments/${id}/analyze`, { body: { rows }, cookie: owner });
   assert.equal(status, 200);
   return json.assessment;
@@ -176,7 +176,8 @@ describe("AI insights: successful response", () => {
   });
 
   it("handles an assessment with no proposal", async () => {
-    const { id, report } = await completed((code) => code === "BA100");
+    const { id, report } = await completed(async () =>
+      (await app.call("/api/assessments/manual", { body: { rows: [{ code: "BA100", title: "Career Planning", grade: "S" }] }, cookie: owner })).json.assessment);
     assert.equal(report.assignedCount, 0);
     provider = (_req, res) => res.writeHead(503).end();
     assertFallback(await app.insights(id), report);

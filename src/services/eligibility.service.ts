@@ -36,6 +36,18 @@ export function buildDraftRows(lines: TranscriptLine[], resolver: CourseResolver
   return rows;
 }
 
+/**
+ * An uploaded transcript is confirmed as a whole. The request may only confirm every extracted row:
+ * no edits, no added or left-out rows, no declared passes and no choice of attempt.
+ */
+export function assertTranscriptUnchanged(extracted: ExtractedRow[], submitted: AnalyzeInput["rows"]) {
+  const ids = new Set(submitted.map((row) => row.rowId));
+  const onlyConfirms = submitted.every((row) => row.rowId !== undefined && row.confirmed && Object.keys(row).length === 2);
+  if (!onlyConfirms || submitted.length !== extracted.length || !extracted.every((row) => ids.has(row.rowId))) {
+    throw new AppError(403, "TRANSCRIPT_READ_ONLY", "Courses from an uploaded transcript cannot be changed, added or left out; confirm all of them or upload the correct file");
+  }
+}
+
 /** Decides which rows may be matched. Everything is recomputed here from the stored draft and the student's edits. */
 export function reviewRows(
   extracted: ExtractedRow[],

@@ -17,6 +17,7 @@ window.AADEL = window.AADEL || {};
     PDF_NO_TEXT: 'الملف صورة ممسوحة ولا يحتوي نصاً. أدخل المقررات يدوياً.', PDF_TOO_MANY_PAGES: 'عدد صفحات الملف أكبر من 20 صفحة.',
     TRANSCRIPT_FORMAT_UNSUPPORTED: 'تنسيق هذا الكشف غير مدعوم بعد. أدخل المقررات يدوياً.', NO_COURSE_ROWS: 'لم نجد مقررات في الملف. أدخلها يدوياً.', TOO_MANY_ROWS: 'عدد المقررات في الملف أكبر من المسموح.',
     NO_ELIGIBLE_COURSES: 'لا يوجد مقرر يمكن إدخاله في المقارنة. تحقق من الرموز والعلامات، فالمقررات الناجحة من السنة الأولى في METU فقط تدخل في المقارنة.',
+    TRANSCRIPT_READ_ONLY: 'لا يمكن تعديل بيانات الكشف المرفوع. أعد رفع الكشف الصحيح إذا وجدت خطأ.',
     DATASET_CHANGED: 'تغيّرت البيانات الأكاديمية. ابدأ تحققاً جديداً.', CATALOG_UNAVAILABLE: 'البيانات الأكاديمية غير متاحة الآن. حاول بعد قليل.'
   };
   class ApiError extends Error { constructor(status, code, details) { super(MESSAGES[code] || (code === 'RATE_LIMITED' ? `محاولات كثيرة. حاول مجدداً بعد ${Math.ceil(((details || {}).retryAfterSeconds || 60) / 60)} دقيقة.` : 'حدث خطأ غير متوقع. حاول مجدداً.')); this.status = status; this.code = code; this.details = details; } }
@@ -61,10 +62,13 @@ window.AADEL = window.AADEL || {};
   const record = (a, c) => ({
     id: a.id, reference: `AAD-${a.createdAt.slice(0, 4)}-${a.id.slice(0, 6).toUpperCase()}`, createdAt: localDate(a.completedAt || a.createdAt),
     sourceUniversity: c.source.nameEn, sourceShort: c.source.id, sourceProgram: c.sourceProgram.nameEn, targetUniversity: c.target.nameAr, targetProgram: c.targetProgram.nameAr,
-    academicYear: 'السنة الأولى', state: a.status, assignedCount: a.assignedCount
+    state: a.status, assignedCount: a.assignedCount
   });
 
-  const toRow = (r) => ({ id: r.rowId, original: { code: r.code || '', title: r.title || '', grade: r.grade || '' }, code: r.code || '', title: r.title || '', grade: r.grade || '', semester: r.semester, passStatus: r.passStatus, notes: r.warnings.filter((n) => !['UNKNOWN_GRADE', 'FAILED_GRADE', 'MALFORMED_ROW'].includes(n.code)).map((n) => n.messageAr), repeated: r.warnings.some((n) => n.code === 'REPEATED_COURSE') });
+  // An uploaded row, read-only: whether it counts and why comes from the backend.
+  const toRecord = (r, check) => ({ id: r.rowId, code: r.code, title: r.title || r.raw, grade: r.grade, semester: r.semester, eligible: check.eligible, notes: [...new Map(check.exclusionReasons.concat(r.warnings).map((n) => [n.code, n.messageAr])).values()] });
+  // A typed row, still editable.
+  const toRow = (r) => ({ id: r.rowId, original: { code: r.code || '', title: r.title || '', grade: r.grade || '' }, code: r.code || '', title: r.title || '', grade: r.grade || '', semester: r.semester, passStatus: r.passStatus, notes: r.warnings.filter((n) => !['UNKNOWN_GRADE', 'FAILED_GRADE'].includes(n.code)).map((n) => n.messageAr) });
 
   const evidence = (side, list) => (list || []).map((e) => { const s = e.source || {}; return { side, label: s.label || e.source_id, locator: e.locator || '', pages: e.pages, term: s.term, url: /^https?:/.test(s.url || '') ? s.url : null }; });
   const WEIGHT = { CORE: 0, SUPPORTING: 1, INTRODUCTORY: 2 };
@@ -91,21 +95,29 @@ window.AADEL = window.AADEL || {};
         sourceUniversities: [{ id: source.id, name: source.nameEn, country: 'Türkiye', countryCode: source.countryCode, available: true }].concat(soon(SOON.source)),
         targetUniversities: [{ id: target.id, name: target.nameAr, country: 'سوريا', countryCode: target.countryCode, available: true }].concat(soon(SOON.target)),
         sourcePrograms: [{ id: sourceProgram.id, name: sourceProgram.nameEn, available: true }],
-        targetFaculties: [{ id: targetProgram.id, name: targetProgram.facultyAr, available: true }],
-        academicYears: [{ id: '1', name: 'السنة الأولى', available: true }, { id: '2', name: 'السنة الثانية', available: false }, { id: '3', name: 'السنة الثالثة', available: false }]
+        targetPrograms: [{ id: targetProgram.id, name: targetProgram.nameAr, country: targetProgram.facultyAr, available: true }]
       };
     },
     async extractCourses(file) { const form = new FormData(); form.append('file', file); return (await request('/assessments/upload', { form })).assessment.id; },
-    /** Rows of a draft, with this tab's edits. No id: manual entry. A completed assessment opens its report. */
+    /** { uploaded, rows } of a draft. Typed rows include this tab's edits. No id: new manual entry. A completed assessment opens its report. */
     async getCourses(id) {
       const saved = session.get(draftKey(id));
-      if (!id) return saved || [];
+      if (!id) return { uploaded: false, rows: saved || [] };
       const { assessment } = await request('/assessments/' + encodeURIComponent(id));
       if (assessment.status === 'COMPLETED') { location.replace('assessment-report.html?id=' + encodeURIComponent(id)); return new Promise(() => {}); }
-      return saved || assessment.extractedRows.map(toRow);
+      if (assessment.source === 'UPLOAD') {
+        const checks = new Map(assessment.eligibilityPreview.map((c) => [c.rowId, c]));
+        return { uploaded: true, filename: assessment.filename, rows: assessment.extractedRows.map((r) => toRecord(r, checks.get(r.rowId))) };
+      }
+      return { uploaded: false, rows: saved || assessment.extractedRows.map(toRow) };
     },
     saveCourses(id, rows) { session.set(draftKey(id), rows); },
-    /** Sends the confirmed rows. The backend decides eligibility and calculates the report. */
+    /** Confirms an uploaded transcript as a whole. The backend uses its own stored rows. */
+    async confirmTranscript(id, rows) {
+      await request(`/assessments/${encodeURIComponent(id)}/analyze`, { body: { rows: rows.map((r) => ({ rowId: r.id, confirmed: true })) } });
+      return { reportId: id };
+    },
+    /** Sends typed rows. The backend decides eligibility and calculates the report. */
     async startAssessment(id, rows) {
       const pass = (r) => (r.passStatus === 'PASSED' && !A.gradeStatus(r.grade) ? { declaredPassed: true } : {});
       let target = id, confirmed;
@@ -113,7 +125,7 @@ window.AADEL = window.AADEL || {};
         confirmed = rows.map((r) => {
           if (!r.original) return Object.assign({ code: r.code, title: r.title, grade: r.grade, confirmed: true }, pass(r));
           const changed = Object.fromEntries(['code', 'title', 'grade'].filter((k) => r[k] !== r.original[k]).map((k) => [k, r[k]]));
-          return Object.assign({ rowId: r.id, confirmed: true }, changed, pass(r), r.latest ? { latestAttempt: true } : {});
+          return Object.assign({ rowId: r.id, confirmed: true }, changed, pass(r));
         });
       } else {
         const { assessment } = await request('/assessments/manual', { body: { rows: rows.map((r) => ({ code: r.code, title: r.title, grade: r.grade })) } });
@@ -131,7 +143,7 @@ window.AADEL = window.AADEL || {};
       const [{ assessment }, c, me] = data, r = assessment.report;
       if (!r) { location.replace('confirm-courses.html?id=' + encodeURIComponent(id)); return new Promise(() => {}); }
       const names = Object.fromEntries(r.confirmedCourses.map((x) => [x.courseId, x.nameEn]));
-      return Object.assign(record(assessment, c), { student: me, isDemo: r.isDemoTranscript, results: {
+      return Object.assign(record(assessment, c), { student: me, isDemo: r.isDemoTranscript, typed: r.confirmedCourses.some((x) => x.rowSource === 'STUDENT_ENTERED'), placement: assessment.placement, results: {
         disclaimerAr: r.disclaimerAr, provisional: r.thresholdsProvisional, confirmedCount: r.confirmedCourses.length, assignedCount: r.assignedCount,
         summary: Object.assign({ total: r.targetCount }, r.statusCounts), courses: r.cards.map((card) => courseResult(card, names)),
         excluded: r.excludedRows.map((x) => ({ code: x.code, title: x.title, reasons: x.exclusionReasons.map((n) => n.messageAr) }))

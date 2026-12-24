@@ -107,6 +107,9 @@ try {
   const draft = uploaded.assessment;
   assert.equal(draft.extractedRows.length, 14);
   assert.deepEqual(ok(await call(`/api/assessments/${draft.id}`, { cookie: a })), uploaded);
+  ok(await analyze(a, draft.id, confirm(draft).slice(1)), 403);
+  ok(await analyze(a, draft.id, confirm(draft).map((r) => ({ ...r, grade: "AA" }))), 403);
+  passed("changes to the uploaded transcript are refused");
   const race = await Promise.all(Array.from({ length: 6 }, () => analyze(a, draft.id, confirm(draft))));
   assert.deepEqual(race.map((r) => r.status).sort(), [200, 409, 409, 409, 409, 409]);
   const analyzed = race.find((r) => r.status === 200);
@@ -116,6 +119,7 @@ try {
   assert.deepEqual(assignments(report), EXPECTED);
   assert.deepEqual(report.statusCounts, { CANDIDATE: 0, NEEDS_REVIEW: 5, WEAK: 3, NO_MATCH: 4, MISSING_INFO: 0 });
   const algebra = report.cards.find((c) => c.targetId === "DU-Y1-S2-01");
+  assert.equal(analyzed.json.assessment.placement.year, 1);
   assert.ok(algebra.status === "NEEDS_REVIEW" && algebra.missingCoreTopics.length > 0 && report.thresholdsProvisional);
   passed("upload, 6 simultaneous analyses (1 succeeded), verified report");
 
@@ -154,18 +158,19 @@ try {
   assert.ok(report.confirmedCourses.every((c) => c.rowSource === "TRANSCRIPT"));
   passed("manual entry in reverse order with other hours gives the same cards, labelled as student-entered");
 
-  // Other course sets
+  // Other course sets, by manual entry: an uploaded transcript is confirmed as a whole
+  const enter = () => call("/api/assessments/manual", { cookie: a, body: { rows: typed } });
   for (const [label, keep, expected] of [
     ["without CENG111", (r) => r.code !== "CENG111", { ...OTHERS, "S1-04": "CENG140 58.3" }],
     ["without CENG111 and CENG140", (r) => !["CENG111", "CENG140"].includes(r.code), OTHERS],
     ["MATH260 only", (r) => r.code === "MATH260", { "S2-01": "MATH260 84.7" }],
   ]) {
-    const { assessment } = ok(await upload(a), 201);
+    const { assessment } = ok(await enter(), 201);
     const result = ok(await analyze(a, assessment.id, confirm(assessment, keep)));
     assert.deepEqual(assignments(result.assessment.report), expected, label);
     passed(`${label}: ${Object.keys(expected).length} assigned`);
   }
-  const open = ok(await upload(a), 201).assessment;
+  const open = ok(await enter(), 201).assessment;
   const rejected = await analyze(a, open.id, confirm(open, () => false));
   assert.deepEqual([rejected.status, rejected.json.error.code], [422, "NO_ELIGIBLE_COURSES"]);
   passed("no eligible course: rejected");

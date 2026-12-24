@@ -1,6 +1,6 @@
 {
   "assessment": {
-    "id": "45f2e5dc-1a42-4711-8738-03871ca1a824",
+    "id": "a8e0c0fe-4dcc-4f77-a3d7-07c4d9672543",
     "filename": "student-transcript.pdf",
     "extractedRows": [
       {
@@ -231,7 +231,7 @@
     "confirmedRows": null,
     "report": null,
     "rulesVersion": null,
-    "createdAt": "2026-12-24T13:03:58.680Z",
+    "createdAt": "2026-12-24T13:31:53.810Z",
     "completedAt": null,
     "status": "DRAFT",
     "source": "UPLOAD",
@@ -240,6 +240,79 @@
       "target": "DU-IE-Y1-20261224",
       "topics": "AADEL-TOPICS-Y1-20261224-R2",
       "aliases": "AADEL-ALIASES-Y1-20261224-R2"
-    }
+    },
+    "placement": null,
+    "eligibilityPreview": [
+      {
+        "rowId": "r1",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r2",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r3",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r4",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r5",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r6",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r7",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r8",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r9",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r10",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r11",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r12",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r13",
+        "eligible": true,
+        "exclusionReasons": []
+      },
+      {
+        "rowId": "r14",
+        "eligible": true,
+        "exclusionReasons": []
+      }
+    ]
   }
 }
