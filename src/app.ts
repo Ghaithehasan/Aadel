@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
 import { fileURLToPath } from "node:url";
 import express, { type RequestHandler } from "express";
 import type pg from "pg";
@@ -56,7 +58,23 @@ export function createApp(pool: pg.Pool, config: Config, ai = createNvidiaClient
   );
   app.use("/api/assessments", noStore, requireSameOrigin, session.middleware, assessmentRoutes(assessments, limits));
   app.use("/api", catalogRoutes(createCatalogController(catalog)));
-  app.use(express.static(fileURLToPath(new URL("../frontend", import.meta.url)), { index: "dashboard.html" }));
+  app.use("/api", notFound);
+
+  const clientDir = [
+    fileURLToPath(new URL("./client", import.meta.url)),
+    fileURLToPath(new URL("../dist/client", import.meta.url)),
+  ].find((dir) => existsSync(path.join(dir, "index.html")));
+
+  if (clientDir) {
+    app.use(express.static(clientDir));
+    app.get("/{*path}", (_req, res) => {
+      res.set("Cache-Control", "no-cache");
+      res.sendFile(path.join(clientDir, "index.html"));
+    });
+  } else {
+    app.use(express.static(fileURLToPath(new URL("../frontend", import.meta.url)), { index: "dashboard.html" }));
+  }
+
   app.use(notFound);
   app.use(errorHandler);
 
