@@ -5,34 +5,34 @@
   },
   "POST /api/auth/register": {
     "student": {
-      "id": "3049cece-d05d-498d-af04-d94774eaf74d",
+      "id": "f5947dab-122b-46cf-a12e-a723c3575824",
       "fullName": "Example Student",
       "email": "student@example.com",
-      "createdAt": "2026-12-24T12:45:30.700Z"
+      "createdAt": "2026-12-24T13:03:58.154Z"
     }
   },
   "POST /api/auth/login": {
     "student": {
-      "id": "3049cece-d05d-498d-af04-d94774eaf74d",
+      "id": "f5947dab-122b-46cf-a12e-a723c3575824",
       "fullName": "Example Student",
       "email": "student@example.com",
-      "createdAt": "2026-12-24T12:45:30.700Z"
+      "createdAt": "2026-12-24T13:03:58.154Z"
     }
   },
   "GET /api/auth/me": {
     "student": {
-      "id": "3049cece-d05d-498d-af04-d94774eaf74d",
+      "id": "f5947dab-122b-46cf-a12e-a723c3575824",
       "fullName": "Example Student",
       "email": "student@example.com",
-      "createdAt": "2026-12-24T12:45:30.700Z"
+      "createdAt": "2026-12-24T13:03:58.154Z"
     }
   },
   "PATCH /api/auth/profile": {
     "student": {
-      "id": "3049cece-d05d-498d-af04-d94774eaf74d",
+      "id": "f5947dab-122b-46cf-a12e-a723c3575824",
       "fullName": "Example Student",
       "email": "student@example.com",
-      "createdAt": "2026-12-24T12:45:30.700Z"
+      "createdAt": "2026-12-24T13:03:58.154Z"
     }
   },
   "GET /api/universities": {
@@ -114,11 +114,11 @@
   "GET /api/assessments": {
     "assessments": [
       {
-        "id": "bf064cb1-8bdf-4bb4-a146-ec29af19c325",
+        "id": "1984b8fe-bac7-4571-937c-0846d7318768",
         "status": "DRAFT",
         "source": "UPLOAD",
         "filename": "student-transcript.pdf",
-        "createdAt": "2026-12-24T12:45:32.354Z",
+        "createdAt": "2026-12-24T13:03:59.983Z",
         "completedAt": null,
         "rulesVersion": null,
         "rowCount": 14,
@@ -127,12 +127,12 @@
         "statusCounts": null
       },
       {
-        "id": "7bb82239-2a6f-48f8-bc66-c9096832eb5a",
+        "id": "febd5806-060b-4162-a8cc-f74a9ad7c435",
         "status": "COMPLETED",
         "source": "UPLOAD",
         "filename": "student-transcript.pdf",
-        "createdAt": "2026-12-24T12:45:32.178Z",
-        "completedAt": "2026-12-24T12:45:32.200Z",
+        "createdAt": "2026-12-24T13:03:59.805Z",
+        "completedAt": "2026-12-24T13:03:59.829Z",
         "rulesVersion": "aadel-rules-v1",
         "rowCount": 14,
         "confirmedCourseCount": 1,
@@ -146,12 +146,12 @@
         }
       },
       {
-        "id": "4c92e66f-a678-462d-b09c-c9e196e508a4",
+        "id": "63da1ec9-c273-4d01-b876-7afbb5980f24",
         "status": "COMPLETED",
         "source": "UPLOAD",
         "filename": "student-transcript.pdf",
-        "createdAt": "2026-12-24T12:45:31.986Z",
-        "completedAt": "2026-12-24T12:45:32.017Z",
+        "createdAt": "2026-12-24T13:03:59.609Z",
+        "completedAt": "2026-12-24T13:03:59.628Z",
         "rulesVersion": "aadel-rules-v1",
         "rowCount": 14,
         "confirmedCourseCount": 12,
@@ -165,12 +165,12 @@
         }
       },
       {
-        "id": "3a4ab174-490e-4e1f-acce-cb18fb19305d",
+        "id": "77196b6d-5e16-4577-9d79-b675dca8657a",
         "status": "COMPLETED",
         "source": "UPLOAD",
         "filename": "student-transcript.pdf",
-        "createdAt": "2026-12-24T12:45:31.785Z",
-        "completedAt": "2026-12-24T12:45:31.806Z",
+        "createdAt": "2026-12-24T13:03:59.383Z",
+        "completedAt": "2026-12-24T13:03:59.404Z",
         "rulesVersion": "aadel-rules-v1",
         "rowCount": 14,
         "confirmedCourseCount": 13,
@@ -184,12 +184,12 @@
         }
       },
       {
-        "id": "32fffaf8-c80c-4130-b19f-94e871d56bd8",
+        "id": "1cd4e5bc-3288-476e-b5e7-55e769db62f9",
         "status": "COMPLETED",
         "source": "MANUAL",
         "filename": null,
-        "createdAt": "2026-12-24T12:45:31.580Z",
-        "completedAt": "2026-12-24T12:45:31.600Z",
+        "createdAt": "2026-12-24T13:03:59.163Z",
+        "completedAt": "2026-12-24T13:03:59.183Z",
         "rulesVersion": "aadel-rules-v1",
         "rowCount": 14,
         "confirmedCourseCount": 14,
@@ -203,12 +203,12 @@
         }
       },
       {
-        "id": "530c9e74-0536-433b-b0c5-4c4df0f7396e",
+        "id": "45f2e5dc-1a42-4711-8738-03871ca1a824",
         "status": "COMPLETED",
         "source": "UPLOAD",
         "filename": "student-transcript.pdf",
-        "createdAt": "2026-12-24T12:45:31.155Z",
-        "completedAt": "2026-12-24T12:45:31.272Z",
+        "createdAt": "2026-12-24T13:03:58.680Z",
+        "completedAt": "2026-12-24T13:03:58.773Z",
         "rulesVersion": "aadel-rules-v1",
         "rowCount": 14,
         "confirmedCourseCount": 14,
@@ -225,8 +225,9 @@
   },
   "GET /api/assessments/:id/ai-insights": {
     "insights": {
-      "assessmentId": "530c9e74-0536-433b-b0c5-4c4df0f7396e",
+      "assessmentId": "45f2e5dc-1a42-4711-8738-03871ca1a824",
       "source": "LOCAL_FALLBACK",
+      "aiPending": false,
       "model": null,
       "promptVersion": null,
       "generatedAt": null,
@@ -440,7 +441,7 @@
   },
   "POST /api/assessments/manual (first row only)": {
     "assessment": {
-      "id": "32fffaf8-c80c-4130-b19f-94e871d56bd8",
+      "id": "1cd4e5bc-3288-476e-b5e7-55e769db62f9",
       "filename": null,
       "extractedRows": [
         {
@@ -463,7 +464,7 @@
       "confirmedRows": null,
       "report": null,
       "rulesVersion": null,
-      "createdAt": "2026-12-24T12:45:31.580Z",
+      "createdAt": "2026-12-24T13:03:59.163Z",
       "completedAt": null,
       "status": "DRAFT",
       "source": "MANUAL",

@@ -143,7 +143,7 @@ try {
   if (insightsSource === "NVIDIA_AI") assert.deepEqual(again.result, insights.result);
   ok(await call(`/api/assessments/${draft.id}/ai-insights`, { cookie: b }), 404);
   assert.deepEqual(ok(await call(`/api/assessments/${draft.id}`, { cookie: a })), analyzed.json);
-  passed(`AI insights: ${insightsSource} in ${insights.ms} ms, again in ${again.ms} ms, report unchanged`);
+  passed(`AI insights: ${insightsSource}${insights.result.insights.aiPending ? " (AI still working)" : ""} in ${insights.ms} ms, again in ${again.ms} ms, report unchanged`);
 
   // Manual entry, with different hours and row order
   const typed = [...draft.extractedRows].reverse().map((r) => ({ code: r.code, title: r.title, grade: r.grade, lectureHours: 99, labHours: 99 }));

@@ -244,13 +244,16 @@ Returns the stored draft or completed assessment in the shapes above. Reports ar
 
 ### GET /api/assessments/:id/ai-insights
 
-Optional Arabic explanations and advice for a completed assessment. It can take up to about 8 seconds the first time, so request it separately, after the report is on screen. It never changes the report.
+Optional Arabic explanations and advice for a completed assessment. Every answer comes within about 8 seconds, so request it separately, after the report is on screen. It never changes the report.
 
-Problems at the AI provider are not errors here: the answer is still `200`, with texts written by the backend itself. Real response: [examples/other-responses.json](examples/other-responses.json).
+The AI itself needed 80 to 140 seconds in tests. The first answer is therefore usually `LOCAL_FALLBACK` with `aiPending: true`. The AI answer is stored when it is ready, and a later request returns it.
+
+Problems at the AI provider are not errors here: the answer is still `200`, with texts written by the backend itself. Real responses: [AI](examples/ai-insights-response.json), [local](examples/other-responses.json).
 
 | Field | Meaning |
 |---|---|
 | `source` | `NVIDIA_AI`, or `LOCAL_FALLBACK` when the AI was unavailable or its answer was refused |
+| `aiPending` | `true` when the AI is still working: show the local texts and ask again later |
 | `model`, `promptVersion`, `generatedAt` | How and when the AI texts were made; `null` for `LOCAL_FALLBACK` |
 | `assessmentId`, `disclaimerAr` | Same as in the report. Show the disclaimer |
 | `summaryAr` | Summary of the overall result |
@@ -259,7 +262,7 @@ Problems at the AI provider are not errors here: the answer is still `200`, with
 
 Each entry of `courses[]` has `targetId`, `targetNameAr`, `status`, `sourceCode`, `coveragePct` and `missingCoreTopics[]`, all copied from the report card, plus `explanationAr` (why it was proposed and needs review) and `topicAdviceAr` (what to do about the missing topics).
 
-AI texts are stored after the first success, so later requests are quick and identical. Local texts are not stored: the next request tries the AI again.
+AI texts are stored after the first success, so later requests are quick and identical. Local texts are not stored: the next request joins the running AI request, or starts a new one if the last one failed.
 
 #### Report section: التحليل الذكي والتوصيات الأكاديمية
 
@@ -267,7 +270,8 @@ AI texts are stored after the first success, so later requests are quick and ide
 2. Show `summaryAr`, then `nextStepsAr` as a list, then each course with its `missingCoreTopics`, `explanationAr` and `topicAdviceAr`.
 3. Show the source. Suggested labels: `NVIDIA_AI` "أُنشئ هذا التحليل بالذكاء الاصطناعي", `LOCAL_FALLBACK` "تحليل محلي من نتائج المطابقة".
 4. If the request itself fails (network, `429`, `500`), hide the section or offer a retry. The cards still have `explanationAr` and `missingCoreTopics`.
-5. Render every text as plain text, never as HTML. Request it once per opened report; do not poll.
+5. If `aiPending` is `true`, keep the local texts on screen and ask again every 30 seconds, at most 6 times. Replace the texts when `source` becomes `NVIDIA_AI`.
+6. Render every text as plain text, never as HTML.
 
 ```js
 const response = await fetch(`/api/assessments/${id}/ai-insights`);

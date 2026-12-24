@@ -24,7 +24,15 @@ export const topicNames = (topics: { topicId: string; nameAr: string | null }[])
 export function insightContext(report: Report) {
   const names = (status: Card["status"]) => report.cards.filter((card) => card.status === status).map((card) => card.targetNameAr);
   return {
-    totals: { damascusCourses: report.targetCount, proposed: report.assignedCount, needReview: report.statusCounts.NEEDS_REVIEW, weak: report.statusCounts.WEAK, noOverlap: report.statusCounts.NO_MATCH },
+    // Separate groups that add up to the total, except for the review count, which is part of the proposals.
+    totals: {
+      damascusCourses: report.targetCount,
+      withProposal: report.assignedCount,
+      proposalsThatNeedReview: report.cards.filter((card) => card.assigned && card.status === "NEEDS_REVIEW").length,
+      needManualChoiceWithoutProposal: reviewedCards(report).filter((card) => !card.assigned).length,
+      weakWithoutProposal: report.statusCounts.WEAK,
+      noDocumentedOverlap: report.statusCounts.NO_MATCH,
+    },
     courses: reviewedCards(report).map((card, index) => {
       const basis = (card.assigned ?? card.bestComparison)!;
       return {

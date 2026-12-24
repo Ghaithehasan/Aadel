@@ -1,0 +1,214 @@
+{
+  "insights": {
+    "assessmentId": "b0050ea3-0d2d-408a-9866-103f62536087",
+    "source": "NVIDIA_AI",
+    "aiPending": false,
+    "model": "thinkingmachines/inkling-2-mini",
+    "promptVersion": "insights-v1",
+    "generatedAt": "2026-12-24T13:04:47.803Z",
+    "summaryAr": "النتيجة الأولية: من 12 مقررًا في جامعة دمشق، توجد 5 مقترحات كلها تحتاج مراجعة، ولا توجد مقترحات بلا مراجعة. ثلاثة مقررات ضعيفة بلا مقترح هي مبادئ عمل الحاسوب وتحليل 2 والبرمجة 2، وأربعة مقررات بلا تداخل موثق هي جبر عام واللغة الإنجليزية 1 واللغة الإنجليزية 2 واللغة العربية. هذه مقترحات أولية، والكلية هي من يقرر.",
+    "nextStepsAr": [
+      "راجع كل مقترح مع مقررات دمشق واطلب من الكلية تأكيد الاعتماد أو الرفض.",
+      "احضر المناهج الرسمية للمقررات الخمسة، ووثّق الموضوعات الأساسية المفقودة أو أثبت ما يقابلها.",
+      "ادرس الموضوعات الأساسية المفقودة في المقررات الخمسة، وأكمل مبادئ عمل الحاسوب وتحليل 2 والبرمجة 2."
+    ],
+    "courses": [
+      {
+        "targetId": "DU-Y1-S1-01",
+        "targetNameAr": "تحليل 1",
+        "status": "NEEDS_REVIEW",
+        "sourceCode": "MATH119",
+        "coveragePct": 51.6,
+        "explanationAr": "MATH119 يغطي 51.6% فقط ويتقاسم قاعدة السلسلة والاستمرار مع المقرر لكن التغطية جزئية وموضوعات أساسية غير موثقة وتعارض يحتاج تدقيقًا.",
+        "missingCoreTopics": [
+          {
+            "nameAr": "اختبارات تقارب المتسلسلات",
+            "nameEn": "Series convergence tests",
+            "topicId": "CALC_CONVERGENCE"
+          },
+          {
+            "nameAr": "مجموعة تعريف التابع",
+            "nameEn": "Domain of a function",
+            "topicId": "CALC_DOMAIN"
+          },
+          {
+            "nameAr": "زوجية التوابع ودوريتها واطرادها ومحدوديتها",
+            "nameEn": "Parity, periodicity, monotonicity and boundedness of functions",
+            "topicId": "CALC_FUNCTION_PROPERTIES"
+          },
+          {
+            "nameAr": "المتتاليات",
+            "nameEn": "Sequences",
+            "topicId": "CALC_SEQUENCES"
+          },
+          {
+            "nameAr": "تقارب المتتاليات ونهاياتها",
+            "nameEn": "Convergence and limits of sequences",
+            "topicId": "CALC_SEQUENCE_LIMITS"
+          },
+          {
+            "nameAr": "المتسلسلات اللانهائية",
+            "nameEn": "Infinite series",
+            "topicId": "CALC_SERIES"
+          }
+        ],
+        "topicAdviceAr": "ادرس المتتاليات وتقارب المتتاليات ونهاياتها والمتسلسلات اللانهائية، أو قدّم منهجًا رسميًا يثبت هذه الموضوعات."
+      },
+      {
+        "targetId": "DU-Y1-S1-04",
+        "targetNameAr": "البرمجة 1",
+        "status": "NEEDS_REVIEW",
+        "sourceCode": "CENG111",
+        "coveragePct": 64.6,
+        "explanationAr": "CENG111 يغطي 64.6% فقط ويتقاسم تصميم الخوارزميات وتنفيذها مع المقرر لكن التغطية جزئية وموضوعات أساسية غير موثقة.",
+        "missingCoreTopics": [
+          {
+            "nameAr": "المصفوفات البرمجية",
+            "nameEn": "Arrays",
+            "topicId": "PROG_ARRAYS"
+          },
+          {
+            "nameAr": "البرمجة بلغة C++",
+            "nameEn": "C++ programming",
+            "topicId": "PROG_CPP"
+          },
+          {
+            "nameAr": "البنى في C",
+            "nameEn": "C structures",
+            "topicId": "PROG_STRUCT"
+          }
+        ],
+        "topicAdviceAr": "ادرس المصفوفات البرمجية والبنى في C والبرمجة بلغة C++، أو قدّم منهجًا رسميًا يثبتها."
+      },
+      {
+        "targetId": "DU-Y1-S1-06",
+        "targetNameAr": "الفيزياء",
+        "status": "NEEDS_REVIEW",
+        "sourceCode": "PHYS105",
+        "coveragePct": 53.8,
+        "explanationAr": "PHYS105 يغطي 53.8% فقط ويتقاسم المتجهات وديناميكا الجسيم مع المقرر لكن التغطية جزئية وموضوعات أساسية غير موثقة.",
+        "missingCoreTopics": [
+          {
+            "nameAr": "الشحنة الكهربائية",
+            "nameEn": "Electric charge",
+            "topicId": "EM_CHARGE"
+          },
+          {
+            "nameAr": "قانون كولوم",
+            "nameEn": "Coulomb's law",
+            "topicId": "EM_COULOMB"
+          },
+          {
+            "nameAr": "الحقل الكهربائي",
+            "nameEn": "Electric field",
+            "topicId": "EM_E_FIELD"
+          },
+          {
+            "nameAr": "الكمون الكهربائي",
+            "nameEn": "Electric potential",
+            "topicId": "EM_POTENTIAL"
+          },
+          {
+            "nameAr": "المقادير الفيزيائية والواحدات والتحليل البعدي",
+            "nameEn": "Physical quantities, units and dimensional analysis",
+            "topicId": "PHYS_DIMENSIONS"
+          },
+          {
+            "nameAr": "أثر دوبلر",
+            "nameEn": "Doppler effect",
+            "topicId": "WAVE_DOPPLER"
+          },
+          {
+            "nameAr": "خواص الأمواج وأنواعها",
+            "nameEn": "Wave properties and types",
+            "topicId": "WAVE_PROPERTIES"
+          },
+          {
+            "nameAr": "الأمواج الصوتية وسوية الشدة",
+            "nameEn": "Sound waves and intensity level",
+            "topicId": "WAVE_SOUND"
+          }
+        ],
+        "topicAdviceAr": "ادرس الشحنة الكهربائية وقانون كولوم والحقل الكهربائي والكمون الكهربائي، أو قدّم منهجًا رسميًا يثبتها."
+      },
+      {
+        "targetId": "DU-Y1-S2-01",
+        "targetNameAr": "جبر خطي",
+        "status": "NEEDS_REVIEW",
+        "sourceCode": "MATH260",
+        "coveragePct": 84.7,
+        "explanationAr": "MATH260 يغطي 84.7% ويتقاسم المحددات والتقطير مع المقرر لكن موضوعات أساسية لم يوثَّق ما يقابلها.",
+        "missingCoreTopics": [
+          {
+            "nameAr": "المعادلة المميزة ومبرهنة كايلي هاملتون",
+            "nameEn": "Characteristic equation and Cayley–Hamilton theorem",
+            "topicId": "LA_CHARACTERISTIC_EQUATION"
+          },
+          {
+            "nameAr": "نواة التحويل الخطي وصورته",
+            "nameEn": "Kernel and image of a linear map",
+            "topicId": "LA_KERNEL_IMAGE"
+          },
+          {
+            "nameAr": "أنواع المصفوفات الخاصة",
+            "nameEn": "Special types of matrices",
+            "topicId": "LA_SPECIAL_MATRICES"
+          }
+        ],
+        "topicAdviceAr": "ادرس المعادلة المميزة ومبرهنة كايلي هاملتون ونواة التحويل الخطي وصورته وأنواع المصفوفات الخاصة، أو قدّم منهجًا رسميًا يثبتها."
+      },
+      {
+        "targetId": "DU-Y1-S2-06",
+        "targetNameAr": "الدارات الكهربائية والإلكترونية",
+        "status": "NEEDS_REVIEW",
+        "sourceCode": "PHYS106",
+        "coveragePct": 53.3,
+        "explanationAr": "PHYS106 يغطي 53.3% فقط ويتقاسم قانون أوم وقانوني كيرشوف للتيار والجهد مع المقرر لكن التغطية جزئية وموضوعات أساسية غير موثقة.",
+        "missingCoreTopics": [
+          {
+            "nameAr": "الترانزستور ثنائي القطبية",
+            "nameEn": "Bipolar junction transistors",
+            "topicId": "CIR_BJT"
+          },
+          {
+            "nameAr": "الوصلة P-N ودارات الديود",
+            "nameEn": "P–N junction and diode circuits",
+            "topicId": "CIR_DIODES"
+          },
+          {
+            "nameAr": "مقسم الجهد ومقسم التيار",
+            "nameEn": "Voltage and current dividers",
+            "topicId": "CIR_DIVIDERS"
+          },
+          {
+            "nameAr": "نظرية نورتن",
+            "nameEn": "Norton's theorem",
+            "topicId": "CIR_NORTON"
+          },
+          {
+            "nameAr": "أنصاف النواقل والإشابة",
+            "nameEn": "Semiconductors and doping",
+            "topicId": "CIR_SEMICONDUCTORS"
+          },
+          {
+            "nameAr": "تحويل المنابع",
+            "nameEn": "Source transformation",
+            "topicId": "CIR_SOURCE_TRANSFORMATION"
+          },
+          {
+            "nameAr": "نظرية التراكب",
+            "nameEn": "Superposition theorem",
+            "topicId": "CIR_SUPERPOSITION"
+          },
+          {
+            "nameAr": "نظرية ثيفنين",
+            "nameEn": "Thévenin's theorem",
+            "topicId": "CIR_THEVENIN"
+          }
+        ],
+        "topicAdviceAr": "ادرس الترانزستور ثنائي القطبية والوصلة P-N ودارات الديود ومقسم الجهد ومقسم التيار، أو قدّم منهجًا رسميًا يثبتها."
+      }
+    ],
+    "disclaimerAr": "تقرير مبدئي غير رسمي. تقيس النسب مدى تغطية الموضوعات الموثقة، ولا تمثل احتمال القبول، ويبقى القرار للكلية."
+  }
+}

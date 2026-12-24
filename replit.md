@@ -6,7 +6,7 @@ Academic course equivalency platform (university Buildthon). Express + TypeScrip
 - Workflow "Start application" runs `npm run dev` on port 8000.
 - `npm run db:migrate`, `npm run db:seed`, `npm test`, `npm run build && npm start`.
 - Details: `docs/PHASE-1-REPORT.md`, `docs/PHASE-2-REPORT.md`, `docs/PHASE-3-REPORT.md`. Final audit: `docs/FINAL-BACKEND-VERIFICATION.md`. Frontend contract: `docs/API-Contract.md` (a test keeps it in step with the code).
-- AI insights (optional, NVIDIA): `docs/AI-INTEGRATION-REPORT.md`. Needs the secret `NVIDIA_API_KEY`; without it the backend answers with local Arabic texts. Bump `PROMPT_VERSION` when the prompt, context or validation changes.
+- AI insights (optional, NVIDIA): `docs/AI-INTEGRATION-REPORT.md`. Needs the secret `NVIDIA_API_KEY`; without it the backend answers with local Arabic texts. The model takes 80 to 140 seconds, so requests are answered within 8 seconds and the AI text is cached for the next one. Bump `PROMPT_VERSION` when the prompt, context or validation changes.
 - `npm run verify:journey` runs the full student journey against the production build.
 
 ## Constraints from the user

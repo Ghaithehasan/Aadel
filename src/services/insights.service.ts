@@ -8,11 +8,15 @@ import type { AssessmentRepository } from "../repositories/assessment.repository
 import type { InsightsRepository } from "../repositories/insights.repository.js";
 import type { Report } from "./report.service.js";
 
+/** Every request is answered within this time. A slower AI answer is stored for the next request. */
+export const RESPONSE_LIMIT_MS = 8_000;
+
 /** Adds the facts from the saved report, so percentages and statuses never come from the AI or the cache. */
-function present(report: Report, texts: AiInsights, generatedAt: Date | null) {
+function present(report: Report, texts: AiInsights, generatedAt: Date | null, aiPending = false) {
   return {
     assessmentId: report.assessmentId,
     source: generatedAt ? ("NVIDIA_AI" as const) : ("LOCAL_FALLBACK" as const),
+    aiPending,
     model: generatedAt ? NVIDIA_MODEL : null,
     promptVersion: generatedAt ? PROMPT_VERSION : null,
     generatedAt,
@@ -67,7 +71,11 @@ export function createInsightsService(assessments: AssessmentRepository, cache: 
         result = generate(assessment.report).finally(() => running.delete(id));
         running.set(id, result);
       }
-      return result;
+      let timer: NodeJS.Timeout;
+      const limit = new Promise<Awaited<typeof result>>((resolve) => {
+        timer = setTimeout(() => resolve(present(assessment.report!, localInsights(assessment.report!), null, true)), RESPONSE_LIMIT_MS);
+      });
+      return Promise.race([result, limit]).finally(() => clearTimeout(timer));
     },
   };
 }

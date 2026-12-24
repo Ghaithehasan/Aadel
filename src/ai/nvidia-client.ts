@@ -2,7 +2,8 @@ import { z } from "zod";
 
 export const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
 export const NVIDIA_MODEL = "thinkingmachines/inkling-2-mini";
-export const AI_TIMEOUT_MS = 8_000;
+/** The model needs about 80 to 140 seconds. No student waits for this: see RESPONSE_LIMIT_MS in insights.service.ts. */
+export const AI_TIMEOUT_MS = 180_000;
 
 /** The message is safe to log: it never contains the key, the prompt or the provider's text. */
 export class AiError extends Error {}
@@ -33,7 +34,7 @@ export function createNvidiaClient(apiKey: string | undefined, options: { url?: 
             messages: [{ role: "user", content: prompt }],
             temperature: 0.3,
             top_p: 1,
-            max_tokens: 1024,
+            max_tokens: 6144, // Includes the model's reasoning, which alone can use more than 1024.
             stream: false,
             reasoning_effort: "high",
           }),

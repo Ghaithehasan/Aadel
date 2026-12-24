@@ -7,7 +7,7 @@ import { after, before, beforeEach, describe, it } from "node:test";
 import type pg from "pg";
 import { insightContext } from "../src/ai/insight-context.js";
 import { validateInsights } from "../src/ai/insight-validation.js";
-import { AI_TIMEOUT_MS, createNvidiaClient, NVIDIA_MODEL } from "../src/ai/nvidia-client.js";
+import { createNvidiaClient, NVIDIA_MODEL } from "../src/ai/nvidia-client.js";
 import { createApp } from "../src/app.js";
 import { loadConfig } from "../src/config.js";
 import { createPool } from "../src/db/pool.js";
@@ -45,7 +45,7 @@ interface Answer {
 const dataOf = (body: any) => JSON.parse(body.messages[0].content.split("\nDATA:\n")[1]);
 function goodAnswer(data: any): Answer {
   return {
-    summary: `لديك ${data.totals.proposed} مقررات مقترحة من أصل ${data.totals.damascusCourses}، وهي نتيجة مبدئية.`,
+    summary: `لديك ${data.totals.withProposal} مقررات مقترحة من أصل ${data.totals.damascusCourses}، وهي نتيجة مبدئية.`,
     steps: ["جهّز التوصيف الرسمي لكل مقرر مقترح.", "اعرض التقرير على الكلية لاتخاذ القرار."],
     courses: data.courses.map((c: any) => ({
       id: c.id,
@@ -105,10 +105,11 @@ const originals = { warn: console.warn, error: console.error };
 let logs: string[] = [];
 console.warn = console.error = (...args: unknown[]) => void logs.push(args.map(String).join(" "));
 
-function assertFallback(result: { status: number; json: any }, report: any) {
+function assertFallback(result: { status: number; json: any }, report: any, aiPending = false) {
   assert.equal(result.status, 200);
   const { insights } = result.json;
   assert.deepEqual([insights.source, insights.model, insights.promptVersion, insights.generatedAt], ["LOCAL_FALLBACK", null, null, null]);
+  assert.equal(insights.aiPending, aiPending);
   assert.ok(insights.summaryAr.includes("12") && insights.nextStepsAr.length > 0);
   for (const course of insights.courses) {
     const card = report.cards.find((c: any) => c.targetId === course.targetId);
@@ -167,7 +168,7 @@ describe("AI insights: successful response", () => {
     const { headers, body } = calls[0]!;
     assert.equal(headers.authorization, `Bearer ${KEY}`);
     const { messages, ...settings } = body;
-    assert.deepEqual(settings, { model: NVIDIA_MODEL, temperature: 0.3, top_p: 1, max_tokens: 1024, stream: false, reasoning_effort: "high" });
+    assert.deepEqual(settings, { model: NVIDIA_MODEL, temperature: 0.3, top_p: 1, max_tokens: 6144, stream: false, reasoning_effort: "high" });
     const sent = JSON.stringify(body);
     for (const secret of ["Private Person", "@example.com", password, "private-file-name", assessment.id, owner.split("=")[1]!, "IMPORT DATA", "grade"]) assert.ok(!sent.includes(secret), secret);
     assert.deepEqual(Object.keys(dataOf(body)), ["totals", "courses", "weakCourses", "noOverlapCourses"]);
@@ -269,23 +270,26 @@ describe("AI insights: automatic local fallback", () => {
     assert.ok(![...logs, JSON.stringify([malformed, refused])].some((text) => text.includes(KEY)));
   });
 
-  it("times out after 8 seconds in total, without delaying the report", async () => {
-    assert.equal(AI_TIMEOUT_MS, 8_000);
-    provider = (_req, res) => {
-      res.writeHead(200);
-      const drip = setInterval(() => res.write(" "), 500); // Keeps sending, so only a total limit stops it.
-      res.on("close", () => clearInterval(drip));
-    };
+  it("stops a provider that never answers", async () => {
+    provider = () => {};
+    await expectFallback(await serve({ timeoutMs: 200 }), "timeout");
+  });
+
+  it("answers within 8 seconds without delaying the report, and stores a slower AI answer", async () => {
+    const { id, report } = await completed();
+    provider = (req, res, body) => setTimeout(() => works(req, res, body), 9_000);
     const start = Date.now();
     const pending = app.insights(id);
     const read = await app.call(`/api/assessments/${id}`, { cookie: owner });
     assert.deepEqual(read.json.assessment.report, report);
     assert.ok(Date.now() - start < 2_000);
-    assertFallback(await pending, report);
+    assertFallback(await pending, report, true);
     const elapsed = Date.now() - start;
     assert.ok(elapsed > 7_500 && elapsed < 9_000, `${elapsed} ms`);
-    provider = () => {}; // Never answers.
-    await expectFallback(await serve({ timeoutMs: 200 }), "timeout");
+    const later = await app.insights(id);
+    assert.deepEqual([later.json.insights.source, later.json.insights.aiPending], ["NVIDIA_AI", false]);
+    assert.equal(calls.length, 1, "the second request joins the running one");
+    assert.equal((await cachedRows(id)).length, 1);
   });
 
   it("invalid AI responses", async () => {
