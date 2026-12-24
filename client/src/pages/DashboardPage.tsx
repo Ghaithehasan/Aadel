@@ -9,12 +9,13 @@ import { TableSkeleton } from "../components/Skeleton";
 import { useAuth } from "../hooks/useAuth";
 import { AppShell } from "../layouts/AppShell";
 import type { ReportRecordView } from "../types/api";
-import { ILLUSTRATIVE_EXAMPLES } from "../utils/format";
+import { ILLUSTRATIVE_EXAMPLES, MATCH_STATUS_META, type Tone } from "../utils/format";
 
 interface HeroSample {
   sourceCode: string;
   coveragePct: number;
   targetNameAr: string;
+  tone?: Tone;
 }
 
 export function DashboardPage() {
@@ -49,6 +50,7 @@ export function DashboardPage() {
                   sourceCode: c.sourceCode!,
                   coveragePct: c.coveragePct ?? 0,
                   targetNameAr: c.targetNameAr,
+                  tone: MATCH_STATUS_META[c.status].tone,
                 }));
               if (top.length > 0) {
                 setHeroItems(top);
@@ -71,7 +73,7 @@ export function DashboardPage() {
 
   return (
     <AppShell activeNav="dashboard">
-      <h1 className="mb-6 text-[26px] leading-[1.5] sm:text-[30px]">
+      <h1 className="page-title mb-6">
         أَهلاً {firstName}، جاهز لخطوتك الأكاديمية القادمة؟
       </h1>
 
@@ -81,7 +83,7 @@ export function DashboardPage() {
         aria-labelledby="hero-title"
       >
         <div>
-          <p className="mb-2 text-sm font-medium text-emerald-mist">ابدأ خطوتك الأكاديمية</p>
+          <p className="eyebrow">ابدأ خطوتك الأكاديمية</p>
           <h2 id="hero-title" className="text-2xl leading-[1.5]">
             اعرف ما الذي تغطيه دراستك قبل أن تنتقل
           </h2>
@@ -107,7 +109,7 @@ export function DashboardPage() {
               className="grid grid-cols-[76px_1fr_76px] items-center gap-4"
             >
               <span className="en text-right text-sm font-semibold text-white">{item.sourceCode}</span>
-              <EqualsBar pct={item.coveragePct} tone="success" label={item.targetNameAr} dark />
+              <EqualsBar pct={item.coveragePct} tone={item.tone ?? "success"} label={item.targetNameAr} dark />
               <span className="text-sm font-semibold text-white">{item.targetNameAr}</span>
             </div>
           ))}
@@ -196,7 +198,7 @@ export function DashboardPage() {
       {/* Recent reports */}
       <section className="mt-10" aria-labelledby="recent-title">
         <div className="mb-4 flex items-center justify-between">
-          <h2 id="recent-title" className="text-xl">
+          <h2 id="recent-title" className="section-title">
             أحدث التقارير
           </h2>
           <Link className="btn btn-quiet !px-3 text-emerald-dark" to="/reports">
@@ -218,7 +220,9 @@ export function DashboardPage() {
           ) : recent === null ? (
             <TableSkeleton rows={3} />
           ) : recent.length > 0 ? (
-            <ReportsTable rows={recent} />
+            <div className="animate-fade">
+              <ReportsTable rows={recent} />
+            </div>
           ) : (
             <EmptyState
               title="لم تنشئ أي تقرير بعد"

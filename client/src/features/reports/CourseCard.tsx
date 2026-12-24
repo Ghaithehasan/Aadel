@@ -2,7 +2,16 @@ import { ArrowLeft } from "lucide-react";
 import { EqualsBar } from "../../components/EqualsBar";
 import { MatchStatusBadge } from "../../components/StatusBadge";
 import type { ReportCard } from "../../types/api";
-import { formatPct, MATCH_STATUS_META } from "../../utils/format";
+import { formatPct, MATCH_STATUS_META, type Tone } from "../../utils/format";
+
+// "!" keeps the accent when the card hover changes the border colour.
+const ACCENT: Record<Tone, string> = {
+  success: "!border-s-success",
+  warning: "!border-s-warning",
+  danger: "!border-s-danger",
+  info: "!border-s-info",
+  muted: "!border-s-muted",
+};
 
 interface CourseCardProps {
   card: ReportCard;
@@ -19,7 +28,7 @@ export function CourseCard({ card, onOpenDetails }: CourseCardProps) {
   return (
     <article
       className={`card-interactive flex flex-col p-5 animate-card ${
-        isAssigned ? "border-r-4 border-r-emerald" : isWeakBest ? "border-dashed" : ""
+        isAssigned ? `border-s-4 ${ACCENT[meta.tone]}` : isWeakBest ? "border-dashed" : ""
       }`}
       data-course-id={card.targetId}
       data-status={card.status}
@@ -30,7 +39,7 @@ export function CourseCard({ card, onOpenDetails }: CourseCardProps) {
           <p className="mt-0.5 text-sm text-ink-mid">
             {isAssigned ? (
               <>
-                <span className="font-medium text-emerald-dark">مقرر مقابل مقترح: </span>
+                <span className="font-medium">مقرر مقابل مقترح: </span>
                 <span className="en font-semibold text-navy">{card.sourceCode}</span>
               </>
             ) : isWeakBest && card.bestComparison ? (
@@ -44,7 +53,10 @@ export function CourseCard({ card, onOpenDetails }: CourseCardProps) {
           </p>
         </div>
 
-        <strong className="num shrink-0 text-2xl font-bold text-navy">{formatPct(coverage)}</strong>
+        <span className="shrink-0 text-left">
+          <strong className="num block text-2xl font-bold leading-7 text-navy">{formatPct(coverage)}</strong>
+          <span className="block text-xs text-ink-soft">تغطية</span>
+        </span>
       </div>
 
       <EqualsBar

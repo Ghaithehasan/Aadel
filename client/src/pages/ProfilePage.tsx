@@ -92,7 +92,7 @@ export function ProfilePage() {
 
   return (
     <AppShell activeNav="profile">
-      <h1 className="mb-6 text-[26px] leading-[1.5] sm:text-[30px]">الملف الشخصي</h1>
+      <h1 className="page-title mb-6">الملف الشخصي</h1>
 
       <section className="card max-w-2xl p-6 sm:p-8" aria-label="بيانات الحساب">
         <div className="mb-8 flex items-center gap-4">

@@ -10,7 +10,7 @@ Academic course equivalency platform (university Buildthon). Express + TypeScrip
 - `npm run verify:journey` runs the full student journey against the production build.
 
 ## Constraints from the user
-- Student UI: supplied HTML/Tailwind/vanilla JS design in `frontend/`, served by Express from the same address as the API. All data goes through `frontend/assets/js/api.js`; no mock results. Rebuild styles with the command in `tailwind.config.js` after using new classes.
+- Student UI: React + TypeScript + Tailwind in `client/src/` (it replaced the earlier `frontend/` HTML pages, which are only a fallback). Express serves the built `dist/client` from the same address as the API, so run `npm run build:client` to see UI changes in the preview. All data goes through `client/src/api/`; no mock results.
 - `001-aadel.sql` (root, read by `seed.mjs`) is the schema authority; do not redesign the database. `002-ai-insights.sql` only adds the AI cache table.
 - Do not generate or modify academic data in `knowledge-base/`; only METU and Damascus are operational.
 - Reuse `seed.mjs` and `engine/match.mjs` without rewriting them; `docs/Matching-Engine.md` is the matching contract.

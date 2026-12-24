@@ -67,7 +67,7 @@ export function AiInsightsSection({ assessmentId }: { assessmentId: string }) {
       aria-live="polite"
     >
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-        <h2 id="insights-title" className="flex items-center gap-2 text-xl font-semibold text-navy">
+        <h2 id="insights-title" className="section-title flex items-center gap-2">
           <Sparkles className="h-5 w-5 text-emerald-dark" aria-hidden="true" />
           <span>التحليل الذكي والتوصيات الأكاديمية</span>
         </h2>
@@ -111,7 +111,7 @@ export function AiInsightsSection({ assessmentId }: { assessmentId: string }) {
           </button>
         </div>
       ) : insights ? (
-        <div>
+        <div className="animate-fade">
           <p className="leading-8 text-ink">{insights.summaryAr}</p>
 
           {insights.nextStepsAr.length > 0 && (
@@ -133,18 +133,15 @@ export function AiInsightsSection({ assessmentId }: { assessmentId: string }) {
               <h3 className="mb-2 mt-6 text-lg font-semibold text-navy">توصيات لكل مقرر</h3>
               <div className="border-t border-line">
                 {insights.courses.map((course) => (
-                  <details key={course.targetId} className="group border-b border-line">
-                    <summary className="flex min-h-[48px] cursor-pointer list-none items-center gap-3 py-2 [&::-webkit-details-marker]:hidden">
+                  <details key={course.targetId} className="disclosure border-b border-line">
+                    <summary className="flex min-h-[48px] items-center gap-3 px-2 py-2">
                       <span className="flex-1 font-medium text-navy">{course.targetNameAr}</span>
                       {course.sourceCode && (
                         <span className="en text-sm text-ink-mid">{course.sourceCode}</span>
                       )}
-                      <ChevronDown
-                        className="h-4 w-4 shrink-0 text-ink-soft transition-transform group-open:rotate-180"
-                        aria-hidden="true"
-                      />
+                      <ChevronDown className="chevron h-4 w-4" aria-hidden="true" />
                     </summary>
-                    <div className="space-y-3 pb-4 leading-8">
+                    <div className="space-y-3 px-2 pb-4 pt-1 leading-8">
                       <p>{course.explanationAr}</p>
                       <p className="rounded-card bg-canvas p-4 text-ink-mid">{course.topicAdviceAr}</p>
                     </div>

@@ -33,10 +33,6 @@ outputType = "console"
 localPort = 8000
 externalPort = 80
 
-[[ports]]
-localPort = 8095
-externalPort = 3000
-
 [deployment]
 deploymentTarget = "autoscale"
 run = ["bash", "-c", "node seed.mjs && node dist/db/migrate.js && NODE_ENV=production node dist/server.js"]

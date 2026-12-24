@@ -22,7 +22,7 @@ export const MATCH_STATUS_META: Record<MatchStatus, StatusMeta> = {
     label: "مرشح للمعادلة",
     summaryLabel: "مرشحة للمعادلة",
     tone: "success",
-    color: "#16A34A",
+    color: "#059669",
   },
   NEEDS_REVIEW: {
     label: "يحتاج إلى مراجعة",

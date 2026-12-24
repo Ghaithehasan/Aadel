@@ -11,7 +11,7 @@ export function PlacementCard({ placement }: { placement: PlacementRecommendatio
       aria-labelledby="placement-title"
       data-placement={placement.year}
     >
-      <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-card bg-emerald-mist text-emerald-dark">
+      <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-card bg-navy-mist text-navy">
         <GraduationCap className="h-8 w-8" aria-hidden="true" />
       </span>
 

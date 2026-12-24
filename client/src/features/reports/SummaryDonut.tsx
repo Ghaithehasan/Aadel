@@ -67,7 +67,7 @@ export function SummaryDonut({
       </div>
 
       <div>
-        <h2 id="summary-title" className="mb-1 text-xl font-semibold text-navy">
+        <h2 id="summary-title" className="section-title mb-1">
           ملخص النتائج
         </h2>
         <p className="mb-4 text-ink-mid">

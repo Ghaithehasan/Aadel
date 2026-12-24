@@ -14,7 +14,7 @@ export function AuthLayout({ children }: { children: ReactNode }) {
       </main>
 
       <section
-        className="hidden min-h-screen flex-col bg-navy p-12 text-white lg:flex xl:p-16"
+        className="on-navy hidden min-h-screen flex-col bg-navy p-12 text-white lg:flex xl:p-16"
         style={{
           backgroundImage:
             "radial-gradient(circle at 18% 20%, rgb(5 150 105 / 0.2), transparent 46%), linear-gradient(155deg, #14283F 0%, #102033 100%)",
@@ -26,7 +26,7 @@ export function AuthLayout({ children }: { children: ReactNode }) {
         </div>
 
         <div className="my-auto w-full max-w-lg py-12">
-          <p className="mb-3 text-sm font-medium text-emerald-mist/90">مقارنة أكاديمية مبنية على الأدلة</p>
+          <p className="eyebrow !mb-3">مقارنة أكاديمية مبنية على الأدلة</p>
           <h2 className="mb-10 text-[34px] font-semibold leading-[1.45] text-white">
             محتواك العلمي يستحق مقارنة دقيقة وواضحة.
           </h2>

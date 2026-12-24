@@ -165,12 +165,12 @@ export function ReportPage() {
 
   return (
     <AppShell activeNav="reports">
-      <div id="report">
+      <div id="report" className="animate-fade">
         {/* Report Hero */}
         <section className="hero p-6 sm:p-8 print:p-5">
           <div className="flex flex-wrap items-start justify-between gap-5">
             <div>
-              <p className="mb-1 text-sm font-medium text-emerald-mist">تقريرك الأكاديمي صار جاهزاً</p>
+              <p className="eyebrow">تقريرك الأكاديمي صار جاهزاً</p>
               <h1 className="text-[28px] leading-[1.4] sm:text-[34px]">تقرير المعادلة الأكاديمية</h1>
 
               <div className="mt-3 flex flex-wrap gap-2">
@@ -193,7 +193,7 @@ export function ReportPage() {
             <div className="no-print flex flex-wrap gap-2">
               <button
                 type="button"
-                className="btn border border-white/30 text-white hover:bg-white/10"
+                className="btn btn-on-navy"
                 onClick={() => window.print()}
               >
                 <Printer className="h-4 w-4" aria-hidden="true" />
@@ -273,11 +273,11 @@ export function ReportPage() {
         <section className="mt-10 print:mt-0 print:break-before-page" aria-labelledby="results-title">
           <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h2 id="results-title" className="text-2xl">
+              <h2 id="results-title" className="section-title !text-2xl">
                 نتائج المقررات
               </h2>
               <p className="mt-1 text-sm text-ink-mid">
-                البطاقات ذات الحد الأخضر تمثّل مقرراً مقابلاً مقترحاً، بينما البطاقات المتقطّعة تعرض أقرب مقارنة ضعيفة فقط.
+                الشريط الجانبي الملوّن يعني وجود مقرر مقابل مقترح، ولونه يعبّر عن حالته. البطاقة المتقطّعة تعرض أقرب مقارنة ضعيفة فقط.
               </p>
             </div>
             <div className="flex items-center gap-3 text-sm text-ink-mid">
@@ -318,8 +318,9 @@ export function ReportPage() {
             if (!semesterCards.length) return null;
             return (
               <section key={semester} className="mb-8" data-semester={semester}>
-                <h3 className="mb-4 text-lg font-semibold text-navy">
-                  الفصل {semester === 1 ? "الأول" : "الثاني"}
+                <h3 className="mb-4 flex items-center gap-3 text-lg font-semibold text-navy">
+                  <span>الفصل {semester === 1 ? "الأول" : "الثاني"}</span>
+                  <span className="h-px flex-1 bg-line" aria-hidden="true" />
                 </h3>
                 <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
                   {semesterCards.map((card) => (
@@ -338,7 +339,7 @@ export function ReportPage() {
         {/* Excluded rows */}
         {report.excludedRows.length > 0 && (
           <section className="card mb-8 p-6" aria-labelledby="excluded-title">
-            <h2 id="excluded-title" className="mb-3 text-xl">
+            <h2 id="excluded-title" className="section-title mb-3">
               مقررات لم تدخل في المقارنة
             </h2>
             <ul className="space-y-3">

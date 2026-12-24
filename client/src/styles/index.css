@@ -97,6 +97,11 @@
   :focus-visible {
     @apply outline outline-2 outline-offset-2 outline-emerald;
   }
+  /* Lighter focus ring on navy surfaces so it stays visible. */
+  .hero :focus-visible,
+  .on-navy :focus-visible {
+    @apply outline-emerald-light;
+  }
   .en {
     @apply font-latin;
     unicode-bidi: isolate;
@@ -110,15 +115,44 @@
 }
 
 @layer components {
+  /* Type scale */
+  .page-title {
+    @apply text-[26px] font-bold leading-[1.45] text-navy sm:text-[30px];
+  }
+  .section-title {
+    @apply text-xl font-semibold leading-8 text-navy;
+  }
+  /* Small label marked with the two-bar AADEL motif. */
+  .eyebrow {
+    @apply mb-2 flex items-center gap-2 text-sm font-medium text-emerald-dark;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-[9px] w-3.5 shrink-0;
+    background: linear-gradient(currentColor, currentColor) top / 100% 3px no-repeat,
+      linear-gradient(currentColor, currentColor) bottom / 100% 3px no-repeat;
+  }
+  .hero .eyebrow,
+  .on-navy .eyebrow {
+    @apply text-emerald-light;
+  }
+
   /* Buttons */
   .btn {
-    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-field px-5 py-2 font-medium transition-all duration-150 active:scale-[0.985] disabled:cursor-not-allowed disabled:opacity-50 disabled:active:scale-100;
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-field border border-transparent px-5 py-2 font-medium transition-all duration-150 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 disabled:active:scale-100;
   }
   .btn-primary {
     @apply bg-emerald-dark text-white shadow-sm hover:bg-[#03664a] hover:shadow;
   }
+  /* A clearly inactive button, not a paler version of the active one. */
+  .btn-primary:disabled {
+    @apply border-line bg-muted-mist text-ink-soft opacity-100 shadow-none;
+  }
   .btn-secondary {
-    @apply border border-line bg-surface text-navy hover:border-muted hover:bg-canvas;
+    @apply border-line bg-surface text-navy hover:border-line-strong hover:bg-canvas;
+  }
+  .btn-on-navy {
+    @apply border-white/30 text-white hover:bg-white/10;
   }
   .btn-quiet {
     @apply text-ink-mid hover:bg-navy-mist hover:text-navy;
@@ -138,12 +172,12 @@
     @apply rounded-card border border-line bg-surface shadow-card;
   }
   .card-interactive {
-    @apply card transition-all duration-200 hover:border-muted/80 hover:shadow-hover;
+    @apply card transition-all duration-200 hover:-translate-y-px hover:border-line-strong hover:shadow-hover;
   }
   .hero {
     @apply rounded-panel bg-navy text-white;
-    background-image: radial-gradient(circle at 12% 18%, rgb(5 150 105 / 0.16), transparent 46%),
-      linear-gradient(135deg, #14283f 0%, #193452 100%);
+    background-image: radial-gradient(circle at 12% 18%, rgb(5 150 105 / 0.18), transparent 46%),
+      linear-gradient(150deg, #14283f 0%, #183250 100%);
   }
   .hero h1,
   .hero h2 {
@@ -155,7 +189,7 @@
     @apply mb-1.5 block text-sm font-medium text-navy;
   }
   .input {
-    @apply h-12 w-full rounded-field border border-line bg-surface px-4 text-ink transition-colors duration-150 placeholder:text-ink-soft hover:border-muted focus:border-emerald focus:outline-none focus:ring-4 focus:ring-emerald/10 disabled:bg-canvas disabled:text-ink-mid;
+    @apply h-12 w-full rounded-field border border-line bg-surface px-4 text-ink transition-colors duration-150 placeholder:text-ink-soft hover:border-line-strong focus:border-emerald focus:outline-none focus:ring-4 focus:ring-emerald/20 disabled:bg-canvas disabled:text-ink-mid;
   }
   .input[aria-invalid="true"] {
     @apply border-danger focus:ring-danger/10;
@@ -166,22 +200,22 @@
 
   /* Status badge */
   .badge {
-    @apply inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1 text-[13px] font-medium leading-5;
+    @apply inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1 text-[13px] font-medium leading-5 ring-1 ring-inset;
   }
   .tone-success {
-    @apply bg-success-mist text-success-ink;
+    @apply bg-success-mist text-success-ink ring-success/20;
   }
   .tone-warning {
-    @apply bg-warning-mist text-warning-ink;
+    @apply bg-warning-mist text-warning-ink ring-warning/25;
   }
   .tone-danger {
-    @apply bg-danger-mist text-danger-ink;
+    @apply bg-danger-mist text-danger-ink ring-danger/20;
   }
   .tone-info {
-    @apply bg-info-mist text-info-ink;
+    @apply bg-info-mist text-info-ink ring-info/20;
   }
   .tone-muted {
-    @apply bg-muted-mist text-muted-ink;
+    @apply bg-muted-mist text-muted-ink ring-muted/30;
   }
 
   /* Coverage equals bars: top = target requirement, bottom = documented coverage */
@@ -230,10 +264,14 @@
     @apply visible translate-x-0 shadow-lift;
   }
   .nav-link {
-    @apply relative flex min-h-[48px] items-center gap-3 rounded-field px-4 text-ink-mid transition-colors duration-150 hover:bg-canvas hover:text-navy;
+    @apply relative flex min-h-[48px] items-center gap-3 rounded-field px-4 text-ink-mid transition-colors duration-150 hover:bg-canvas hover:text-navy active:bg-navy-mist;
   }
   .nav-link[aria-current="page"] {
-    @apply bg-emerald-mist font-semibold text-emerald-dark;
+    @apply bg-navy-mist font-semibold text-navy;
+  }
+  .nav-link[aria-current="page"]::before {
+    content: "";
+    @apply absolute inset-y-3 right-0 w-1 rounded-full bg-emerald;
   }
   .page {
     @apply mx-auto w-full max-w-[1160px] px-4 pb-16 pt-6 sm:px-8 lg:pt-10;
@@ -258,10 +296,10 @@
     @apply relative;
   }
   .combo-trigger {
-    @apply flex min-h-[56px] w-full items-center gap-3 rounded-field border border-line bg-surface px-4 py-2 text-right transition-colors duration-150 hover:border-muted;
+    @apply flex min-h-[56px] w-full items-center gap-3 rounded-field border border-line bg-surface px-4 py-2 text-right transition-colors duration-150 hover:border-line-strong;
   }
   .combo-trigger[aria-expanded="true"] {
-    @apply border-emerald ring-4 ring-emerald/10;
+    @apply border-emerald ring-4 ring-emerald/20;
   }
   .combo-panel {
     @apply absolute inset-x-0 top-full z-20 mt-2 overflow-hidden rounded-card border border-line bg-surface shadow-lift;
@@ -336,6 +374,22 @@
   .concept {
     @apply h-5 rounded-[5px];
   }
+  /* Collapsible rows: hide the native marker; a chevron icon shows the state. */
+  .disclosure > summary {
+    @apply cursor-pointer list-none rounded-field transition-colors duration-150 hover:bg-canvas;
+  }
+  .disclosure > summary::-webkit-details-marker {
+    display: none;
+  }
+  .disclosure > summary .chevron {
+    @apply shrink-0 text-ink-soft transition-transform duration-150;
+  }
+  .disclosure[open] > summary .chevron {
+    @apply rotate-180;
+  }
+  .disclosure[open] > :not(summary) {
+    animation: fade-in 160ms ease-out;
+  }
   .chip {
     @apply inline-flex min-h-[40px] items-center gap-2 rounded-full border border-line bg-surface px-4 text-sm text-ink-mid transition-all duration-150 hover:border-muted active:scale-[0.98];
   }
@@ -375,6 +429,14 @@
     transform: translateY(0);
   }
 }
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
 @keyframes drawer-slide-in {
   from {
     opacity: 0;
@@ -396,17 +458,30 @@
   }
 }
 
+/*
+ * Entrance animations use fill-mode "backwards", never "both"/"forwards": a kept
+ * transform turns the element into the containing block of every position:fixed
+ * descendant, which sized dialogs to the whole page and blocked scrolling.
+ */
 .animate-page {
-  animation: page-enter 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: page-enter 220ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 .animate-card {
-  animation: card-enter 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: card-enter 240ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 .animate-drawer {
-  animation: drawer-slide-in 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: drawer-slide-in 220ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 .animate-modal {
-  animation: modal-pop 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: modal-pop 180ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.animate-fade {
+  animation: fade-in 180ms ease-out backwards;
+}
+
+/* Page scroll lock while a side panel is open. */
+html.scroll-locked {
+  overflow: hidden;
 }
 
 @media (prefers-reduced-motion: reduce) {

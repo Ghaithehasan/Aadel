@@ -150,7 +150,7 @@ export function ConfirmCoursesPage() {
 
   return (
     <AppShell activeNav="assessment">
-      <h1 className="mb-6 text-[26px] leading-[1.5] sm:text-[30px]">تأكيد المقررات</h1>
+      <h1 className="page-title mb-6">تأكيد المقررات</h1>
       <Stepper current={2} />
 
       {loading ? (

@@ -274,7 +274,7 @@ export function ManualCourseEditor({
       {/* Course Add/Edit Modal */}
       {modalOpen && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-navy/50 p-4"
+          className="fixed inset-0 z-50 !m-0 flex items-center justify-center bg-navy/50 p-4 animate-fade"
           role="dialog"
           aria-modal="true"
           aria-labelledby="course-dialog-title"
@@ -284,7 +284,7 @@ export function ManualCourseEditor({
         >
           <form
             id="course-form"
-            className="w-full max-w-[540px] space-y-5 rounded-panel bg-surface p-6 shadow-lift sm:p-8 animate-modal"
+            className="max-h-full w-full max-w-[540px] space-y-5 overflow-y-auto overscroll-contain rounded-panel bg-surface p-6 shadow-lift sm:p-8 animate-modal"
             noValidate
             onSubmit={handleSaveRow}
           >

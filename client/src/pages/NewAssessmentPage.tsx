@@ -131,7 +131,7 @@ export function NewAssessmentPage() {
 
   return (
     <AppShell activeNav="assessment">
-      <h1 className="mb-6 text-[26px] leading-[1.5] sm:text-[30px]">تحقق أكاديمي جديد</h1>
+      <h1 className="page-title mb-6">تحقق أكاديمي جديد</h1>
       <Stepper current={step} />
 
       {loadError ? (
@@ -148,7 +148,7 @@ export function NewAssessmentPage() {
         </div>
       ) : step === 0 ? (
         <section id="step-info" className="animate-card">
-          <h2 className="mb-5 text-xl">من أين وإلى أين تنتقل؟</h2>
+          <h2 className="section-title mb-5">من أين وإلى أين تنتقل؟</h2>
 
           {!options ? (
             <div className="grid gap-6 lg:grid-cols-2">
@@ -224,7 +224,7 @@ export function NewAssessmentPage() {
         </section>
       ) : (
         <section id="step-upload" className="animate-card">
-          <h2 className="mb-5 text-xl">كشف العلامات</h2>
+          <h2 className="section-title mb-5">كشف العلامات</h2>
 
           <div className="card p-4 sm:p-6">
             <div

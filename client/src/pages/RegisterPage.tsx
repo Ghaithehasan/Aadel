@@ -63,7 +63,7 @@ export function RegisterPage() {
 
   return (
     <AuthLayout>
-      <p className="mb-1 text-sm font-medium text-emerald-dark">ابدأ خطوتك الأكاديمية</p>
+      <p className="eyebrow">ابدأ خطوتك الأكاديمية</p>
       <h1 className="text-[28px] leading-[1.45]">أنشئ حسابك في عادل</h1>
       <p className="mb-8 mt-2 text-ink-mid">خطوة واحدة قبل أن تبدأ مقارنة مقرراتك.</p>
 

@@ -50,7 +50,7 @@ export function LoginPage() {
 
   return (
     <AuthLayout>
-      <p className="mb-1 text-sm font-medium text-emerald-dark">أَهلاً بك في عادل</p>
+      <p className="eyebrow">أَهلاً بك في عادل</p>
       <h1 className="text-[28px] leading-[1.45]">مرحباً بعودتك</h1>
       <p className="mb-8 mt-2 text-ink-mid">سجّل دخولك لمتابعة تقاريرك ومقارنة مقرراتك.</p>
 

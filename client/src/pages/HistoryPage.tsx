@@ -61,7 +61,7 @@ export function HistoryPage() {
   return (
     <AppShell activeNav="reports">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
-        <h1 className="text-[26px] leading-[1.5] sm:text-[30px]">تقاريري</h1>
+        <h1 className="page-title">تقاريري</h1>
         <Link className="btn btn-primary" to="/new-assessment">
           <FilePlus2 className="h-4 w-4" aria-hidden="true" />
           <span>تحقق جديد</span>
@@ -157,7 +157,9 @@ export function HistoryPage() {
         ) : all === null ? (
           <TableSkeleton rows={5} />
         ) : filtered.length > 0 ? (
-          <ReportsTable rows={filtered} />
+          <div className="animate-fade">
+            <ReportsTable rows={filtered} />
+          </div>
         ) : all.length > 0 ? (
           <EmptyState
             title="لا توجد نتائج مطابقة"
