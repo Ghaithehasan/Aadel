@@ -80,19 +80,21 @@ export function createMatchingService(catalog: CatalogRepository) {
           .map((target) => compare(sourceByCode.get(sourceCode)!, target).raw ?? 0)
           .filter((raw) => raw >= 50)
           .sort((a, b) => b - a);
-        return scores.length > 1 && scores[0]! - scores[1]! <= 5;
+        return scores.length > 1 && scores[0]! - scores[1]! <= 5 + 1e-9; // tolerance for floating-point error
       }
 
       const cards = match(sources, targets).map((card, index) => {
         const target = targets[index]!;
         const described = (comparison: Comparison | null) => comparison && describe(comparison, target);
+        const closeTargets = card.sourceCode !== null && hasCloseTargets(card.sourceCode);
         return {
           targetId: card.targetId,
           targetNameEn: target.name_en,
           targetNameAr: target.name_ar,
-          status: card.status,
+          // The engine only looks at each target's side, so the source-side rule is applied here.
+          status: closeTargets ? ("NEEDS_REVIEW" as const) : card.status,
           conflict: card.conflict,
-          sourceHasCloseTargets: card.sourceCode !== null && hasCloseTargets(card.sourceCode),
+          sourceHasCloseTargets: closeTargets,
           sourceCourseId: card.sourceCode === null ? null : sourceByCode.get(card.sourceCode)!.course_id,
           sourceCode: card.sourceCode,
           coveragePct: card.coveragePct,
@@ -105,6 +107,7 @@ export function createMatchingService(catalog: CatalogRepository) {
 
       return {
         rulesVersion: RULES_VERSION,
+        thresholdsProvisional: true,
         catalogs: { source: SOURCE_DATASET_ID, target: TARGET_DATASET_ID, topics: TOPICS_DATASET_ID },
         confirmedCourses: sources.map((c) => ({ courseId: c.course_id, code: c.code, nameEn: c.name_en })),
         assignedCount: cards.filter((card) => card.sourceCode !== null).length,

@@ -46,7 +46,7 @@ export function match(sources,targets){
  return lists.map((list,i)=>{
   const targetId=targets[i].course_id,p=best.pairs.find(v=>v.targetId===targetId)
   const viable=list.filter(v=>v.raw>=50),positive=list.filter(v=>v.raw>0)
-  const conflict=viable.length>0&&(!p||p!==viable[0]||viable.some((v,j)=>j>0&&viable[j-1].raw-v.raw<=5))
+  const conflict=viable.length>0&&(!p||p!==viable[0]||viable.some((v,j)=>j>0&&viable[j-1].raw-v.raw<=5+1e-9))
   return {targetId,sourceCode:p?.sourceCode??null,coveragePct:p?.coveragePct??null,
    status:conflict?'NEEDS_REVIEW':p?.status??positive[0]?.status??(list.some(v=>v.raw===0)?'NO_MATCH':'MISSING_INFO'),
    conflict,assigned:p??null,bestPositivePair:positive[0]??null,alternatives:positive.filter(v=>v!==p).slice(0,3)}

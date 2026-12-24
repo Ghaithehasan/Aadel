@@ -47,7 +47,7 @@ const result = await matching.analyze(["METU-571-CENG111", "METU-571-MATH119"]);
 ```
 
 - Input: METU `courseId` values already confirmed as passed. Empty, repeated or unknown IDs are rejected (`400 INVALID_COURSE_IDS`).
-- Output: `rulesVersion`, `catalogs`, `confirmedCourses`, `assignedCount` and 12 `cards`.
+- Output: `rulesVersion`, `thresholdsProvisional`, `catalogs`, `confirmedCourses`, `assignedCount` and 12 `cards`.
 - Each card: `status`, `conflict`, `sourceHasCloseTargets`, the assigned course and score, `assigned`, `bestComparison`, `alternatives` and `excludedTargetTopicIds`.
 - Each comparison: weights, coverage, and matched and missing topics with English and Arabic labels and resolved evidence.
 
@@ -74,13 +74,13 @@ Without CENG111, Programming I goes to CENG140 at 58.3%; the other four assignme
 
 ## Test results
 
-`npm test` on the development database: **22 passed, 0 failed** (13 Phase 1 regression, 9 Phase 2). Type check, build and `node engine/check.mjs` passed.
+`npm test` on the development database: **37 passed, 0 failed** (13 Phase 1, 9 Phase 2, 15 verification; see `PHASE-2-VERIFICATION.md`). Type check, build and `node engine/check.mjs` passed.
 
 Phase 2 tests cover seeding counts, repeat seeding, catalog responses and filters, the engine check, PostgreSQL results equal to file results across six course sets, unique assignment across 15 sets, label and evidence resolution, and invalid IDs.
 
 ## Changes to supplied files
 
-Contents are unchanged; files were copied to the paths the scripts expect (`seed.mjs`, `knowledge-base/`, `engine/`, `docs/Matching-Engine.md`).
+Files were copied to the paths the scripts expect; only `engine/match.mjs` was later edited (a `1e-9` tolerance on the five-point rule) (`seed.mjs`, `knowledge-base/`, `engine/`, `docs/Matching-Engine.md`).
 
 - The SQL file moved from `migrations/` to the project root, where `seed.mjs` reads it, so there is one schema file.
 - Added `engine/match.d.mts` (TypeScript types only).
@@ -89,7 +89,7 @@ Contents are unchanged; files were copied to the paths the scripts expect (`seed
 
 ## Remaining issues
 
-- `Matching-Engine.md` asks for a flag when a selected source has two close targets. The engine does not do this, so the service adds `sourceHasCloseTargets` without changing status. It did not trigger in the sets checked.
+- `Matching-Engine.md` asks for a flag when a selected source has two close targets. The engine does not do this, so the service adds `sourceHasCloseTargets` and holds such cards at `NEEDS_REVIEW`. It does not trigger on the current data.
 - Not yet built from that document: reason codes, Arabic explanations and transcript-row handling (pass status, exclusions).
 - The published database has not been set up or checked. Publishing copies the schema; the academic data must also be seeded there.
 - Phase 1 items remain: no login rate limiting and no CORS for a separately hosted frontend.
